@@ -1,0 +1,76 @@
+{
+  "shop_id": "SHOP-ACT1",
+  "shelf_tiers": [
+    {
+      "tier": 1,
+      "name": "口粮与耗材",
+      "price_ref": "cfg.event_thresholds.tier_light",
+      "stock": [
+        "1费卡",
+        "补给",
+        "滤芯"
+      ]
+    },
+    {
+      "tier": 2,
+      "name": "常用装备",
+      "price_ref": "cfg.event_thresholds.tier_medium",
+      "stock": [
+        "2～3费卡",
+        "行囊物",
+        "压冬票"
+      ]
+    },
+    {
+      "tier": 3,
+      "name": "行会定货",
+      "price_ref": "cfg.event_thresholds.tier_heavy",
+      "stock": [
+        "3～4费卡",
+        "地区特供",
+        "雪线保帖"
+      ]
+    },
+    {
+      "tier": 4,
+      "name": "声望专柜",
+      "price_ref": "cfg.relic_price",
+      "unlock": "友善声望",
+      "stock": [
+        "势力专属卡",
+        "建议命名人物专属卡"
+      ]
+    },
+    {
+      "tier": 5,
+      "name": "重灰黑市",
+      "price_ref": "cfg.relic_price",
+      "unlock": "灰烬浓度≥4",
+      "stock": [
+        "红印绝件",
+        "高险契约",
+        "过载卡"
+      ],
+      "risk": "购买必写标记，影响结局"
+    }
+  ],
+  "price_refs": {
+    "普通": "cfg.econ_profiles.<active>.card_prices.普通",
+    "稀有": "cfg.econ_profiles.<active>.card_prices.稀有",
+    "史诗": "cfg.econ_profiles.<active>.card_prices.史诗",
+    "传说": "cfg.econ_profiles.<active>.card_prices.传说",
+    "relic": "cfg.econ_profiles.<active>.relic_price",
+    "delete_base": "cfg.econ_profiles.<active>.delete_base_cost",
+    "delete_increment": "cfg.econ_profiles.<active>.delete_increment",
+    "delete_rare_10_discount": "cfg.relic_discount",
+    "reputation_discount": "cfg.econ_profiles.<active>.reputation_discount"
+  },
+  "heal_option": "治疗 25%—35% 最大生命（默认 30%）",
+  "upgrade_option": "升级一张卡，费用不变，每张卡每局限一次",
+  "supply_option": "可购买补给至上限，价格按 cfg.event_thresholds.tier_light",
+  "source_doc": "02_经济与灰烬浓度.md、12_界面与交互设计稿.md、13_数据表字段说明与工程约定.md",
+  "meta": {
+    "tiers": 5,
+    "economic_profile": "A_v2"
+  }
+}

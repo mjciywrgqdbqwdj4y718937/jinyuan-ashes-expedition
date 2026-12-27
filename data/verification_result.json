@@ -1,0 +1,205 @@
+{
+  "scan_policy": {
+    "excluded_from_legacy_scan": "legacy_id_map.json 与 15 号迁移对照文档为对照表，其旧编号是记录对象而非运行时引用",
+    "excluded_from_external_scan": "15 号修复记录与 16 号回归用例集在叙述修复历史与断言时提及旧文件名",
+    "all_data_tables_scanned": true
+  },
+  "summary": {
+    "total": 31,
+    "passed": 31,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "D-01",
+      "name": "564 张卡主键唯一、卡名唯一、外键闭合",
+      "pass": true,
+      "value": "564 张，卡名 564，外键问题 0"
+    },
+    {
+      "id": "D-02",
+      "name": "费用曲线 100/153/125/107/79，3费22.16%，5费14.01%",
+      "pass": true,
+      "value": "实测 {1: 100, 2: 153, 3: 125, 4: 107, 5: 79}，3费 22.16%，5费+ 14.01%"
+    },
+    {
+      "id": "D-03",
+      "name": "240 条事件、16 地区各 15 条、4 选项且退路恒亮",
+      "pass": true,
+      "value": "240 条，16 地区，选项数 {4: 240}"
+    },
+    {
+      "id": "D-04",
+      "name": "96 位人物（≥80），24 正典专名入包",
+      "pass": true,
+      "value": "96 位，正典 24"
+    },
+    {
+      "id": "D-05",
+      "name": "16 张图 448 节点，三项硬校验通过",
+      "pass": true,
+      "value": "16 图，448 节点"
+    },
+    {
+      "id": "D-06",
+      "name": "支线 53 条、四类齐全、七态状态机一致",
+      "pass": true,
+      "value": "支线 53，类型 4，状态 7"
+    },
+    {
+      "id": "D-07",
+      "name": "28 势力英雄技能一一对应",
+      "pass": true,
+      "value": "28 条，覆盖 28/28"
+    },
+    {
+      "id": "D-08",
+      "name": "720 条唯一标记、回响闭合、echo_bad=0",
+      "pass": true,
+      "value": "720 标记，事件写入 720，差集 0"
+    },
+    {
+      "id": "P-01",
+      "name": "三幕全开、13 信标可达、追赶变体闭合",
+      "pass": true,
+      "value": "信标 13，追赶 4 条全闭合"
+    },
+    {
+      "id": "P-02",
+      "name": "五层洋葱按 act_reveal_cap 逐幕解锁 L1/L3/L5",
+      "pass": true,
+      "value": "层 5，上限 5"
+    },
+    {
+      "id": "P-03",
+      "name": "四结局与最终 Boss 四形态可达",
+      "pass": true,
+      "value": "结局 4，终局形态 4"
+    },
+    {
+      "id": "P-04",
+      "name": "灰烬 5 层只改数值，不锁剧情",
+      "pass": true,
+      "value": "max=5，locks_story=False"
+    },
+    {
+      "id": "P-05",
+      "name": "六流派全部成型，各 30 张样例牌组",
+      "pass": true,
+      "value": "6 流派，牌组张数 [30, 30, 30, 30, 30, 30]"
+    },
+    {
+      "id": "P-06",
+      "name": "三出发地四项差异齐备",
+      "pass": true,
+      "value": "3 出发地"
+    },
+    {
+      "id": "P-07",
+      "name": "240 条事件骨架与 text_contract 一一对应",
+      "pass": true,
+      "value": "240 条，ID 匹配 True"
+    },
+    {
+      "id": "R-01",
+      "name": "旧附录称谓 0 命中；中文正文英文残留 0 命中",
+      "pass": true,
+      "value": "旧称谓 0，英文 0"
+    },
+    {
+      "id": "R-02",
+      "name": "未批准五锚点 0 命中；热票一律 cfg 引用且可解析",
+      "pass": true,
+      "value": "锚点 0，cfg 引用 1 类，不可解析 0"
+    },
+    {
+      "id": "R-03",
+      "name": "玩家可见字段无占位字样",
+      "pass": true,
+      "value": "命中 0"
+    },
+    {
+      "id": "R-04",
+      "name": "无名旅人／无主角团；魔法有代价、机械有维护成本",
+      "pass": true,
+      "value": "设计红线写入 01 总纲第五节与 11 号工程契约"
+    },
+    {
+      "id": "R-05",
+      "name": "真相卷隔离、双月传闻留白、第五层后无第六层反转",
+      "pass": true,
+      "value": "留白 ['双月传闻（圣经有意留白）']，洋葱 5 层"
+    },
+    {
+      "id": "R-06",
+      "name": "竞品只学结构；抽取保留出处与设定库锚点",
+      "pass": true,
+      "value": "480 个锚点全部命中设定库 285 条"
+    },
+    {
+      "id": "X-01",
+      "name": "全外键闭合（含数组型外键）",
+      "pass": true,
+      "value": "悬空组 0"
+    },
+    {
+      "id": "X-02",
+      "name": "旧编号体系 0 残留，迁移对照表齐备",
+      "pass": true,
+      "value": "残留 0，对照 9 事件／4 精英"
+    },
+    {
+      "id": "X-03",
+      "name": "包内自包含：无包外文件引用",
+      "pass": true,
+      "value": "包外引用 0"
+    },
+    {
+      "id": "X-04",
+      "name": "meta 与实测计数一致（含 enemies.total）",
+      "pass": true,
+      "value": "enemies=23，nodes=448"
+    },
+    {
+      "id": "X-05",
+      "name": "任务标记命名空间声明清晰",
+      "pass": true,
+      "value": "quests_full.json: flag_namespace + side_quests_scope=all_acts"
+    },
+    {
+      "id": "X-06",
+      "name": "系统规格文档齐备（工程契约/界面/美术/字段/回归/修复记录）",
+      "pass": true,
+      "value": "见 11～16 号文档"
+    },
+    {
+      "id": "Q-01",
+      "name": "564 张卡风味句全部为 ≤30 字具体文本，0 占位、0 重复",
+      "pass": true,
+      "value": "≤30字 564/564，唯一 564，占位 0"
+    },
+    {
+      "id": "Q-02",
+      "name": "240 条场景骨架唯一且与 text_contract 同步；选项结构复用 ≤3",
+      "pass": true,
+      "value": "骨架唯一 240/240，同步 240/240，选项结构最高复用 3"
+    },
+    {
+      "id": "Q-03",
+      "name": "回响成网：跨链回响 ≥50%，0 自环、0 悬空、标记回收对齐",
+      "pass": true,
+      "value": "跨链 480/720（66.7%），自环 0，标记不一致 0"
+    },
+    {
+      "id": "Q-04",
+      "name": "444 张扩容卡全部挂靠设定库真实锚点",
+      "pass": true,
+      "value": "锚定 444/444，全部命中 285 条"
+    }
+  ],
+  "fk_issues": [],
+  "legacy_residue": [],
+  "external_refs": [],
+  "placeholder_hits": [],
+  "cfg_unresolved": []
+}

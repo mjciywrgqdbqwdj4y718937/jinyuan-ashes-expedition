@@ -1,0 +1,259 @@
+{
+  "meta": {
+    "total": 28
+  },
+  "forces": [
+    {
+      "force_id": "force-01",
+      "name": "烬岚铁路卫队",
+      "archetype": "中速站场、调度抽牌",
+      "region_id": "region-01",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-02",
+      "name": "净水行会",
+      "archetype": "治疗与净化",
+      "region_id": "region-01",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-03",
+      "name": "霜原猎团",
+      "archetype": "野兽与猎手协同",
+      "region_id": "region-02",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-04",
+      "name": "供暖站工会",
+      "archetype": "续航与站场保护",
+      "region_id": "region-02",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-05",
+      "name": "曜砂日轮祭司团",
+      "archetype": "法术爆发",
+      "region_id": "region-03",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-06",
+      "name": "镜面工程师协会",
+      "archetype": "复制与反射",
+      "region_id": "region-03",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-07",
+      "name": "雾钟守望者",
+      "archetype": "控制与拖延",
+      "region_id": "region-04",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-08",
+      "name": "潮汐渔民互助会",
+      "archetype": "召唤小随从铺场",
+      "region_id": "region-04",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-09",
+      "name": "森垣药师议会",
+      "archetype": "治疗与成长",
+      "region_id": "region-05",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-10",
+      "name": "兽耳氏族联盟",
+      "archetype": "群体光环",
+      "region_id": "region-05",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-11",
+      "name": "炉心机械工会",
+      "archetype": "机械站场",
+      "region_id": "region-06",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-12",
+      "name": "铁躯互助社",
+      "archetype": "高生命守卫",
+      "region_id": "region-06",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-13",
+      "name": "辉塔医护骑士团",
+      "archetype": "治疗与结界",
+      "region_id": "region-07",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-14",
+      "name": "圣座账目改革派",
+      "archetype": "资源转换",
+      "region_id": "region-07",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-15",
+      "name": "渊潮港务议会",
+      "archetype": "发现与随机应变",
+      "region_id": "region-08",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-16",
+      "name": "黑锚商会",
+      "archetype": "高风险高回报",
+      "region_id": "region-08",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-17",
+      "name": "岳垒矿工兄弟会",
+      "archetype": "爆破与地形",
+      "region_id": "region-09",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-18",
+      "name": "外垒自治会",
+      "archetype": "防守反击",
+      "region_id": "region-09",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-19",
+      "name": "虹晶学院评议会",
+      "archetype": "法术连锁",
+      "region_id": "region-10",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-20",
+      "name": "魔晶矿工联合会",
+      "archetype": "过载与爆发",
+      "region_id": "region-10",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-21",
+      "name": "归墟回收者公会",
+      "archetype": "墓地利用",
+      "region_id": "region-11",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-22",
+      "name": "边境预警观测站",
+      "archetype": "信息与先手",
+      "region_id": null,
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-23",
+      "name": "无旗佣兵团",
+      "archetype": "通用强卡、雇佣费用",
+      "region_id": null,
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-24",
+      "name": "地下电台「余烬之声」",
+      "archetype": "鼓舞与随机增益",
+      "region_id": null,
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-25",
+      "name": "种子守望者",
+      "archetype": "缓慢成长",
+      "region_id": "region-05",
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-26",
+      "name": "机械圣徒教派",
+      "archetype": "机械献祭与复生",
+      "region_id": null,
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-27",
+      "name": "幻兽驯养师协会",
+      "archetype": "幻兽进化",
+      "region_id": null,
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    },
+    {
+      "force_id": "force-28",
+      "name": "旧世界档案馆",
+      "archetype": "复制历史",
+      "region_id": null,
+      "hero_skill_id": null,
+      "reputation": 0,
+      "source": "设定库 v1.2；03 号卡牌设计表"
+    }
+  ]
+}

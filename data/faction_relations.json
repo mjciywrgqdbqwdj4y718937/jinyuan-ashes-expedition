@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "forces": 28,
+    "relations": 30,
+    "focus_count": 6,
+    "power_count": 4,
+    "status_levels": [
+      "同盟",
+      "合作",
+      "竞争",
+      "敌对",
+      "中立交易"
+    ]
+  },
+  "stance_cards": [
+    {
+      "force_id": "force-01",
+      "name": "烬岚铁路卫队",
+      "protects": "铁路时刻表、车站与押运秩序",
+      "sacrifices": "绕路支线与误点乘客的行程",
+      "fears": "时刻表失准导致全走廊配给错乱"
+    },
+    {
+      "force_id": "force-02",
+      "name": "净水行会",
+      "protects": "滤芯标准、水质与配水簿",
+      "sacrifices": "炉火优先份额，及没排上水簿的人",
+      "fears": "一起水源污染事故毁掉整城信任"
+    },
+    {
+      "force_id": "force-03",
+      "name": "霜原猎团",
+      "protects": "雪原迁徙道、兽群与猎场规矩",
+      "sacrifices": "外来商队的近道与临时通行",
+      "fears": "巨兽迁徙道被封死，冻土上再无肉食"
+    },
+    {
+      "force_id": "force-04",
+      "name": "供暖站工会",
+      "protects": "长屋暖气、司炉饭碗与炉债账本",
+      "sacrifices": "非供暖用途的热量与自己的休息",
+      "fears": "停暖冻着一整条长屋，账永远还不完"
+    },
+    {
+      "force_id": "force-05",
+      "name": "曜砂日轮祭司团",
+      "protects": "日轮历、绿洲水权与祭祀秩序",
+      "sacrifices": "异说与超出配额的取水请求",
+      "fears": "镜面阵列停摆，绿洲无水可分"
+    },
+    {
+      "force_id": "force-06",
+      "name": "镜面工程师协会",
+      "protects": "镜面阵列与储能设备的检修标准",
+      "sacrifices": "短期发电量与非专业改造",
+      "fears": "一次过载把整片阵列烧成废铁"
+    },
+    {
+      "force_id": "force-07",
+      "name": "雾钟守望者",
+      "protects": "雾航钟点与守夜信号",
+      "sacrifices": "睡眠与岸上聚落的安稳",
+      "fears": "钟停一夜，渔船撞上暗礁"
+    },
+    {
+      "force_id": "force-08",
+      "name": "潮汐渔民互助会",
+      "protects": "渔船、潮汐知识与互助份额",
+      "sacrifices": "远海高风险渔场与独行船家",
+      "fears": "航线封锁后整港无鱼"
+    },
+    {
+      "force_id": "force-09",
+      "name": "森垣药师议会",
+      "protects": "药材资格、毒理与治愈秩序",
+      "sacrifices": "未经验证的偏方与急症例外",
+      "fears": "一帖错药让药师资格失信于全城"
+    },
+    {
+      "force_id": "force-10",
+      "name": "兽耳氏族联盟",
+      "protects": "林野圣地与亚人氏族权益",
+      "sacrifices": "与人类城市的部分贸易便利",
+      "fears": "重演战前被驱逐的历史"
+    },
+    {
+      "force_id": "force-11",
+      "name": "炉心机械工会",
+      "protects": "机械维护标准与工坊饭碗",
+      "sacrifices": "零件外延与赶工安全余量",
+      "fears": "一次大修事故让全城停机"
+    },
+    {
+      "force_id": "force-12",
+      "name": "铁躯互助社",
+      "protects": "义体使用者的零件与尊严",
+      "sacrifices": "原装偏见下的体面与部分隐私",
+      "fears": "零件断供，义体者被当成废铁"
+    },
+    {
+      "force_id": "force-13",
+      "name": "辉塔医护骑士团",
+      "protects": "医护、护送与圣城收容秩序",
+      "sacrifices": "登记隐私与部分收容名额",
+      "fears": "难民潮冲垮医院，药柜一夜见底"
+    },
+    {
+      "force_id": "force-14",
+      "name": "圣座账目改革派",
+      "protects": "赈济账目公开与改革",
+      "sacrifices": "教会的旧威信与拖延的既得利益",
+      "fears": "账面不清让信众把救济也当成买卖"
+    },
+    {
+      "force_id": "force-15",
+      "name": "渊潮港务议会",
+      "protects": "泊位规则与海运中立",
+      "sacrifices": "灰色船东的通行便利",
+      "fears": "各城封锁商路，港口变成死港"
+    },
+    {
+      "force_id": "force-16",
+      "name": "黑锚商会",
+      "protects": "跨港商路与契约定价权",
+      "sacrifices": "价格公平、假药与灰色货的边界",
+      "fears": "商路断绝与契约失信，谁都不再认锚印"
+    },
+    {
+      "force_id": "force-17",
+      "name": "岳垒矿工兄弟会",
+      "protects": "矿井安全与救援规矩",
+      "sacrifices": "产量指标与下井工时",
+      "fears": "一次塌方把整条矿脉和一批人一起埋掉"
+    },
+    {
+      "force_id": "force-18",
+      "name": "外垒自治会",
+      "protects": "外垒居民通行申诉与居住权",
+      "sacrifices": "内城庇护与部分矿产分成",
+      "fears": "通行证彻底封死，外垒被放弃"
+    },
+    {
+      "force_id": "force-19",
+      "name": "虹晶学院评议会",
+      "protects": "研究自主、教育与附魔规范",
+      "sacrifices": "失控学徒的自由度与保密数据",
+      "fears": "魔法事故被归咎于学院，研究被全面查封"
+    },
+    {
+      "force_id": "force-20",
+      "name": "魔晶矿工联合会",
+      "protects": "魔晶提纯与剂量记录",
+      "sacrifices": "矿工健康与高剂量加班费",
+      "fears": "剂量失控引发晶爆，矿区连带封停"
+    },
+    {
+      "force_id": "force-21",
+      "name": "归墟回收者公会",
+      "protects": "遗迹清洗、拆解与危险品规程",
+      "sacrifices": "速捞利润与未经清洗的转手货",
+      "fears": "带回一件没洗净的旧时代危险品"
+    },
+    {
+      "force_id": "force-22",
+      "name": "边境预警观测站",
+      "protects": "天气、迁徙与辐射预警",
+      "sacrifices": "误报时的公信力与观测员睡眠",
+      "fears": "漏报一次冰线或辐射带漂移"
+    },
+    {
+      "force_id": "force-23",
+      "name": "无旗佣兵团",
+      "protects": "契约护送与不站队的招牌",
+      "sacrifices": "高声望势力的长期优待",
+      "fears": "被贴上某方标签，从此哪边都不敢雇"
+    },
+    {
+      "force_id": "force-24",
+      "name": "地下电台「余烬之声」",
+      "protects": "报时、名单与不受审查的广播",
+      "sacrifices": "发射塔安全与播报员身份",
+      "fears": "名单被抹掉，连谁失踪过都没人记得"
+    },
+    {
+      "force_id": "force-25",
+      "name": "种子守望者",
+      "protects": "种子库、育种与移栽记录",
+      "sacrifices": "速生高产品种的诱惑",
+      "fears": "一场病害让唯一一份旧种断绝"
+    },
+    {
+      "force_id": "force-26",
+      "name": "机械圣徒教派",
+      "protects": "维护仪式与义体神圣性",
+      "sacrifices": "对报废机体的情感取舍",
+      "fears": "维护被简化成拆解，信仰失去载体"
+    },
+    {
+      "force_id": "force-27",
+      "name": "幻兽驯养师协会",
+      "protects": "驯兽伦理与迁移路线",
+      "sacrifices": "猎场收益与仓促扩张的兽栏",
+      "fears": "兽群惊扰迁徙道，引来猎团清剿"
+    },
+    {
+      "force_id": "force-28",
+      "name": "旧世界档案馆",
+      "protects": "旧档、残响与档案保存",
+      "sacrifices": "解释权与档案公开时机",
+      "fears": "有人为了当权改写或烧掉唯一一份原件"
+    }
+  ],
+  "six_foci": [
+    {
+      "focus": "热量",
+      "contenders": "供暖站工会、炉心机械工会、各城议会",
+      "power": "供暖权"
+    },
+    {
+      "focus": "魔晶",
+      "contenders": "魔晶矿工联合会、虹晶学院评议会、曜砂日轮祭司团、镜面工程师协会",
+      "power": "定价权"
+    },
+    {
+      "focus": "药品",
+      "contenders": "森垣药师议会、辉塔医护骑士团、黑锚商会",
+      "power": "定价权"
+    },
+    {
+      "focus": "芯片",
+      "contenders": "炉心机械工会、旧世界档案馆、归墟回收者公会",
+      "power": "解释权"
+    },
+    {
+      "focus": "知识",
+      "contenders": "旧世界档案馆、虹晶学院评议会、圣座账目改革派、余烬之声",
+      "power": "解释权"
+    },
+    {
+      "focus": "人口",
+      "contenders": "渊潮港务议会、外垒自治会、无旗佣兵团、各城",
+      "power": "通行权"
+    }
+  ],
+  "four_powers": [
+    "供暖权",
+    "定价权",
+    "通行权",
+    "解释权"
+  ],
+  "reputation_tier_effects": [
+    {
+      "声望档位": "敌对",
+      "数值区间": "≤ -4",
+      "商店": "不开放本势力货架",
+      "事件选项": "仅「妥协／付费／离开」类，不出现求助选项",
+      "追踪栏／风险预览": "地图对应节点显示「本势力设卡，进入需付通行代价」",
+      "终局资格": "不可作为 E3 交付对象"
+    },
+    {
+      "声望档位": "冷淡",
+      "数值区间": "-3～-1",
+      "商店": "货架减 1 层，价格无折扣",
+      "事件选项": "部分条件选项灰显",
+      "追踪栏／风险预览": "风险预览标注「态度冷淡」",
+      "终局资格": "不可作为 E3 交付对象"
+    },
+    {
+      "声望档位": "中立",
+      "数值区间": "0～2",
+      "商店": "全货架开放",
+      "事件选项": "基础选项全开",
+      "追踪栏／风险预览": "正常预览",
+      "终局资格": "不可作为 E3 交付对象"
+    },
+    {
+      "声望档位": "友善",
+      "数值区间": "3～6",
+      "商店": "开放声望折扣 cfg.econ_profiles.<active>.reputation_discount.min",
+      "事件选项": "解锁势力支线与人物支线",
+      "追踪栏／风险预览": "预览显示该势力的额外信息",
+      "终局资格": "可作为 E3 交付对象"
+    },
+    {
+      "声望档位": "盟友",
+      "数值区间": "≥ 7",
+      "商店": "折扣至 max，开放特供权重",
+      "事件选项": "解锁关键证词与联合行动选项",
+      "追踪栏／风险预览": "预览显示安全通道",
+      "终局资格": "可作为 E3 交付对象；影响 E1／E2 可达性"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "关系-01",
+      "force_a": "烬岚铁路卫队",
+      "force_b": "供暖站工会",
+      "default_status": "合作",
+      "contested_focus": "供暖车与铁路时段",
+      "cooperation_basis": "押运煤车、除雪保线",
+      "change_condition": "冻车占线则争吵；联合抢修则合作",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "relation_id": "关系-02",
+      "force_a": "烬岚铁路卫队",
+      "force_b": "无旗佣兵团",
+      "default_status": "中立交易",
+      "contested_focus": "押运合同与通行证",
+      "cooperation_basis": "临时护送、外包短工",
+      "change_condition": "私藏货件则拉黑；联合清道则缓和",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "relation_id": "关系-03",
+      "force_a": "净水行会",
+      "force_b": "供暖站工会",
+      "default_status": "竞争",
+      "contested_focus": "热量与配水优先份额",
+      "cooperation_basis": "炉前净水、管线共修",
+      "change_condition": "炉压水或水停炉则敌对；合汤分锅则合作",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "relation_id": "关系-04",
+      "force_a": "霜原猎团",
+      "force_b": "供暖站工会",
+      "default_status": "合作",
+      "contested_focus": "兽皮、燃料与雪道",
+      "cooperation_basis": "雪橇运煤、猎场供肉",
+      "change_condition": "迁徙道被煤车截断则翻脸",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "relation_id": "关系-05",
+      "force_a": "霜原猎团",
+      "force_b": "幻兽驯养师协会",
+      "default_status": "竞争",
+      "contested_focus": "迁徙道与兽栏边界",
+      "cooperation_basis": "兽群预警、走失寻回",
+      "change_condition": "兽栏越界惊群则敌对；联合护迁则合作",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "relation_id": "关系-06",
+      "force_a": "边境预警观测站",
+      "force_b": "归墟回收者公会",
+      "default_status": "合作",
+      "contested_focus": "污染带数据与回收窗口",
+      "cooperation_basis": "剂量预警、清洗规程",
+      "change_condition": "虚报窗口导致伤亡则翻脸；共享潮簿则同盟",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "relation_id": "关系-07",
+      "force_a": "曜砂日轮祭司团",
+      "force_b": "镜面工程师协会",
+      "default_status": "竞争",
+      "contested_focus": "日轮历解释权与阵列调度",
+      "cooperation_basis": "镜面检修、储能",
+      "change_condition": "祭日停阵则争执；联合抗旱则合作",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-08",
+      "force_a": "曜砂日轮祭司团",
+      "force_b": "黑锚商会",
+      "default_status": "中立交易",
+      "contested_focus": "香料与净水定价",
+      "cooperation_basis": "绿洲商队护送",
+      "change_condition": "囤水抬价则禁市；平价供粮则缓和",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-09",
+      "force_a": "雾钟守望者",
+      "force_b": "潮汐渔民互助会",
+      "default_status": "同盟",
+      "contested_focus": "钟点与航线",
+      "cooperation_basis": "雾航报时、救援",
+      "change_condition": "扣留渔船则冻结互助，不破同盟",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-10",
+      "force_a": "雾钟守望者",
+      "force_b": "辉塔医护骑士团",
+      "default_status": "合作",
+      "contested_focus": "医疗船航线",
+      "cooperation_basis": "雾中引导、伤员转运",
+      "change_condition": "封锁航线则停援",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-11",
+      "force_a": "森垣药师议会",
+      "force_b": "种子守望者",
+      "default_status": "同盟",
+      "contested_focus": "药圃与种质",
+      "cooperation_basis": "育种、药材认证",
+      "change_condition": "采集争端只影响内部分工，不破同盟",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-12",
+      "force_a": "森垣药师议会",
+      "force_b": "兽耳氏族联盟",
+      "default_status": "合作",
+      "contested_focus": "圣地边界与药草采集",
+      "cooperation_basis": "林野巡护、草药交易",
+      "change_condition": "越界采药则申诉；共管试验田则深化",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-13",
+      "force_a": "兽耳氏族联盟",
+      "force_b": "烬岚铁路卫队",
+      "default_status": "竞争",
+      "contested_focus": "林野通行与铁路征地",
+      "cooperation_basis": "雪道救援、货物互换",
+      "change_condition": "铁轨穿圣地则抗议；改线则缓和",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-14",
+      "force_a": "炉心机械工会",
+      "force_b": "铁躯互助社",
+      "default_status": "合作",
+      "contested_focus": "义体零件与维修工时",
+      "cooperation_basis": "义肢工坊、零件调剂",
+      "change_condition": "抬高义肢价则停供；联合义诊则合作",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-15",
+      "force_a": "炉心机械工会",
+      "force_b": "机械圣徒教派",
+      "default_status": "竞争",
+      "contested_focus": "维护仪式与报废判定",
+      "cooperation_basis": "旧机修复、工坊轮值",
+      "change_condition": "把报废机当圣物停线则冲突",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-16",
+      "force_a": "辉塔医护骑士团",
+      "force_b": "圣座账目改革派",
+      "default_status": "合作",
+      "contested_focus": "赈济账目与药品分配",
+      "cooperation_basis": "收容、登记、公开账",
+      "change_condition": "账目隐瞒被查出则改革派公开质询",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-17",
+      "force_a": "辉塔医护骑士团",
+      "force_b": "无旗佣兵团",
+      "default_status": "中立交易",
+      "contested_focus": "护送费与伤员转运",
+      "cooperation_basis": "雇佣护送、战地救援",
+      "change_condition": "抬高护送价则改雇他人",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-18",
+      "force_a": "渊潮港务议会",
+      "force_b": "黑锚商会",
+      "default_status": "竞争",
+      "contested_focus": "泊位与定价权",
+      "cooperation_basis": "商路、报关、情报互换",
+      "change_condition": "走私过线则扣船；联合平抑药价则缓和",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-19",
+      "force_a": "渊潮港务议会",
+      "force_b": "潮汐渔民互助会",
+      "default_status": "合作",
+      "contested_focus": "渔港泊位",
+      "cooperation_basis": "渔获上岸、避风",
+      "change_condition": "货船挤占渔泊则争执",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-20",
+      "force_a": "岳垒矿工兄弟会",
+      "force_b": "外垒自治会",
+      "default_status": "竞争",
+      "contested_focus": "矿井用工与通行费",
+      "cooperation_basis": "救援队、山地运输",
+      "change_condition": "塌方瞒报则敌对；共设安全哨则合作",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-21",
+      "force_a": "岳垒矿工兄弟会",
+      "force_b": "炉心机械工会",
+      "default_status": "合作",
+      "contested_focus": "矿石与冶炼设备",
+      "cooperation_basis": "矿轨维护、冶炼订单",
+      "change_condition": "压矿价则停供；联合修升降机则深化",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-22",
+      "force_a": "虹晶学院评议会",
+      "force_b": "魔晶矿工联合会",
+      "default_status": "竞争",
+      "contested_focus": "魔晶纯度与剂量标准",
+      "cooperation_basis": "提纯研究、设备采购",
+      "change_condition": "压价或隐瞒晶爆则断供；共订剂量簿则缓和",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-23",
+      "force_a": "虹晶学院评议会",
+      "force_b": "旧世界档案馆",
+      "default_status": "合作",
+      "contested_focus": "禁档保管与残响解释",
+      "cooperation_basis": "档案修复、联合评议",
+      "change_condition": "禁档开放争议只影响内部派系",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-24",
+      "force_a": "魔晶矿工联合会",
+      "force_b": "曜砂日轮祭司团",
+      "default_status": "竞争",
+      "contested_focus": "魔晶与太阳能市场",
+      "cooperation_basis": "储能设备互换",
+      "change_condition": "晶爆波及绿洲则禁运",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-25",
+      "force_a": "归墟回收者公会",
+      "force_b": "旧世界档案馆",
+      "default_status": "合作",
+      "contested_focus": "旧档打捞与残响处置",
+      "cooperation_basis": "清洗后移交、共同建档",
+      "change_condition": "私卖原件则终止合作",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-26",
+      "force_a": "地下电台「余烬之声」",
+      "force_b": "黑锚商会",
+      "default_status": "竞争",
+      "contested_focus": "消息定价与频段",
+      "cooperation_basis": "前者卖消息、后者播消息",
+      "change_condition": "扣留名单或掺假情报则翻脸",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-27",
+      "force_a": "地下电台「余烬之声」",
+      "force_b": "边境预警观测站",
+      "default_status": "中立交易",
+      "contested_focus": "频段与预警播发",
+      "cooperation_basis": "报警插播、报时校准",
+      "change_condition": "军用化频段则全链抗议",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-28",
+      "force_a": "无旗佣兵团",
+      "force_b": "种子守望者",
+      "default_status": "合作",
+      "contested_focus": "育种护送",
+      "cooperation_basis": "跨地区护送、种子押运",
+      "change_condition": "被雇去劫种则永久拉黑",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-29",
+      "force_a": "种子守望者",
+      "force_b": "幻兽驯养师协会",
+      "default_status": "合作",
+      "contested_focus": "移栽地与迁牧场",
+      "cooperation_basis": "草料与种质互换",
+      "change_condition": "兽群啃食试验田则索赔",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "relation_id": "关系-30",
+      "force_a": "机械圣徒教派",
+      "force_b": "旧世界档案馆",
+      "default_status": "竞争",
+      "contested_focus": "战前机械记录解释权",
+      "cooperation_basis": "维护日志与档案互证",
+      "change_condition": "删改维护日志则公开对峙",
+      "active_in": [
+        "full"
+      ]
+    }
+  ],
+  "dark_threads": [
+    "合法性暗线",
+    "人口暗线",
+    "真相暗线"
+  ]
+}

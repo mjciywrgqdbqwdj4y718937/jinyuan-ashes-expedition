@@ -1,0 +1,9 @@
+{
+  "_derived": true,
+  "_source": "config_full.json（真源未改动，保持默认全量）",
+  "_basis": "24_代码语言交接与开发顺序.md 第一节开关约定；11 号文档第十一节第 10 条",
+  "features_override": {
+    "enable_four_endings": false
+  },
+  "rule": "运行时按 active_in 过滤条目，不删除数据；回到默认档以真源为准"
+}

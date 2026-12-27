@@ -1,0 +1,456 @@
+{
+  "meta": {
+    "total": 28,
+    "with_upgrade": 28
+  },
+  "heroes": [
+    {
+      "hero_id": "HERO-force-01",
+      "force_id": "force-01",
+      "force_name": "烬岚铁路卫队",
+      "base_skill": {
+        "name": "查票",
+        "effect": "消耗2点热晶：抽一张牌，获得1点护甲"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "准点放行",
+        "effect": "升级后：若本回合已打出三张牌，再抽一张"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-02",
+      "force_id": "force-02",
+      "force_name": "净水行会",
+      "base_skill": {
+        "name": "配水",
+        "effect": "消耗2点热晶：恢复3点生命，驱散一个负面效果"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "三验净水",
+        "effect": "升级后：恢复5点生命并抽一张牌"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-03",
+      "force_id": "force-03",
+      "force_name": "霜原猎团",
+      "base_skill": {
+        "name": "放辙",
+        "effect": "消耗2点热晶：使一个友方随从获得疾行与+1/+0"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "看辙追猎",
+        "effect": "升级后：再抽一张牌"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-04",
+      "force_id": "force-04",
+      "force_name": "供暖站工会",
+      "base_skill": {
+        "name": "添煤",
+        "effect": "消耗2点热晶：恢复3点生命，获得2点护甲"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "炉债共担",
+        "effect": "升级后：为双方英雄各恢复3点生命，你多获2点护甲"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-05",
+      "force_id": "force-05",
+      "force_name": "曜砂日轮祭司团",
+      "base_skill": {
+        "name": "校历",
+        "effect": "消耗2点热晶：造成2点伤害，抽一张牌"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "正午聚光",
+        "effect": "升级后：造成4点伤害"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-06",
+      "force_id": "force-06",
+      "force_name": "镜面工程师协会",
+      "base_skill": {
+        "name": "校镜",
+        "effect": "消耗2点热晶：复制一张手牌，下回合弃一张"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "反射阵列",
+        "effect": "升级后：复制的牌费用减一"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-07",
+      "force_id": "force-07",
+      "force_name": "雾钟守望者",
+      "base_skill": {
+        "name": "敲雾钟",
+        "effect": "消耗2点热晶：使一个敌方随从返回手牌"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "守夜长钟",
+        "effect": "升级后：其费用+2并抽一张牌"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-08",
+      "force_id": "force-08",
+      "force_name": "潮汐渔民互助会",
+      "base_skill": {
+        "name": "叫潮",
+        "effect": "消耗2点热晶：召唤一个1/1渔船随从"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "满潮互助",
+        "effect": "升级后：召唤两个并抽一张牌"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-09",
+      "force_id": "force-09",
+      "force_name": "森垣药师议会",
+      "base_skill": {
+        "name": "配药",
+        "effect": "消耗2点热晶：恢复3点生命，给一个友方+0/+1"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "留根炮制",
+        "effect": "升级后：恢复5点生命并给+1/+1"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-10",
+      "force_id": "force-10",
+      "force_name": "兽耳氏族联盟",
+      "base_skill": {
+        "name": "传信",
+        "effect": "消耗2点热晶：给一个友方随从+1/+1与疾行"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "全族呼应",
+        "effect": "升级后：再给相邻友方+1/+0"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-11",
+      "force_id": "force-11",
+      "force_name": "炉心机械工会",
+      "base_skill": {
+        "name": "检修",
+        "effect": "消耗2点热晶：为友方机械恢复3点生命并+1/+0"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "炉火保养",
+        "effect": "升级后：全体友方机械+1/+0"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-12",
+      "force_id": "force-12",
+      "force_name": "铁躯互助社",
+      "base_skill": {
+        "name": "接骨",
+        "effect": "消耗2点热晶：给一个友方随从+0/+2"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "义体同心",
+        "effect": "升级后：并恢复2点生命"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-13",
+      "force_id": "force-13",
+      "force_name": "辉塔医护骑士团",
+      "base_skill": {
+        "name": "护送",
+        "effect": "消耗2点热晶：给一个友方随从+0/+2与守卫"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "圣塔结界",
+        "effect": "升级后：附带复生"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-14",
+      "force_id": "force-14",
+      "force_name": "圣座账目改革派",
+      "base_skill": {
+        "name": "对账",
+        "effect": "消耗2点热晶：抽一张牌并获得2点护甲"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "公开赈济",
+        "effect": "升级后：为双方各恢复2点，你多获2点护甲"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-15",
+      "force_id": "force-15",
+      "force_name": "渊潮港务议会",
+      "base_skill": {
+        "name": "验舱",
+        "effect": "消耗2点热晶：揭示对手一张手牌，抽一张牌"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "泊位通融",
+        "effect": "升级后：获得2点护甲"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-16",
+      "force_id": "force-16",
+      "force_name": "黑锚商会",
+      "base_skill": {
+        "name": "压价",
+        "effect": "消耗2点热晶：抽一张牌，失2点生命，下回合获4点护甲"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "黑锚赌约",
+        "effect": "升级后：抽两张牌"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-17",
+      "force_id": "force-17",
+      "force_name": "岳垒矿工兄弟会",
+      "base_skill": {
+        "name": "支护",
+        "effect": "消耗2点热晶：给一个随从+0/+2"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "井下爆破",
+        "effect": "升级后：对所有敌方随从造成1点伤害"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-18",
+      "force_id": "force-18",
+      "force_name": "外垒自治会",
+      "base_skill": {
+        "name": "递申诉",
+        "effect": "消耗2点热晶：获得3点护甲，抽一张牌"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "外垒共守",
+        "effect": "升级后：全体友方+0/+1"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-19",
+      "force_id": "force-19",
+      "force_name": "虹晶学院评议会",
+      "base_skill": {
+        "name": "读数",
+        "effect": "消耗2点热晶：抽一张牌，本回合法术伤害+1"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "剂量协同",
+        "effect": "升级后：造成2点伤害并抽一张"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-20",
+      "force_id": "force-20",
+      "force_name": "魔晶矿工联合会",
+      "base_skill": {
+        "name": "提纯",
+        "effect": "消耗2点热晶：造成2点伤害，获得1点护甲"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "过载临界",
+        "effect": "升级后：造成4点伤害"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-21",
+      "force_id": "force-21",
+      "force_name": "归墟回收者公会",
+      "base_skill": {
+        "name": "回收",
+        "effect": "消耗2点热晶：从墓地召回一个随从，失1点生命"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "清洗复归",
+        "effect": "升级后：召回的随从+1/+1"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-22",
+      "force_id": "force-22",
+      "force_name": "边境预警观测站",
+      "base_skill": {
+        "name": "预警",
+        "effect": "消耗2点热晶：揭示对手一张手牌，抽一张牌"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "校核先机",
+        "effect": "升级后：对手该牌费用+1"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-23",
+      "force_id": "force-23",
+      "force_name": "无旗佣兵团",
+      "base_skill": {
+        "name": "接活",
+        "effect": "消耗2点热晶：获得3点护甲，抽一张牌"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "护送到底",
+        "effect": "升级后：给一个随从+1/+1"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-24",
+      "force_id": "force-24",
+      "force_name": "地下电台「余烬之声」",
+      "base_skill": {
+        "name": "报时",
+        "effect": "消耗2点热晶：抽一张牌，给一个友方+1/+0"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "深夜播音",
+        "effect": "升级后：再恢复2点生命"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-25",
+      "force_id": "force-25",
+      "force_name": "种子守望者",
+      "base_skill": {
+        "name": "留种",
+        "effect": "消耗2点热晶：召唤一个1/1新芽"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "育种移栽",
+        "effect": "升级后：使其获得复生"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-26",
+      "force_id": "force-26",
+      "force_name": "机械圣徒教派",
+      "base_skill": {
+        "name": "祝祷",
+        "effect": "消耗2点热晶：给一个友方机械+1/+1"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "维护圣礼",
+        "effect": "升级后：赋予复生"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-27",
+      "force_id": "force-27",
+      "force_name": "幻兽驯养师协会",
+      "base_skill": {
+        "name": "驯铃",
+        "effect": "消耗2点热晶：给一个友方随从+1/+1"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "带路迁徙",
+        "effect": "升级后：附带疾行"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    },
+    {
+      "hero_id": "HERO-force-28",
+      "force_id": "force-28",
+      "force_name": "旧世界档案馆",
+      "base_skill": {
+        "name": "查档",
+        "effect": "消耗2点热晶：检索一张牌库中的牌"
+      },
+      "base_cost": 2,
+      "upgrade_skill": {
+        "name": "对照原卷",
+        "effect": "升级后：其费用减一"
+      },
+      "uses_per_turn": 1,
+      "source": "设定库 v1.2；03 号卡牌设计表；设计文档 9.6；FIX-05"
+    }
+  ]
+}

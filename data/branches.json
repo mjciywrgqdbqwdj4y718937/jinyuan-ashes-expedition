@@ -1,0 +1,472 @@
+{
+  "meta": {
+    "main_beacons": 13,
+    "onion_layers": 5,
+    "mysteries": 8,
+    "endings": 4,
+    "act_reveal_cap": {
+      "1": 1,
+      "2": 3,
+      "3": 5
+    }
+  },
+  "onion_layers": [
+    {
+      "layer": "L1",
+      "name": "民间版本",
+      "one_line_truth": "大国打仗，互相扔核弹，世界毁灭",
+      "allowed_act": "第一幕至第二幕前期",
+      "prototype_default": "允许，仅此层",
+      "config_switch": "features.max_reveal_layer: 1",
+      "content_boundary": "大国互扔核弹，世界毁灭；孩子在学校学到的说法",
+      "evidence_chain": [
+        "① 在烬岚走廊或霜喉港听到教科书说法",
+        "② 从旧邮车残骸取得一枚停走时刻牌",
+        "③ 对照配给中心登记簿上的「灾前年份」栏"
+      ],
+      "character_cost": "老工户发现自家记事本上的年份与教科书差了两年，被邻里当作记错",
+      "digestion_scenes": "暖房里为「到底哪一年」吵一架，没人能定论",
+      "faction_impact": "无格局变化；只建立「谁都以为自己知道」的基线",
+      "related_flags": [
+        "幕一_真相_L1_民间版本",
+        "幕一_主线_01_错过"
+      ],
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "layer": "L2",
+      "name": "档案版本",
+      "one_line_truth": "战前气候、粮食、能源已崩，多国合作失败于误判与假情报",
+      "allowed_act": "第二幕中后期",
+      "prototype_default": "锁定",
+      "config_switch": "完整版升至 2",
+      "content_boundary": "战前气候异常、粮食减产、曜核熔心是多国最后合作尝试；谈判破裂与误判叠成灾难",
+      "evidence_chain": [
+        "① 记忆库残片（第二幕·百川汇市地下档案交易）",
+        "② 老兵证词（岳垒关城或归墟哨城）",
+        "③ 辉塔圣座禁书三页互相印证"
+      ],
+      "character_cost": "一位医护骑士发现圣城教科书删过一整年，公开质疑后被调离登记处",
+      "digestion_scenes": "各城改教科书、旧碑前争执、档案管理员被停职",
+      "faction_impact": "解释权从辉塔圣座与虹晶学院评议会手里松动；旧世界档案馆成为所有势力争夺对象",
+      "related_flags": [
+        "幕二_真相_L2_档案版本",
+        "幕二_档案馆_证词_公开"
+      ],
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "layer": "L3",
+      "name": "熔心版本",
+      "one_line_truth": "曜核熔心曾被强行超载自救，热脉冲加剧了核冬天",
+      "allowed_act": "第二幕结尾至第三幕前期",
+      "prototype_default": "锁定",
+      "config_switch": "完整版升至 3",
+      "content_boundary": "核战最猛之夜熔心被强行超载试图护城供暖，热脉冲与辐射尘共同加剧核冬天",
+      "evidence_chain": [
+        "① 曜核熔心外层导热柱的玻璃化断面",
+        "② 炉心机械工会留存的当夜负荷记录",
+        "③ 圣座「沉睡的圣阳」祷文与矿工口述对上时间"
+      ],
+      "character_cost": "信仰圣阳的司炉当场跪在炉前不再敲钟；主张挖掘熔心的学者承认自己在重复旧错",
+      "digestion_scenes": "圣城拆下圣阳像、熔心铁城矿井停工一日、矿工家属在炉门外静坐",
+      "faction_impact": "崇拜熔心者必须面对「圣阳也曾伤人」，憎恨熔心者必须承认「没有熔心当年死的人更多」；开采派与封存派正式分裂",
+      "related_flags": [
+        "幕二_真相_L3_熔心版本",
+        "幕三_熔心_负荷_核对"
+      ],
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "layer": "L4",
+      "name": "守夜版本",
+      "one_line_truth": "守夜协议仍在残缺运行，把新城市的能源与魔法信号误判为敌对目标",
+      "allowed_act": "第三幕中期",
+      "prototype_default": "锁定",
+      "config_switch": "完整版升至 4",
+      "content_boundary": "守夜协议未完全关闭，周期性扫描并误判新城市能源信号、魔法波动与机械集结",
+      "evidence_chain": [
+        "① 停走的旧钟齐鸣时刻与扫描周期吻合",
+        "② 边境预警观测站的残存波形",
+        "③ 一处被误判为敌对目标而遭清洗的旧避难所深巢"
+      ],
+      "character_cost": "观测站值班员发现自己二十年来上报的「邻城异动」全是误报，交出观测日志后离站",
+      "digestion_scenes": "各城关闭对外广播一夜、钟楼被要求校时、亚人长老唱出安抚歌谣的第一段",
+      "faction_impact": "冲突从「人与人」升级为「人与旧时代遗产」；关闭协议须机械参数＋歌谣＋密钥三方共同提供，任一派无法独断",
+      "related_flags": [
+        "幕三_真相_L4_守夜版本",
+        "幕三_守夜协议_密钥_三方"
+      ],
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "layer": "L5",
+      "name": "人性版本",
+      "one_line_truth": "没有大反派，所有人在恐惧中先下手、在贪婪中独占火种",
+      "allowed_act": "第三幕结尾",
+      "prototype_default": "锁定",
+      "config_switch": "完整版升至 5",
+      "content_boundary": "毁灭不是某个武器或疯子，而是所有人在恐惧中先下手、在贪婪中独占火种",
+      "evidence_chain": [
+        "① 战前普通人的日常录音（买菜、接孩子、抱怨天气）",
+        "② 各国签署却未生效的联合供暖协议原件",
+        "③ 录音在一声巨响中中断"
+      ],
+      "character_cost": "没有大反派认罪，只有满屋子沉默的人；曾主张先下手的一方后代把工牌放在桌上",
+      "digestion_scenes": "学校第一次讲完整历史、孩子问「以后怎么办」，大人答「先把今天的饭吃完」",
+      "faction_impact": "主题落地：合作与谦逊；结局由玩家承担，不由旅人代决",
+      "related_flags": [
+        "幕三_真相_L5_人性版本",
+        "幕三_终局_抉择_承担"
+      ],
+      "active_in": [
+        "full"
+      ]
+    }
+  ],
+  "main_beacons": [
+    {
+      "beacon_id": "QST-A1-1",
+      "act": 1,
+      "region": "L5 / N11",
+      "title": "旧邮车残骸（遗物托付）",
+      "onion_layer": "L1",
+      "catchup_variant": "EVT-A1-01-15 追赶变体补回「遗物与多方有关」",
+      "node": "L5 / N11",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A1-2",
+      "act": 1,
+      "region": "L7 / N19",
+      "title": "配给中心登记",
+      "onion_layer": "L1",
+      "catchup_variant": "EVT-A1-01-15 追赶变体补回「登记簿年份差」",
+      "node": "L7 / N19",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A1-3",
+      "act": 1,
+      "region": "L10 / N30",
+      "title": "残响那一页",
+      "onion_layer": "L1",
+      "catchup_variant": "EVT-A1-01-15 追赶变体补回「残响指向巨构」",
+      "node": "L10 / N30",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A1-4",
+      "act": 1,
+      "region": "L13 / N39",
+      "title": "进站前的最后一班（幕末 Boss）",
+      "onion_layer": "L1",
+      "catchup_variant": "幕末 Boss 必达，不设绕开；主题为「第一次看见巨构」",
+      "node": "L13 / N39",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A2-1",
+      "act": 2,
+      "region": "烬岚走廊 → 百川汇市",
+      "title": "入市：遗物在地下档案交易点被认出，多方首次同台",
+      "onion_layer": "L1→L2 起",
+      "catchup_variant": "「被翻过的旅店登记簿」事件补回买主线索",
+      "node": null,
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A2-2",
+      "act": 2,
+      "region": "百川平原／千冠林城",
+      "title": "能源线：热量与魔晶配额争端的证词",
+      "onion_layer": "L2",
+      "catchup_variant": "「道歉的搬运工」事件补回配额单",
+      "node": null,
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A2-3",
+      "act": 2,
+      "region": "岳垒关城／炉心铁城",
+      "title": "记忆线：教科书与老兵证词冲突，同一场战争不同名字",
+      "onion_layer": "L2",
+      "catchup_variant": "「撕掉一页的课本」事件补回冲突点",
+      "node": null,
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A2-4",
+      "act": 2,
+      "region": "归墟哨城／雾钟城",
+      "title": "迁徙线：冰线逼近，各城被迫同席",
+      "onion_layer": "L2→L3",
+      "catchup_variant": "「空出来的避难铺位」事件补回灾变预兆",
+      "node": null,
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A2-5",
+      "act": 2,
+      "region": "万城同席（幕末）",
+      "title": "争吵、钟声与警报；幕末 Boss 为秩序的维护者或打破者，随玩家站队切换",
+      "onion_layer": "L3",
+      "catchup_variant": "必达，不设绕开",
+      "node": null,
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A3-1",
+      "act": 3,
+      "region": "归墟裂谷入口",
+      "title": "深入：玻璃化大地与停走的钟同时出现",
+      "onion_layer": "L3→L4",
+      "catchup_variant": "「剂量计上的旧刻度」事件补回扫描周期",
+      "node": null,
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A3-2",
+      "act": 3,
+      "region": "熔河裂带／极光苔原",
+      "title": "守夜协议苏醒，被误判的旧深巢名单",
+      "onion_layer": "L4",
+      "catchup_variant": "「不该响的防空警报」事件补回误判证据",
+      "node": null,
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A3-3",
+      "act": 3,
+      "region": "曜核熔心外层",
+      "title": "三方密钥／歌谣／参数齐备，抉择前夜",
+      "onion_layer": "L4→L5",
+      "catchup_variant": "「三代人的工牌」事件补回人性层证据",
+      "node": null,
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "beacon_id": "QST-A3-4",
+      "act": 3,
+      "region": "曜核熔心炉口（终局）",
+      "title": "手悬在开关上方，四走向由玩家承担",
+      "onion_layer": "L5",
+      "catchup_variant": "必达；结局谱系见第五节",
+      "node": null,
+      "active_in": [
+        "full"
+      ]
+    }
+  ],
+  "mysteries": [
+    {
+      "mystery": "停走的钟",
+      "planting": "第一幕·L7 配给中心登记簿（旧钟停在同一分钟）",
+      "fermentation": "第二幕各城钟楼对比，新旧钟差被刻意调慢",
+      "recycle": "第三幕·QST-A3-1，与守夜协议扫描周期吻合",
+      "character_cost": "校时人承认自己改慢了钟，为三十年里的错报负责",
+      "act1_status": "埋设",
+      "resolution": "planned",
+      "related_flag": [
+        "幕一_配给中心_旧钟_记下"
+      ]
+    },
+    {
+      "mystery": "无名信件",
+      "planting": "第一幕·EVT-A2-10-12 寻人／留碗牌链（字迹不同的警告）",
+      "fermentation": "第二幕三座城各收到一封，字迹每次不同",
+      "recycle": "第三幕·QST-A3-2，揭示历代旅人的接力网络",
+      "character_cost": "最后一封信的写信人已去世，他的女儿把空白信纸交给旅人",
+      "act1_status": "埋设",
+      "resolution": "planned",
+      "related_flag": [
+        "幕一_留碗牌_无名信_收下"
+      ]
+    },
+    {
+      "mystery": "亚人歌谣",
+      "planting": "第一幕·凛霜雪原支线（孩子哼一半被大人喝止）",
+      "fermentation": "第二幕千冠林城／森垣部落版本差异",
+      "recycle": "第三幕·QST-A3-3，合唱构成熔心安抚仪式的音阶",
+      "character_cost": "禁止孩子唱完的长老承认当年是为了不让人再想起失败",
+      "act1_status": "埋设",
+      "resolution": "planned",
+      "related_flag": [
+        "幕一_雪原_歌谣_听完"
+      ]
+    },
+    {
+      "mystery": "机械说梦话",
+      "planting": "第一幕·L6 压冬票账房旁旧搬运机重复报站名",
+      "fermentation": "第二幕炉心铁城／归墟回收场不同机型说不同日常语句",
+      "recycle": "第三幕·深巢，揭示存储的是战前城市生活备份",
+      "character_cost": "一台老机器被拆解前报出最后一句菜价，修理工关掉了电源",
+      "act1_status": "埋设",
+      "resolution": "planned",
+      "related_flag": [
+        "幕一_账房_旧机_记下"
+      ]
+    },
+    {
+      "mystery": "冰下蓝光",
+      "planting": "第二幕·霜喉港外冰原（随季节移动）",
+      "fermentation": "猎手称冰下河、学者称辐射带、神殿称神迹",
+      "recycle": "第二幕末／第三幕初，与地下热脉冲及迁徙兽群路线吻合",
+      "character_cost": "追踪蓝光的猎导坠入冰裂，用地图换回队友",
+      "act1_status": "未启",
+      "resolution": "planned",
+      "related_flag": [
+        "幕二_冰原_蓝光_测绘"
+      ]
+    },
+    {
+      "mystery": "双月传闻",
+      "planting": "第二幕·雾钟城与曜砂绿洲王城（照片模糊、证词矛盾）",
+      "fermentation": "不同城给出互相矛盾的说法",
+      "recycle": "不回收：永不完全证实也不完全证伪，保留诗意空间",
+      "character_cost": "无；不许强行解释成幻觉或阴谋",
+      "act1_status": "未启",
+      "resolution": "intentional_open",
+      "related_flag": [
+        "幕二_传闻_双月_记下"
+      ]
+    },
+    {
+      "mystery": "空城灯火",
+      "planting": "第二幕·灰烬草原／沉船沼泽（宣布灭亡的城夜里仍有灯）",
+      "fermentation": "商队不敢靠近，情报价逐年上涨",
+      "recycle": "第三幕·归墟裂谷边缘，守城的是自动系统与不愿离开的老人",
+      "character_cost": "老人拒绝撤离，把最后一盏灯留给亡者",
+      "act1_status": "未启",
+      "resolution": "planned",
+      "related_flag": [
+        "幕二_空城_灯火_靠近"
+      ]
+    },
+    {
+      "mystery": "旅人背包里的旧徽章",
+      "planting": "第一幕·开场自带（军人敬礼／神殿皱眉／亚人沉默／商人出高价）",
+      "fermentation": "每幕在不同势力处被认出不同含义",
+      "recycle": "第三幕·QST-A3-3，揭示是战前熔心工程普通工人的工牌，没有特权只有责任",
+      "character_cost": "无特权可继承；旅人只是接过了工人的班",
+      "act1_status": "埋设",
+      "resolution": "planned",
+      "related_flag": [
+        "幕一_开场_旧徽章_保留"
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "ending_id": "E1",
+      "name": "E1 公开",
+      "trigger_flags": [
+        "幕三_真相_L5_人性版本",
+        "幕三_终局_公开",
+        "档案馆／余烬之声支持度 ≥ 档位中"
+      ],
+      "final_boss_form": "「守夜协议·全频段广播体」：不追求击杀，战斗中每回合公开一段战前录音，玩家要在「继续播完」与「强行切断」间取舍；敌方强度随录音段数上升",
+      "final_action": "把全部证据交给所有频段，不挑受众",
+      "world_consequence": "真相公开后大陆陷入短暂混乱，有人拆碑、有人否认；学校第一次讲完整历史，孩子问「以后怎么办」，大人答「先把今天的饭吃完」",
+      "ember_voice_broadcast": "全频段无加密广播，名单补齐",
+      "forbidden_writing": "不写成真相大白后万众欢腾",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "ending_id": "E2",
+      "name": "E2 封存",
+      "trigger_flags": [
+        "幕三_真相_L5_人性版本",
+        "幕三_终局_封存",
+        "归墟回收者／边境预警观测站支持度 ≥ 中"
+      ],
+      "final_boss_form": "「守夜协议·静默闸门」：战斗中炉口逐步关闭，玩家需在限时内把三套封存件（参数／歌谣／密钥）归位，攻击会加速闸门失稳",
+      "final_action": "亲手把熔心与档案一并封入玻璃化岩层，留下「不得重启」的记号",
+      "world_consequence": "城市保住暂时的暖，代价是下一代人仍不知道为什么；哨城的剂量计再没归零，守封人轮值到今天",
+      "ember_voice_broadcast": "播报员只报时，不报名单，留一句「门关着，灯还亮」",
+      "forbidden_writing": "不写成皆大欢喜的稳妥最优解",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "ending_id": "E3",
+      "name": "E3 交给某方",
+      "trigger_flags": [
+        "幕三_真相_L5_人性版本",
+        "幕三_终局_交付",
+        "单一势力声望 ≥ 档位高（可为供暖站工会／辉塔医护骑士团／虹晶学院评议会／旧世界档案馆之一）"
+      ],
+      "final_boss_form": "「守夜协议·代理执行者」：该势力派出的执行者成为 Boss，机制沿用该势力卡池定位与英雄技能，但每回合必须执行一道来自该势力的「优先权指令」，玩家可截下指令改变其目标",
+      "final_action": "把工牌与密钥交给具体的一方，由他承担解释权",
+      "world_consequence": "这一方能点亮更多城，也开始决定哪些档案该公开；旅人不再是见证者，成了某本账的经手人",
+      "ember_voice_broadcast": "广播口径随交付势力变化，另外几方各自停播或另起频段",
+      "forbidden_writing": "不写成「选了正确阵营」；必须出现另一方失去取暖或解释权的画面",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "ending_id": "E4",
+      "name": "E4 亲手销毁",
+      "trigger_flags": [
+        "幕三_真相_L5_人性版本",
+        "幕三_终局_销毁",
+        "熔心负荷证据齐备"
+      ],
+      "final_boss_form": "「守夜协议·最后一炉」：熔心进入不可逆过载，全部环境规则叠加至最高层；玩家的胜利条件不是打倒 Boss，而是在崩解前把热脉冲引离居民区",
+      "final_action": "亲手按下终止，让地下太阳熄灭",
+      "world_consequence": "冰线短期后退又回涨，数座城靠储热熬过三年；人们不再抢同一座炉子，也开始学会自己生火。没有英雄，只有还在的人",
+      "ember_voice_broadcast": "广播中断三分钟，之后播报员重新报时，名单换成「今天谁生起了火」",
+      "forbidden_writing": "不写成毁掉武器后世界立刻变暖",
+      "active_in": [
+        "full"
+      ]
+    }
+  ],
+  "discipline": {
+    "digestion_nodes_min": 2,
+    "no_dream_or_time_travel_shortcut": true,
+    "no_sixth_twist": true,
+    "max_reveal_layer": 5,
+    "act1_truth_lock": "max_reveal_layer=1 时 L2～L5 不得进入运行时事件池与文本池"
+  }
+}

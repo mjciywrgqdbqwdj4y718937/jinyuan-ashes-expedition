@@ -1,0 +1,1222 @@
+{
+  "meta": {
+    "main_beacons": 13,
+    "side_quests": 53,
+    "chain_quests": 5,
+    "state_count": 7,
+    "side_quests_scope": "all_acts"
+  },
+  "quests": [
+    {
+      "quest_id": "QST-A1-1",
+      "act": 1,
+      "type": "main",
+      "beacon_index": 1,
+      "map_node_ref": "MAP-R01-L02N04",
+      "title": "旧邮车残骸（遗物托付）",
+      "missed_flag": "幕一_主线_01_错过",
+      "catchup_event_id": "EVT-A1-01-15",
+      "flag_choices": [
+        "幕一_车站_遗物_交给猎团",
+        "幕一_车站_遗物_交给卫队",
+        "幕一_车站_遗物_自行带走"
+      ]
+    },
+    {
+      "quest_id": "QST-A1-2",
+      "act": 1,
+      "type": "main",
+      "beacon_index": 2,
+      "map_node_ref": "MAP-R01-L03N02",
+      "title": "配给中心登记",
+      "missed_flag": "幕一_主线_02_错过",
+      "catchup_event_id": "EVT-A1-01-02",
+      "flag_choices": [
+        "幕一_车站_遗物_登记",
+        "幕一_车站_遗物_私查"
+      ]
+    },
+    {
+      "quest_id": "QST-A1-3",
+      "act": 1,
+      "type": "main",
+      "beacon_index": 3,
+      "map_node_ref": "MAP-R01-L03N03",
+      "title": "残响那一页",
+      "missed_flag": "幕一_主线_03_错过",
+      "catchup_event_id": "EVT-A1-01-09",
+      "flag_choices": [
+        "幕一_车站_残响_公开",
+        "幕一_车站_残响_封存",
+        "幕一_车站_残响_交档"
+      ]
+    },
+    {
+      "quest_id": "QST-A1-4",
+      "act": 1,
+      "type": "main",
+      "beacon_index": 4,
+      "map_node_ref": "MAP-R01-L04N02",
+      "title": "进站前的最后一班",
+      "missed_flag": "幕一_主线_04_错过",
+      "catchup_event_id": "EVT-A1-01-11",
+      "flag_choices": []
+    }
+  ],
+  "state_machine": [
+    {
+      "state": "未发现",
+      "meaning": "尚未进入触发范围",
+      "enter_condition": "初始态",
+      "allowed_exits": [
+        "已接取"
+      ]
+    },
+    {
+      "state": "已接取",
+      "meaning": "委托人／任务板已接下",
+      "enter_condition": "事件选项、城市委托板、信标触发",
+      "allowed_exits": [
+        "进行中",
+        "已放弃"
+      ]
+    },
+    {
+      "state": "进行中",
+      "meaning": "目标节点或子条件未完成",
+      "enter_condition": "已接取后达成第一步",
+      "allowed_exits": [
+        "待交付",
+        "已失败",
+        "已放弃"
+      ]
+    },
+    {
+      "state": "待交付",
+      "meaning": "目标完成，等待回城／回人交差",
+      "enter_condition": "子条件全部满足",
+      "allowed_exits": [
+        "已完成",
+        "已失败",
+        "已放弃"
+      ]
+    },
+    {
+      "state": "已完成",
+      "meaning": "已结算奖励并写入标记",
+      "enter_condition": "交付动作",
+      "allowed_exits": [
+        "终态"
+      ]
+    },
+    {
+      "state": "已失败",
+      "meaning": "目标节点已过、人物死亡、时限耗尽",
+      "enter_condition": "校验钩子触发",
+      "allowed_exits": [
+        "终态（手记记一笔）"
+      ]
+    },
+    {
+      "state": "已放弃",
+      "meaning": "玩家在任务日志手动放弃并二次确认",
+      "enter_condition": "手动操作＋确认弹窗",
+      "allowed_exits": [
+        "终态"
+      ]
+    }
+  ],
+  "field_contract": [
+    {
+      "field": "quest_id",
+      "type": "string",
+      "description": "稳定主键，如 QST-A1-S01"
+    },
+    {
+      "field": "act",
+      "type": "int",
+      "description": "1／2／3"
+    },
+    {
+      "field": "type",
+      "type": "enum",
+      "description": "main／character／faction／exploration／chain"
+    },
+    {
+      "field": "title",
+      "type": "string",
+      "description": "目标一句话"
+    },
+    {
+      "field": "commissioner",
+      "type": "string",
+      "description": "委托人；无具名则写身份称谓，不编名"
+    },
+    {
+      "field": "target_region",
+      "type": "string",
+      "description": "目标地区 ID 或「在下一地区」"
+    },
+    {
+      "field": "trigger_ref",
+      "type": "string",
+      "description": "触发事件 ID／城市 ID／地图节点"
+    },
+    {
+      "field": "stage_desc_ref",
+      "type": "string",
+      "description": "阶段描述的 text_id，不硬编码正文"
+    },
+    {
+      "field": "objective_flags",
+      "type": "array",
+      "description": "完成所需标记集合"
+    },
+    {
+      "field": "reward_preview",
+      "type": "object",
+      "description": "卡／行囊物／声望／图鉴条目／手记碎片"
+    },
+    {
+      "field": "conflict_with",
+      "type": "array",
+      "description": "明示得罪的势力 ID（任务板可见）"
+    },
+    {
+      "field": "failed_flag",
+      "type": "string",
+      "description": "失败写入标记，供变体事件读取"
+    },
+    {
+      "field": "state_default",
+      "type": "string",
+      "description": "默认 未发现"
+    },
+    {
+      "field": "source",
+      "type": "string",
+      "description": "出处（卷号／设定库 ID／事件 ID）"
+    }
+  ],
+  "ui_rules": {
+    "pin_limit": 3,
+    "main_always_pinned": true,
+    "abandon_requires_confirm": true,
+    "failure_no_stat_penalty": true,
+    "conflict_disclosed_on_board": true
+  },
+  "flag_namespace": {
+    "note": "主线信标的 missed_flag 与 flag_choices 属任务状态机独立命名空间，由 quests_full.json 自身维护，不引用 tags_full.json 的事件标记；两套命名空间互不解析",
+    "event_flags_table": "tags_full.json",
+    "quest_flags_owner": "quests_full.json / state_machine"
+  },
+  "side_quests": [
+    {
+      "quest_id": "QST-R01-01",
+      "title": "错开的时刻表",
+      "type": "人物支线",
+      "act": 1,
+      "region_id": "region-01",
+      "goal": "替铁路卫队找回失窃的夜班调度页",
+      "reward": "声望＋3、卡「准点发车」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R01-02",
+      "title": "客帘之约",
+      "type": "势力支线",
+      "act": 1,
+      "region_id": "region-01",
+      "goal": "给暖房远客位补一道不透灰的厚帘",
+      "reward": "声望＋2、行囊物「灰尺」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R01-03",
+      "title": "没发出去的那条",
+      "type": "探索支线",
+      "act": 1,
+      "region_id": "region-01",
+      "goal": "查清旧手机里未发消息的收件人",
+      "reward": "信息标记＋卡「未发消息」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R02-01",
+      "title": "半车煤的账",
+      "type": "人物支线",
+      "act": 1,
+      "region_id": "region-02",
+      "goal": "替供暖站工会把压冬票送到位",
+      "reward": "声望＋3、卡「压冬票」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R02-02",
+      "title": "走失的雪橇犬",
+      "type": "势力支线",
+      "act": 1,
+      "region_id": "region-02",
+      "goal": "沿冰裂缝找回猎团走失的挽犬",
+      "reward": "人物图鉴＋卡「雪橇队」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R02-03",
+      "title": "数灯的第三站",
+      "type": "探索支线",
+      "act": 1,
+      "region_id": "region-02",
+      "goal": "找到童谣里第三站对应的旧灯柱",
+      "reward": "行囊物「记火木」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R03-01",
+      "title": "偏了半指的靶",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-03",
+      "goal": "替镜面工程师协会校正阵列主靶",
+      "reward": "声望＋3、卡「镜面校光」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R03-02",
+      "title": "一勺病号水",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-03",
+      "goal": "替分水人补齐缺页的水簿",
+      "reward": "人物图鉴＋卡「水票」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R03-03",
+      "title": "两把火是谁点的",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-03",
+      "goal": "比对长夜传说与旧历算残页",
+      "reward": "信息标记＋卡「页对不上」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R04-01",
+      "title": "漏记的那一潮",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-04",
+      "goal": "替互助会补回潮簿缺页",
+      "reward": "声望＋3、卡「潮簿抄页」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R04-02",
+      "title": "船屋的第三道缝",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-04",
+      "goal": "替船屋修补人找齐木楔",
+      "reward": "人物图鉴＋卡「沉城沿船屋」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R04-03",
+      "title": "钟声里的名字",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-04",
+      "goal": "查清旧钟机记录的名字来自哪次沉船",
+      "reward": "信息标记＋卡「会记名字的机器」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R05-01",
+      "title": "补一包都没有采地的药",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-05",
+      "goal": "替药师议会追回漏签的药包",
+      "reward": "声望＋3、卡「药签」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R05-02",
+      "title": "迁移路线上的旧铃",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-05",
+      "goal": "替传信手找回兽栏迁移用的旧铃",
+      "reward": "人物图鉴＋卡「羽翼系信使」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R05-03",
+      "title": "免费与专利之间",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-05",
+      "goal": "查清一份种子移栽记录的原始去向",
+      "reward": "信息标记＋卡「种子守望者」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R06-01",
+      "title": "少了一页的拆单",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-06",
+      "goal": "替机械工会补齐设备拆单",
+      "reward": "声望＋3、卡「拆单对位」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R06-02",
+      "title": "旧义肢的件号",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-06",
+      "goal": "替康复师找回一只失联义肢的编号",
+      "reward": "人物图鉴＋卡「铁躯康复师」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R06-03",
+      "title": "自动驾驶队列的终点",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-06",
+      "goal": "查清残骸队列原本开往哪一站",
+      "reward": "信息标记＋卡「自动驾驶残骸队列」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R07-01",
+      "title": "两本对不上的赈济册",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-07",
+      "goal": "替账目改革派核对一页缺章账",
+      "reward": "声望＋3、卡「校核账页」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R07-02",
+      "title": "第一碗给谁",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-07",
+      "goal": "替送汤人把汤送到最冷的一处暖位",
+      "reward": "人物图鉴＋卡「远客位」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R07-03",
+      "title": "洗阶灯是谁添的油",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-07",
+      "goal": "追查一盏无名灯的登记来源",
+      "reward": "信息标记＋卡「洗阶灯」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R08-01",
+      "title": "改了三遍的牌价",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-08",
+      "goal": "替港务议会核对一天三次的价签",
+      "reward": "声望＋3、卡「牌价板」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R08-02",
+      "title": "铅封上的手印",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-08",
+      "goal": "替验舱员找出被调包的铅封",
+      "reward": "人物图鉴＋卡「验舱单」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R08-03",
+      "title": "号外留的那一行",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-08",
+      "goal": "查清铅字巷每版留白写给谁",
+      "reward": "信息标记＋卡「号外铅字」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R09-01",
+      "title": "少报的一个人",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-09",
+      "goal": "替矿工兄弟会核清下井人数",
+      "reward": "声望＋3、卡「矿山救援队」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R09-02",
+      "title": "三代住哪",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-09",
+      "goal": "替申诉代办补齐一份外垒户籍证明",
+      "reward": "人物图鉴＋卡「外垒申诉状」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R09-03",
+      "title": "索灯为什么灭",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-09",
+      "goal": "查清缆车尾索灯熄灭的那一班",
+      "reward": "信息标记＋卡「索灯」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R10-01",
+      "title": "第三格剂量",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-10",
+      "goal": "替评议会查清一份超量记录",
+      "reward": "声望＋3、卡「剂量计」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R10-02",
+      "title": "少一行的提纯簿",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-10",
+      "goal": "替学徒补齐杂质记录",
+      "reward": "人物图鉴＋卡「提纯学徒」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R10-03",
+      "title": "封存的索书卡",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-10",
+      "goal": "追查只读封存档案的最后借阅人",
+      "reward": "信息标记＋卡「抄书廊残响」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R11-01",
+      "title": "贴错的一色印",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-11",
+      "goal": "替回收者公会复核一批待拆旧物",
+      "reward": "声望＋3、卡「印单复核」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R11-02",
+      "title": "刻错一笔的名字",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-11",
+      "goal": "替抄名匠核对碑文原稿",
+      "reward": "人物图鉴＋卡「碑灯」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R11-03",
+      "title": "最后一次报落",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-11",
+      "goal": "查清报落记录页脚的风向",
+      "reward": "信息标记＋卡「报落记录」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R12-01",
+      "title": "少签的一杆秤",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-12",
+      "goal": "替汇市补挂误差签重开一摊",
+      "reward": "声望＋3、卡「误差签」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R12-02",
+      "title": "留碗牌的汤底",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-12",
+      "goal": "替合汤摊主找齐分锅用的旧汤引",
+      "reward": "人物图鉴＋卡「留碗牌」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R12-03",
+      "title": "岔口灯的第一夜",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-12",
+      "goal": "查清岔口灯是谁最先点起",
+      "reward": "信息标记＋卡「岔口灯」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R13-01",
+      "title": "第二遍点名",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-13",
+      "goal": "替转场领队找回掉队的人",
+      "reward": "声望＋3、卡「转场号」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R13-02",
+      "title": "给空屋点灯",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-13",
+      "goal": "替点灯人把一整排空城灯点亮",
+      "reward": "人物图鉴＋卡「空城灯火」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R13-03",
+      "title": "草痕指向哪里",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-13",
+      "goal": "按草痕追查兽群改道的原因",
+      "reward": "信息标记＋卡「草痕看辙」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R14-01",
+      "title": "少了一份的分账",
+      "type": "人物支线",
+      "act": 2,
+      "region_id": "region-14",
+      "goal": "替分账见证人补齐第六份",
+      "reward": "声望＋3、卡「沉船分账」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R14-02",
+      "title": "水涨一尺",
+      "type": "势力支线",
+      "act": 2,
+      "region_id": "region-14",
+      "goal": "替点灯人重新标定涨水线",
+      "reward": "人物图鉴＋卡「潮位灯」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R14-03",
+      "title": "潜下去之前",
+      "type": "探索支线",
+      "act": 2,
+      "region_id": "region-14",
+      "goal": "查清打捞队绳牌的回检周期",
+      "reward": "信息标记＋卡「打捞绳牌」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R15-01",
+      "title": "校不上的尾数",
+      "type": "人物支线",
+      "act": 3,
+      "region_id": "region-15",
+      "goal": "替观测站复核昨夜读数",
+      "reward": "声望＋3、卡「静夜读数」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R15-02",
+      "title": "守夜人的炉门",
+      "type": "势力支线",
+      "act": 3,
+      "region_id": "region-15",
+      "goal": "替守夜人把炉门温度交代给下一班",
+      "reward": "人物图鉴＋卡「极光静夜」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R15-03",
+      "title": "旧波形来自哪一夜",
+      "type": "探索支线",
+      "act": 3,
+      "region_id": "region-15",
+      "goal": "比对守夜协议与旧报落页",
+      "reward": "信息标记＋卡「守夜协议」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R16-01",
+      "title": "最后一炉的火样",
+      "type": "人物支线",
+      "act": 3,
+      "region_id": "region-16",
+      "goal": "替守炉人把火样送进封样匣",
+      "reward": "声望＋3、卡「火样铁片」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R16-02",
+      "title": "水边石阶的座次",
+      "type": "势力支线",
+      "act": 3,
+      "region_id": "region-16",
+      "goal": "替议事记录人还原一次争火之会",
+      "reward": "人物图鉴＋卡「温泉议事」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-R16-03",
+      "title": "最终一页的编号",
+      "type": "探索支线",
+      "act": 3,
+      "region_id": "region-16",
+      "goal": "查清绝件档案的最后一页去向",
+      "reward": "信息标记＋卡「页对不上的最终一页」",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设定库；卷三十·人间白天志"
+    },
+    {
+      "quest_id": "QST-CHAIN-01",
+      "title": "余烬之声的三班广播",
+      "type": "连锁支线",
+      "act": "1-3",
+      "region_id": null,
+      "goal": "三幕各回应一次地下电台广播，改变终局广播内容",
+      "reward": "终局广播文本分支",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设计文档 7.2；14 号支线设计"
+    },
+    {
+      "quest_id": "QST-CHAIN-02",
+      "title": "无名信件的三处落款",
+      "type": "连锁支线",
+      "act": "1-3",
+      "region_id": null,
+      "goal": "三幕各查一处落款印章，拼出遗物流转链",
+      "reward": "L2/L3 证据链标记",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设计文档 7.2；14 号支线设计"
+    },
+    {
+      "quest_id": "QST-CHAIN-03",
+      "title": "旅人工牌的三次登记",
+      "type": "连锁支线",
+      "act": "1-3",
+      "region_id": null,
+      "goal": "每幕在一座城市登记一次工牌，决定三出发地声望差异",
+      "reward": "城市声望档位",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设计文档 7.2；14 号支线设计"
+    },
+    {
+      "quest_id": "QST-CHAIN-04",
+      "title": "借火炉债的跨区账",
+      "type": "连锁支线",
+      "act": "1-3",
+      "region_id": null,
+      "goal": "在烬岚走廊借出的火，到凛霜雪原与炉心盆地各遇一次讨账",
+      "reward": "炉债人情链标记",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设计文档 7.2；14 号支线设计"
+    },
+    {
+      "quest_id": "QST-CHAIN-05",
+      "title": "滤芯试纸与留碗牌",
+      "type": "连锁支线",
+      "act": "1-3",
+      "region_id": null,
+      "goal": "把净水试纸与热汤留碗牌带过三幕，解锁终局的一碗汤",
+      "reward": "终局人情回收",
+      "state_machine": [
+        "未发现",
+        "已接取",
+        "进行中",
+        "待交付",
+        "已完成",
+        "已失败",
+        "已放弃"
+      ],
+      "source": "设计文档 7.2；14 号支线设计"
+    }
+  ]
+}

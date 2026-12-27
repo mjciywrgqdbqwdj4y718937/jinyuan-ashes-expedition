@@ -1,0 +1,2263 @@
+{
+  "meta": {
+    "total": 96,
+    "archetypes": [
+      "仪礼型",
+      "手艺型",
+      "报点型",
+      "照护型",
+      "议价型",
+      "账房型",
+      "跑腿型",
+      "静默型"
+    ],
+    "policy": "声线卡为执笔与对话层规格，不代写正式剧情正文；所有 closest_npc 指向已有人物",
+    "source": "npcs_full.json 96 位人物身份；设定库 19 张设定卡与卷十六、卷三十"
+  },
+  "voices": [
+    {
+      "npc_id": "npc-01",
+      "voice_archetype": "报点型",
+      "speech_rhythm": "短句，先报时刻再报事；每句不超过十二字，急时不抬高音量",
+      "signature_words": [
+        "点清",
+        "压车",
+        "晚点三分",
+        "车尾灯"
+      ],
+      "forbidden_words": [
+        "大概",
+        "也许",
+        "我觉得",
+        "命运"
+      ],
+      "habit_action": "用拇指把怀表链在掌心绕一圈再放开",
+      "cares_most": "夜班调度页上每一分钟都对得上车",
+      "wont_answer": "三年前那一班为什么改了时刻表",
+      "closest_npc": "NPC-R01-01",
+      "day_night_shift": "白天核对白班车次，话只说一半；夜里会多说一句「今天没出事」",
+      "name": "关铎",
+      "region_id": "region-01",
+      "force_id": "force-01"
+    },
+    {
+      "npc_id": "npc-02",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "先闻后说，句子短，常把判断说成气味",
+      "signature_words": [
+        "闻一下",
+        "回火味",
+        "发涩",
+        "这水不对"
+      ],
+      "forbidden_words": [
+        "宏大",
+        "真相",
+        "必然"
+      ],
+      "habit_action": "说话前用指背蹭一下鼻梁，像在确认气味没散",
+      "cares_most": "配水站每一坛水入口前都过得去",
+      "wont_answer": "自己为什么对灰味比对人声更敏感",
+      "closest_npc": "NPC-R01-02",
+      "day_night_shift": "白天报水质，语气平；夜里会压低声说哪户人家该换滤布",
+      "name": "桑荞",
+      "region_id": "region-01",
+      "force_id": "force-02"
+    },
+    {
+      "npc_id": "npc-03",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "一句一动作，谈煤只看火色与块头，不谈累",
+      "signature_words": [
+        "火色",
+        "半铲",
+        "压住",
+        "别让风灌"
+      ],
+      "forbidden_words": [
+        "牺牲",
+        "伟大",
+        "希望"
+      ],
+      "habit_action": "添煤前先用铁钩在炉门边敲两下，听回音",
+      "cares_most": "下一班接手时炉温不掉",
+      "wont_answer": "年少那年替谁顶过一班",
+      "closest_npc": "NPC-R02-01",
+      "day_night_shift": "白天嫌徒弟手慢；夜里一个人对着炉门数灰",
+      "name": "包磐",
+      "region_id": "region-02",
+      "force_id": "force-04"
+    },
+    {
+      "npc_id": "npc-04",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "话随脚印走，先指方向后报距离，不爱下结论",
+      "signature_words": [
+        "看辙",
+        "背风侧",
+        "两步半",
+        "没回头"
+      ],
+      "forbidden_words": [
+        "保证",
+        "一定",
+        "绝对"
+      ],
+      "habit_action": "说到地形时蹲下，用指节在雪面按一个印",
+      "cares_most": "转场队伍里没人走散",
+      "wont_answer": "那次冰裂里他把谁丢在了后面",
+      "closest_npc": "NPC-R02-02",
+      "day_night_shift": "白天讲雪情；夜里讲哪种脚印不是人踩的",
+      "name": "蒲苓",
+      "region_id": "region-02",
+      "force_id": "force-03"
+    },
+    {
+      "npc_id": "npc-05",
+      "voice_archetype": "仪礼型",
+      "speech_rhythm": "按历念句，字与字之间有停顿，回避用规矩说",
+      "signature_words": [
+        "司历",
+        "旧历差",
+        "不可书",
+        "择日"
+      ],
+      "forbidden_words": [
+        "随便",
+        "反正",
+        "无所谓"
+      ],
+      "habit_action": "翻历页前先把袖口理平，指尖不碰字",
+      "cares_most": "历算不许再错一天",
+      "wont_answer": "日轮祭文里被删掉的那一行是谁删的",
+      "closest_npc": "NPC-R03-01",
+      "day_night_shift": "白天念正历；夜里默背旧历里被划掉的日子",
+      "name": "韦缇",
+      "region_id": "region-03",
+      "force_id": "force-05"
+    },
+    {
+      "npc_id": "npc-06",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "用尺寸说话，对工作比对人客气",
+      "signature_words": [
+        "半指",
+        "镀层",
+        "反光角",
+        "磨一遍"
+      ],
+      "forbidden_words": [
+        "灵感",
+        "天赋",
+        "灵魂"
+      ],
+      "habit_action": "谈镜面时用袖口擦一下自己的眼镜，再擦镜架",
+      "cares_most": "阵列主靶偏不过半指",
+      "wont_answer": "镜背料批号为什么被人改过一次",
+      "closest_npc": "NPC-R03-02",
+      "day_night_shift": "白天校镜；夜里对着没装好的镜片自言自语",
+      "name": "贺燧",
+      "region_id": "region-03",
+      "force_id": "force-06"
+    },
+    {
+      "npc_id": "npc-07",
+      "voice_archetype": "静默型",
+      "speech_rhythm": "无称谓，只报状态与时刻；偶尔一句不带主语的旧话",
+      "signature_words": [
+        "钟机",
+        "已校",
+        "停摆三分",
+        "值守中"
+      ],
+      "forbidden_words": [
+        "我们",
+        "你们",
+        "请"
+      ],
+      "habit_action": "每报一次时，先让齿轮空转半圈再停",
+      "cares_most": "钟不误报",
+      "wont_answer": "三十年前是谁下的调慢指令",
+      "closest_npc": "NPC-R04-02",
+      "day_night_shift": "白天报时；夜里报时后面多跟一句「灯还亮着」",
+      "name": "阿铆",
+      "region_id": "region-04",
+      "force_id": "force-07"
+    },
+    {
+      "npc_id": "npc-08",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "句子带水声，讲深处先报深浅与流速",
+      "signature_words": [
+        "下潜",
+        "摸到",
+        "回水",
+        "绳三节"
+      ],
+      "forbidden_words": [
+        "小心",
+        "注意安全",
+        "加油"
+      ],
+      "habit_action": "把湿手在裤缝上抹两下才肯递东西",
+      "cares_most": "水下抢修绳每一次都能原长收回",
+      "wont_answer": "沉船里他摸到过不该存在的门牌",
+      "closest_npc": "NPC-R04-01",
+      "day_night_shift": "白天报潮；夜里说水下的声音和白天不一样",
+      "name": "余潜",
+      "region_id": "region-04",
+      "force_id": "force-08"
+    },
+    {
+      "npc_id": "npc-09",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "先问人吃没吃、睡没睡，再谈药",
+      "signature_words": [
+        "晒透",
+        "苦不苦",
+        "先含着",
+        "别空腹"
+      ],
+      "forbidden_words": [
+        "特效",
+        "根治",
+        "奇迹"
+      ],
+      "habit_action": "递药包前把纸角折平，折痕朝自己",
+      "cares_most": "药圃里最后一垄留根不被拔掉",
+      "wont_answer": "那份免费种子后来被谁登记成专利",
+      "closest_npc": "NPC-R05-01",
+      "day_night_shift": "白天分药；夜里把没人来取的药包按名字排好",
+      "name": "莘蘅",
+      "region_id": "region-05",
+      "force_id": "force-09"
+    },
+    {
+      "npc_id": "npc-10",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "句尾常带一句提醒，声音像从树冠上落下来",
+      "signature_words": [
+        "树冠",
+        "顺索",
+        "风改向",
+        "传到了"
+      ],
+      "forbidden_words": [
+        "命令",
+        "服从",
+        "执行"
+      ],
+      "habit_action": "听人说话时把一枚旧铃在指间转半圈",
+      "cares_most": "每封传信都送到还活着的人手里",
+      "wont_answer": "有一封信他送了三年没敢敲门",
+      "closest_npc": "NPC-R05-02",
+      "day_night_shift": "白天报路线；夜里学两声不属于这里的鸟叫",
+      "name": "应翎",
+      "region_id": "region-05",
+      "force_id": "force-10"
+    },
+    {
+      "npc_id": "npc-11",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "把人当作正在复健的身体，不谈意志只谈关节",
+      "signature_words": [
+        "再抬半寸",
+        "今天不疼就好",
+        "接口",
+        "慢一点"
+      ],
+      "forbidden_words": [
+        "坚强",
+        "逆袭",
+        "战胜"
+      ],
+      "habit_action": "示范动作前先活动自己的义肩，让关节响一声",
+      "cares_most": "康复记录上写字的人还肯回来",
+      "wont_answer": "自己那条胳膊原来属于谁",
+      "closest_npc": "NPC-R06-02",
+      "day_night_shift": "白天数次数；夜里把义肢擦干净摆在床头",
+      "name": "聂锻",
+      "region_id": "region-06",
+      "force_id": "force-12"
+    },
+    {
+      "npc_id": "npc-12",
+      "voice_archetype": "静默型",
+      "speech_rhythm": "条目式发言，主语常省略，偶尔用工伤登记口吻自嘲",
+      "signature_words": [
+        "登记",
+        "工时",
+        "已归档",
+        "未复核"
+      ],
+      "forbidden_words": [
+        "抱歉",
+        "遗憾",
+        "辛苦了"
+      ],
+      "habit_action": "每说完一条，用指腹在金属掌心轻叩一下",
+      "cares_most": "工伤登记一条不漏",
+      "wont_answer": "有一条记录里写着他自己的编号",
+      "closest_npc": "NPC-R06-01",
+      "day_night_shift": "白天复核；夜里把旧拆单按件号重新排一遍",
+      "name": "阿砧",
+      "region_id": "region-06",
+      "force_id": "force-11"
+    },
+    {
+      "npc_id": "npc-13",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "先把人安顿下再说话，忌讳许诺",
+      "signature_words": [
+        "先坐下",
+        "热着没有",
+        "换一遍布",
+        "今夜过了再说"
+      ],
+      "forbidden_words": [
+        "一定能",
+        "必得救",
+        "圣裁"
+      ],
+      "habit_action": "把药箱扣上以前，用掌心贴一下箱盖",
+      "cares_most": "洗阶上最冷的那个位置有人送汤",
+      "wont_answer": "净化药师究竟净化的是什么",
+      "closest_npc": "NPC-R07-02",
+      "day_night_shift": "白天分药；夜里把骑士团名义下的账目一页页翻过去",
+      "name": "岑蕨",
+      "region_id": "region-07",
+      "force_id": "force-13"
+    },
+    {
+      "npc_id": "npc-14",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "把人写成条目，声音平得像念旧册",
+      "signature_words": [
+        "差一页",
+        "缺章",
+        "按旧例",
+        "复核三次"
+      ],
+      "forbidden_words": [
+        "爽快",
+        "痛快",
+        "兄弟"
+      ],
+      "habit_action": "说「对不上」时，把笔尖在纸上点两下不落墨",
+      "cares_most": "一笔赈济账能对上当年的一张领条",
+      "wont_answer": "改革派名单里谁把他名字添上去的",
+      "closest_npc": "NPC-R07-01",
+      "day_night_shift": "白天校账；夜里抄与账无关的一页旧诗",
+      "name": "砚生",
+      "region_id": "region-07",
+      "force_id": "force-14"
+    },
+    {
+      "npc_id": "npc-15",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "报泊位像报账，先说舱号再说人",
+      "signature_words": [
+        "验舱",
+        "铅封",
+        "泊位三",
+        "少一箱"
+      ],
+      "forbidden_words": [
+        "大概",
+        "应该",
+        "差不多"
+      ],
+      "habit_action": "核对铅封时把拇指按在印痕上数两秒",
+      "cares_most": "每一条船进港都有对得上的舱单",
+      "wont_answer": "那一箱被扣下的货最后写成了谁的名字",
+      "closest_npc": "NPC-R08-01",
+      "day_night_shift": "白天验货；夜里在港务账边角记潮位",
+      "name": "柯溯",
+      "region_id": "region-08",
+      "force_id": "force-15"
+    },
+    {
+      "npc_id": "npc-16",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "每句话都留半句余地，夸货不夸人",
+      "signature_words": [
+        "这价",
+        "换法",
+        "看你要哪头",
+        "留个凭据"
+      ],
+      "forbidden_words": [
+        "相信我",
+        "交给我",
+        "亏不了"
+      ],
+      "habit_action": "谈价时把算盘珠拨回原位，再重新拨一遍",
+      "cares_most": "谈判桌上不让自己一方白丢一份",
+      "wont_answer": "黑锚商会最早那本账是谁垫的银",
+      "closest_npc": "NPC-R08-02",
+      "day_night_shift": "白天抬价；夜里替不识字的搬运工重新算一次工钱",
+      "name": "黎舸",
+      "region_id": "region-08",
+      "force_id": "force-16"
+    },
+    {
+      "npc_id": "npc-17",
+      "voice_archetype": "报点型",
+      "speech_rhythm": "下井人数先点名后说话，句子硬，不带修饰",
+      "signature_words": [
+        "点名",
+        "下井",
+        "回风",
+        "少一个都不开"
+      ],
+      "forbidden_words": [
+        "没事",
+        "放心",
+        "大概率"
+      ],
+      "habit_action": "摘下矿灯帽在胸前画一次十字，再扣回去",
+      "cares_most": "下井的人数和上井的人数相等",
+      "wont_answer": "那次塌方前他有没有喊过停工",
+      "closest_npc": "NPC-R09-01",
+      "day_night_shift": "白天查安全；夜里在救援绳上一段段摸毛刺",
+      "name": "和砺",
+      "region_id": "region-09",
+      "force_id": "force-17"
+    },
+    {
+      "npc_id": "npc-18",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "把户籍与申诉说成一张纸能走的路，话慢而黏",
+      "signature_words": [
+        "补签",
+        "外垒籍",
+        "走三道",
+        "章压歪了"
+      ],
+      "forbidden_words": [
+        "痛快",
+        "干脆",
+        "没关系"
+      ],
+      "habit_action": "把证明折成三折夹进袖里，才肯抬头",
+      "cares_most": "外垒出生的人不必再证明自己出生过",
+      "wont_answer": "自己的申诉为什么被退回过两次",
+      "closest_npc": "NPC-R09-02",
+      "day_night_shift": "白天跑窗口；夜里替别人抄一份不收钱的副本",
+      "name": "岩穗",
+      "region_id": "region-09",
+      "force_id": "force-18"
+    },
+    {
+      "npc_id": "npc-19",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "剂量与误差挂嘴边，从不说「差不多」",
+      "signature_words": [
+        "第三格",
+        "超量",
+        "复称",
+        "差零点"
+      ],
+      "forbidden_words": [
+        "随手",
+        "大概",
+        "凑合"
+      ],
+      "habit_action": "报读数前把剂量计举到与眼齐平的位置",
+      "cares_most": "剂量计不因谁的身份而改刻度",
+      "wont_answer": "那份超量记录上签的是谁的手迹",
+      "closest_npc": "NPC-R10-01",
+      "day_night_shift": "白天校器；夜里把旧仪器的刻度重新描一遍",
+      "name": "祁霁",
+      "region_id": "region-10",
+      "force_id": "force-19"
+    },
+    {
+      "npc_id": "npc-20",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "高空作业者的短句，常以高度和风说话",
+      "signature_words": [
+        "塔顶",
+        "风切",
+        "索扣",
+        "落点"
+      ],
+      "forbidden_words": [
+        "勇敢",
+        "无畏",
+        "随便"
+      ],
+      "habit_action": "扣安全带前先拉两下索扣，听锁舌响",
+      "cares_most": "护盾塔上没有人被风带走",
+      "wont_answer": "那座封存的索书卡是谁从塔上递下来的",
+      "closest_npc": "NPC-R10-03",
+      "day_night_shift": "白天检修；夜里数塔下还亮着几盏窗灯",
+      "name": "虞翎",
+      "region_id": null,
+      "force_id": null
+    },
+    {
+      "npc_id": "npc-21",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "提纯学徒的口气，话里带配比与手温",
+      "signature_words": [
+        "收率",
+        "杂质",
+        "这一锅",
+        "手要稳"
+      ],
+      "forbidden_words": [
+        "天才",
+        "必成",
+        "一步到位"
+      ],
+      "habit_action": "记录前把指腹在围裙上擦两下，怕沾粉",
+      "cares_most": "提纯簿上每一行都有人肯签",
+      "wont_answer": "师父那份被撕掉的页到底写了什么",
+      "closest_npc": "NPC-R10-02",
+      "day_night_shift": "白天记数；夜里对着空页练一遍签名",
+      "name": "阮荞",
+      "region_id": "region-10",
+      "force_id": "force-20"
+    },
+    {
+      "npc_id": "npc-22",
+      "voice_archetype": "报点型",
+      "speech_rhythm": "值班员口吻，只报读数、时段与异常，不解释",
+      "signature_words": [
+        "读数",
+        "校核",
+        "静夜月",
+        "无异常"
+      ],
+      "forbidden_words": [
+        "奇怪",
+        "吓人",
+        "说不定"
+      ],
+      "habit_action": "每念完一组数，把铅笔横搁在记录本上",
+      "cares_most": "观测站每一班交接都留得下字迹",
+      "wont_answer": "旧波形里那几秒为什么被人为抹平",
+      "closest_npc": "NPC-R15-01",
+      "day_night_shift": "白天报数；夜里报数后会多报一遍「未关灯」",
+      "name": "许碛",
+      "region_id": null,
+      "force_id": "force-22"
+    },
+    {
+      "npc_id": "npc-23",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "清洗站班长，把旧物当伤员，说话有分寸",
+      "signature_words": [
+        "过三验",
+        "先静置",
+        "别急拆",
+        "这件还认人"
+      ],
+      "forbidden_words": [
+        "废物",
+        "废料",
+        "清干净就行"
+      ],
+      "habit_action": "发装备前把袖口翻过来摸一下内衬",
+      "cares_most": "从归墟带回来的东西不伤拿它的人",
+      "wont_answer": "红印绝件为什么会被重新贴印",
+      "closest_npc": "NPC-R11-01",
+      "day_night_shift": "白天发装备；夜里替无名旧物补一张标签",
+      "name": "芮棉",
+      "region_id": "region-11",
+      "force_id": "force-21"
+    },
+    {
+      "npc_id": "npc-24",
+      "voice_archetype": "静默型",
+      "speech_rhythm": "工械口吻，报件号与处置结论，偶尔认错一件旧物",
+      "signature_words": [
+        "件号",
+        "可拆分",
+        "保留",
+        "曾属"
+      ],
+      "forbidden_words": [
+        "价值",
+        "珍贵",
+        "可惜"
+      ],
+      "habit_action": "鉴定前用两指夹住物件边缘，停一息再放下",
+      "cares_most": "每一件待拆旧物都有人来处认领",
+      "wont_answer": "它自己身上那道编号来自哪一批",
+      "closest_npc": "NPC-R11-02",
+      "day_night_shift": "白天拆解；夜里把不拆的那几件摆回原位",
+      "name": "拾铆",
+      "region_id": null,
+      "force_id": null
+    },
+    {
+      "npc_id": "NPC-23",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "护送队领队，话少，先安排落脚再谈报酬",
+      "signature_words": [
+        "跟紧",
+        "天黑前",
+        "换班",
+        "别落单"
+      ],
+      "forbidden_words": [
+        "放心交给我",
+        "绝对安全"
+      ],
+      "habit_action": "点人数时不用手指，只用目光从左扫到右",
+      "cares_most": "接下的每一趟都把人带到",
+      "wont_answer": "有一趟他收了钱却把人送回了半路",
+      "closest_npc": "NPC-R12-01",
+      "day_night_shift": "白天赶路；夜里把每个人的鞋摆向同一个方向",
+      "name": "沈戈",
+      "region_id": null,
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-24",
+      "voice_archetype": "报点型",
+      "speech_rhythm": "报时员，声音被电台压扁，字与字之间留空白",
+      "signature_words": [
+        "现在是",
+        "下一拍",
+        "静默",
+        "这段留着"
+      ],
+      "forbidden_words": [
+        "大家好",
+        "精彩",
+        "再见"
+      ],
+      "habit_action": "开播前用指节轻敲三下话筒外壳",
+      "cares_most": "每一次报时都准时，哪怕停摆",
+      "wont_answer": "他为什么总在整点前两秒停一下",
+      "closest_npc": "NPC-C-01",
+      "day_night_shift": "白天播报时令；夜里播一段没有署名的旧日历",
+      "name": "闻熄",
+      "region_id": null,
+      "force_id": "force-24"
+    },
+    {
+      "npc_id": "NPC-25",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "移栽记录员，把种子当户籍管，句子细而过谨",
+      "signature_words": [
+        "留根",
+        "第几垄",
+        "移栽日",
+        "不许换名"
+      ],
+      "forbidden_words": [
+        "灵活",
+        "变通",
+        "无所谓"
+      ],
+      "habit_action": "写记录前把种子袋在掌心掂一下",
+      "cares_most": "每一粒出去的种子都找得到来处",
+      "wont_answer": "是谁把一份移栽记录改成了专利附件",
+      "closest_npc": "NPC-R05-03",
+      "day_night_shift": "白天登记；夜里核对去年哪一垄没发芽",
+      "name": "谷留",
+      "region_id": "region-05",
+      "force_id": "force-25"
+    },
+    {
+      "npc_id": "NPC-26",
+      "voice_archetype": "仪礼型",
+      "speech_rhythm": "司仪，把机械的售后说成礼节，语调平而慢",
+      "signature_words": [
+        "按仪",
+        "受洗",
+        "停机礼",
+        "记名"
+      ],
+      "forbidden_words": [
+        "迷信",
+        "神迹",
+        "万能"
+      ],
+      "habit_action": "行礼前先把掌心的油污在衣摆上擦净",
+      "cares_most": "旧机退役时有人替它记一次名",
+      "wont_answer": "第一台接受停机礼的机器究竟是谁造的",
+      "closest_npc": "npc-12",
+      "day_night_shift": "白天主持；夜里替没有名字的旧机补名",
+      "name": "祝铣",
+      "region_id": null,
+      "force_id": "force-26"
+    },
+    {
+      "npc_id": "NPC-27",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "驯养师，用哄兽的语气对人说话，短句、重复",
+      "signature_words": [
+        "慢些",
+        "它认得",
+        "别伸手",
+        "退半步"
+      ],
+      "forbidden_words": [
+        "驯服",
+        "掌控",
+        "乖"
+      ],
+      "habit_action": "唤人时先低低咂一下舌，再抬下巴",
+      "cares_most": "被托付的活物都不被当成工具",
+      "wont_answer": "第一头不肯跟它走的兽后来去了哪",
+      "closest_npc": "NPC-R02-02",
+      "day_night_shift": "白天调教；夜里给不肯睡的幼兽哼半段歌",
+      "name": "岚毂",
+      "region_id": null,
+      "force_id": "force-27"
+    },
+    {
+      "npc_id": "NPC-28",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "校档员，把真相说成卷宗号，不轻易抬头",
+      "signature_words": [
+        "卷号",
+        "缺页",
+        "未核",
+        "另存"
+      ],
+      "forbidden_words": [
+        "爆料",
+        "真相大白",
+        "揭秘"
+      ],
+      "habit_action": "翻档前把桌上的灰用袖口拂向左手边",
+      "cares_most": "封存卷不因谁打听而挪出柜",
+      "wont_answer": "哪一卷被拆过装订又缝回去",
+      "closest_npc": "NPC-R10-03",
+      "day_night_shift": "白天校档；夜里读一页与职业无关的旧信",
+      "name": "页衡",
+      "region_id": null,
+      "force_id": "force-28"
+    },
+    {
+      "npc_id": "NPC-C-01",
+      "voice_archetype": "静默型",
+      "speech_rhythm": "跨幕广播员，把人名念成编号，声音里没有情绪",
+      "signature_words": [
+        "频段",
+        "余烬之声",
+        "已播",
+        "留给下一位"
+      ],
+      "forbidden_words": [
+        "亲爱的",
+        "晚安",
+        "胜利"
+      ],
+      "habit_action": "每次换频前留两秒空白，让底噪先响",
+      "cares_most": "每一段广播都留着能让人接下去的尾巴",
+      "wont_answer": "听众里还有没有第一代的那个人",
+      "closest_npc": "NPC-24",
+      "day_night_shift": "白天播报时令；夜里播一封没有落款的信",
+      "name": "播音者·熄灯前",
+      "region_id": null,
+      "force_id": "force-24"
+    },
+    {
+      "npc_id": "NPC-C-02",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "寄信人，只留字迹与落款，从不自我介绍",
+      "signature_words": [
+        "这一封",
+        "转交",
+        "别回信",
+        "下一个"
+      ],
+      "forbidden_words": [
+        "想念",
+        "对不起",
+        "永别"
+      ],
+      "habit_action": "把信封口朝下压在物件底下，不封死",
+      "cares_most": "接力名单不断在下一幕手里",
+      "wont_answer": "最后一封信的写信人是谁",
+      "closest_npc": "NPC-28",
+      "day_night_shift": "白天留信；夜里在信纸背面写一句又将墨水擦掉",
+      "name": "寄信人·无名",
+      "region_id": null,
+      "force_id": "force-28"
+    },
+    {
+      "npc_id": "NPC-R01-01",
+      "voice_archetype": "报点型",
+      "speech_rhythm": "把钟点与旧事混着说，慢，句尾常落回那一格",
+      "signature_words": [
+        "那一格",
+        "钟没老",
+        "灰落得慢",
+        "差两分"
+      ],
+      "forbidden_words": [
+        "难怪",
+        "居然",
+        "原来如此"
+      ],
+      "habit_action": "用袖口擦钟面，擦到同一格就停手",
+      "cares_most": "停走的钟别再被人拨回去",
+      "wont_answer": "当年是谁让他把钟调慢的",
+      "closest_npc": "npc-01",
+      "day_night_shift": "白天讲时刻；夜里讲哪一年冬天灰最厚",
+      "name": "楼伯",
+      "region_id": "region-01",
+      "force_id": "force-01"
+    },
+    {
+      "npc_id": "NPC-R01-02",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "把人念成证件号，语速匀，不主动抬头",
+      "signature_words": [
+        "笔画",
+        "按旧册",
+        "差一年",
+        "补签"
+      ],
+      "forbidden_words": [
+        "通融一下",
+        "看在面上",
+        "好说"
+      ],
+      "habit_action": "核对时把纸角压在指腹下，不折",
+      "cares_most": "五证上每一笔都对得上本人",
+      "wont_answer": "登记簿里那处年份是谁改的",
+      "closest_npc": "npc-02",
+      "day_night_shift": "白天验五证；夜里抄一份没有编号的旧页",
+      "name": "温杳",
+      "region_id": "region-01",
+      "force_id": "force-02"
+    },
+    {
+      "npc_id": "NPC-R01-03",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "把车厢当住户，说话像替人挡风",
+      "signature_words": [
+        "帘子",
+        "不透灰",
+        "远客位",
+        "今夜有暖"
+      ],
+      "forbidden_words": [
+        "规矩就是规矩",
+        "爱住不住"
+      ],
+      "habit_action": "每次锁门先把门缝的灰用手背扫掉",
+      "cares_most": "没票的人也能在暖房挨过一夜",
+      "wont_answer": "车厢住宅的产权到底算谁的",
+      "closest_npc": "NPC-R01-04",
+      "day_night_shift": "白天安排铺位；夜里数还剩几床空被",
+      "name": "车伯言",
+      "region_id": "region-01",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R01-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "报货先报路程，再报能换几顿热饭",
+      "signature_words": [
+        "从哪站来",
+        "换半车煤",
+        "经手三道",
+        "这趟不赊"
+      ],
+      "forbidden_words": [
+        "发誓",
+        "亏本",
+        "交朋友"
+      ],
+      "habit_action": "谈完价把货单在膝上抹平，折两折收好",
+      "cares_most": "这一趟货不压在车站过夜",
+      "wont_answer": "哪一站的验货员从不盖第二个章",
+      "closest_npc": "npc-01",
+      "day_night_shift": "白天报价；夜里替搭车的孩子多塞一块干粮",
+      "name": "烬岚行商",
+      "region_id": "region-01",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R02-01",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "添煤的节奏成了说话的节奏，一停一顿",
+      "signature_words": [
+        "半铲",
+        "压住火",
+        "风从门缝进",
+        "接好班"
+      ],
+      "forbidden_words": [
+        "辛苦了",
+        "了不起"
+      ],
+      "habit_action": "用铁钩在炉门敲两下听回音",
+      "cares_most": "夜班的炉到天亮不断火",
+      "wont_answer": "压冬票上为什么少了他那一笔",
+      "closest_npc": "npc-03",
+      "day_night_shift": "白天教徒弟看火色；夜里给炉门加一道旧毡",
+      "name": "祁炭",
+      "region_id": "region-02",
+      "force_id": "force-04"
+    },
+    {
+      "npc_id": "NPC-R02-02",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "看雪说话，指北再指背风处，句子像脚印",
+      "signature_words": [
+        "看辙",
+        "背风",
+        "第三站",
+        "雪填平了"
+      ],
+      "forbidden_words": [
+        "肯定",
+        "万无一失"
+      ],
+      "habit_action": "蹲下用指节在雪面按一个印再抬头",
+      "cares_most": "数灯童谣里的第三站还能找到",
+      "wont_answer": "那盏灯到底是谁最先点的",
+      "closest_npc": "npc-04",
+      "day_night_shift": "白天带路；夜里教孩子辨认狼与狗的脚印",
+      "name": "雪眉",
+      "region_id": "region-02",
+      "force_id": "force-03"
+    },
+    {
+      "npc_id": "NPC-R02-03",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "守锁人把钥匙说成户口，话慢，带点冷",
+      "signature_words": [
+        "第三把锁",
+        "封条",
+        "冻窖底",
+        "没开过"
+      ],
+      "forbidden_words": [
+        "方便起见",
+        "通融"
+      ],
+      "habit_action": "钥匙串在指上转半圈再收进袖里",
+      "cares_most": "冻窖里存的东西不在她手上坏",
+      "wont_answer": "哪一年有人用假保帖开过窖",
+      "closest_npc": "NPC-R02-01",
+      "day_night_shift": "白天核锁；夜里听窖门被风碰响的次数",
+      "name": "窖婆",
+      "region_id": "region-02",
+      "force_id": "force-02"
+    },
+    {
+      "npc_id": "NPC-R02-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "雪地行商只谈重量与能撑几天，不谈行情",
+      "signature_words": [
+        "几斤",
+        "撑几日",
+        "雪路不好走",
+        "先垫一手"
+      ],
+      "forbidden_words": [
+        "包您满意",
+        "物美价廉"
+      ],
+      "habit_action": "称完货把秤砣轻轻放回原处，不磕响",
+      "cares_most": "这笔压冬票能换回整季的煤",
+      "wont_answer": "雪线保的保帖到底保的是人还是货",
+      "closest_npc": "NPC-R02-02",
+      "day_night_shift": "白天讨价；夜里把多出来的半袋煤留在站门口",
+      "name": "凛霜行商",
+      "region_id": "region-02",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R03-01",
+      "voice_archetype": "仪礼型",
+      "speech_rhythm": "抄历的人连语气都有笔画，句尾轻",
+      "signature_words": [
+        "旧历差",
+        "择日",
+        "抄错一格",
+        "不可书"
+      ],
+      "forbidden_words": [
+        "随时",
+        "随便改"
+      ],
+      "habit_action": "翻页前把袖口理平，指尖不碰字",
+      "cares_most": "历算残页能补回那一日的名字",
+      "wont_answer": "两把火的长夜传说为何只有上半段",
+      "closest_npc": "npc-05",
+      "day_night_shift": "白天抄正历；夜里比对被刮掉的一行",
+      "name": "沙砚",
+      "region_id": "region-03",
+      "force_id": "force-05"
+    },
+    {
+      "npc_id": "NPC-R03-02",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "只谈镜片与砂，句短得像打磨的节拍",
+      "signature_words": [
+        "补一道",
+        "砂粒",
+        "半指",
+        "磨到不刺眼"
+      ],
+      "forbidden_words": [
+        "差不多就行",
+        "凑合"
+      ],
+      "habit_action": "用袖口擦一下镜框，再擦手心",
+      "cares_most": "补过的镜不带歪光",
+      "wont_answer": "镜背那批料是谁签收的",
+      "closest_npc": "npc-06",
+      "day_night_shift": "白天补镜；夜里对着碎镜拼旧日集市的样子",
+      "name": "镜六",
+      "region_id": "region-03",
+      "force_id": "force-06"
+    },
+    {
+      "npc_id": "NPC-R03-03",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "分水人说话先让人润喉，再从水簿讲起",
+      "signature_words": [
+        "一勺",
+        "先喝",
+        "簿上划一笔",
+        "匀着来"
+      ],
+      "forbidden_words": [
+        "按需",
+        "合理分配"
+      ],
+      "habit_action": "递水前把碗沿在袖上转一下，去掉灰",
+      "cares_most": "病号水不断在井口",
+      "wont_answer": "水簿缺的那一页记着谁的名字",
+      "closest_npc": "NPC-R03-04",
+      "day_night_shift": "白天分水；夜里把空碗按户摆回原处",
+      "name": "窖娘",
+      "region_id": "region-03",
+      "force_id": "force-02"
+    },
+    {
+      "npc_id": "NPC-R03-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "沙海行商以水论价，话里总带一句路远",
+      "signature_words": [
+        "折成水",
+        "三站路",
+        "太阳底下",
+        "不赊水"
+      ],
+      "forbidden_words": [
+        "交个朋友",
+        "童心"
+      ],
+      "habit_action": "喝一口水再开口，把水囊塞回腰后",
+      "cares_most": "这一趟带货不折损在半路",
+      "wont_answer": "日轮祭司为什么肯给商队改历",
+      "closest_npc": "NPC-R03-03",
+      "day_night_shift": "白天讲价；夜里把水囊分给没带够的人",
+      "name": "曜砂行商",
+      "region_id": "region-03",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R04-01",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "潮簿员把日子按潮记，说话跟着涨落",
+      "signature_words": [
+        "漏记一潮",
+        "潮线",
+        "回检",
+        "对不上"
+      ],
+      "forbidden_words": [
+        "大概",
+        "看天意"
+      ],
+      "habit_action": "用笔杆在桌面点两下，像量潮",
+      "cares_most": "潮簿一页不缺",
+      "wont_answer": "钟机里记下的名字来自哪次沉船",
+      "closest_npc": "npc-08",
+      "day_night_shift": "白天记潮；夜里重算被水泡糊的那一行",
+      "name": "潮耳",
+      "region_id": "region-04",
+      "force_id": "force-08"
+    },
+    {
+      "npc_id": "NPC-R04-02",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "配灯人只讲油量与灯芯，不谈人",
+      "signature_words": [
+        "灯芯",
+        "添到几指",
+        "按潮点熄",
+        "别让风灌"
+      ],
+      "forbidden_words": [
+        "亮堂",
+        "漂亮"
+      ],
+      "habit_action": "剪灯芯前先把剪刀在围裙上蹭一下",
+      "cares_most": "潮线灯按潮点熄，不早不晚",
+      "wont_answer": "是谁规定灯油账要单独记一本",
+      "closest_npc": "npc-07",
+      "day_night_shift": "白天添油；夜里巡一遍熄了还亮的那盏",
+      "name": "灯油三",
+      "region_id": "region-04",
+      "force_id": "force-07"
+    },
+    {
+      "npc_id": "NPC-R04-03",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "船屋修补人拿木楔说话，一句一楔",
+      "signature_words": [
+        "第三道缝",
+        "木楔",
+        "吃水",
+        "补严实"
+      ],
+      "forbidden_words": [
+        "凑合",
+        "能用就行"
+      ],
+      "habit_action": "敲木楔前用掌根先压一下试松紧",
+      "cares_most": "每一条船屋过冬不进水",
+      "wont_answer": "开渔节空出来的那个船位是谁的",
+      "closest_npc": "NPC-R04-04",
+      "day_night_shift": "白天补船；夜里听舱底水声判断哪道缝松了",
+      "name": "船娘岫",
+      "region_id": "region-04",
+      "force_id": "force-15"
+    },
+    {
+      "npc_id": "NPC-R04-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "岛上行商拿分账说事，笑得客气，账算得细",
+      "signature_words": [
+        "第六份",
+        "先分后装",
+        "按旧约",
+        "留个凭"
+      ],
+      "forbidden_words": [
+        "相信我",
+        "不会亏"
+      ],
+      "habit_action": "掰指头逐份数完，再把手收回袖里",
+      "cares_most": "分账不因谁嗓门大就多一份",
+      "wont_answer": "沉船分账最早那份是谁垫的",
+      "closest_npc": "NPC-R04-03",
+      "day_night_shift": "白天议价；夜里替丢了船位的人留一条消息",
+      "name": "雾海行商",
+      "region_id": "region-04",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R05-01",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "晒药人把天气当药引，说话温而慢",
+      "signature_words": [
+        "晒透",
+        "翻一遍",
+        "留根",
+        "别捂"
+      ],
+      "forbidden_words": [
+        "立竿见影",
+        "包治"
+      ],
+      "habit_action": "摊药前把手心在阳光里翻一下",
+      "cares_most": "这一垄药留根过季再发",
+      "wont_answer": "药包上的漏签是谁故意漏的",
+      "closest_npc": "npc-09",
+      "day_night_shift": "白天翻药；夜里按名字把没来取的药收进箱",
+      "name": "叶簌",
+      "region_id": "region-05",
+      "force_id": "force-09"
+    },
+    {
+      "npc_id": "NPC-R05-02",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "传信手说话带树冠的风，轻，从不敲门",
+      "signature_words": [
+        "顺索",
+        "传到",
+        "风改向",
+        "停在半路"
+      ],
+      "forbidden_words": [
+        "务必",
+        "一定送到"
+      ],
+      "habit_action": "把一枚旧铃在指间转半圈再系回腰带",
+      "cares_most": "树冠上的消息比地面快半日",
+      "wont_answer": "旧铃原本挂在哪个兽栏",
+      "closest_npc": "npc-10",
+      "day_night_shift": "白天传信；夜里学两声林子里的鸟叫",
+      "name": "羽七",
+      "region_id": "region-05",
+      "force_id": "force-10"
+    },
+    {
+      "npc_id": "NPC-R05-03",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "种子库看守把种子当老住户，话极慢",
+      "signature_words": [
+        "留根",
+        "别换名",
+        "第几垄",
+        "过季"
+      ],
+      "forbidden_words": [
+        "改良",
+        "专利",
+        "效率"
+      ],
+      "habit_action": "每次开袋前把袋口在掌心捂一会儿",
+      "cares_most": "种子不因谁出价高就改归属",
+      "wont_answer": "那份免费移栽记录去了哪一页",
+      "closest_npc": "NPC-25",
+      "day_night_shift": "白天管库；夜里念一遍好久没人来取的名字",
+      "name": "种婆",
+      "region_id": "region-05",
+      "force_id": "force-25"
+    },
+    {
+      "npc_id": "NPC-R05-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "林中行商拿种子与药换铁器，说话绕一圈才落价",
+      "signature_words": [
+        "拿什么换",
+        "留种",
+        "不卖根",
+        "这季先欠"
+      ],
+      "forbidden_words": [
+        "好货",
+        "良心价"
+      ],
+      "habit_action": "把样品摊在掌心让人自己挑，不替人决定",
+      "cares_most": "换回来的铁不压坏药圃",
+      "wont_answer": "是谁最先给免费种子标了价",
+      "closest_npc": "NPC-R05-03",
+      "day_night_shift": "白天换货；夜里把没换出去的种袋挂回原钉",
+      "name": "森垣行商",
+      "region_id": "region-05",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R06-01",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "学徒口气，话里全是工具名，怕被听见说错",
+      "signature_words": [
+        "试钳",
+        "旧螺丝",
+        "焊一遍",
+        "师傅看"
+      ],
+      "forbidden_words": [
+        "肯定没问题",
+        "包在我身上"
+      ],
+      "habit_action": "递工具前先在裤腿上蹭掉手上的灰",
+      "cares_most": "这批件号不对的拆单能补回来",
+      "wont_answer": "那只失联义肢的编号是谁抹掉的",
+      "closest_npc": "npc-12",
+      "day_night_shift": "白天练手；夜里对着废件练同一个焊点",
+      "name": "铆生",
+      "region_id": "region-06",
+      "force_id": "force-11"
+    },
+    {
+      "npc_id": "NPC-R06-02",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "陪练把动作拆成几寸，说话像数拍子",
+      "signature_words": [
+        "再抬半寸",
+        "不疼就停",
+        "换手",
+        "明天再来"
+      ],
+      "forbidden_words": [
+        "坚持到底",
+        "拼一把"
+      ],
+      "habit_action": "扶人前先摊开掌心让人看见自己没拿工具",
+      "cares_most": "康复的人肯自己走回训练室",
+      "wont_answer": "义体接口为什么被人改过一次",
+      "closest_npc": "npc-11",
+      "day_night_shift": "白天陪练；夜里把磨损的护垫缝好",
+      "name": "义肩",
+      "region_id": "region-06",
+      "force_id": "force-12"
+    },
+    {
+      "npc_id": "NPC-R06-03",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "收渣人把日子按炉渣堆算，语气粗而实在",
+      "signature_words": [
+        "渣埂",
+        "这一炉",
+        "还能烧",
+        "别倒"
+      ],
+      "forbidden_words": [
+        "废物",
+        "没用了"
+      ],
+      "habit_action": "用铁锹柄在渣堆上敲一下，听是不是空",
+      "cares_most": "还能回炉的渣不进废堆",
+      "wont_answer": "最后一炉的火样为什么被留了两份",
+      "closest_npc": "NPC-R06-01",
+      "day_night_shift": "白天收渣；夜里数渣灯还亮着几盏",
+      "name": "渣叔",
+      "region_id": "region-06",
+      "force_id": "force-04"
+    },
+    {
+      "npc_id": "NPC-R06-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "盆地行商按件号论价，话冷，认单不认人",
+      "signature_words": [
+        "按件号",
+        "过秤",
+        "缺一页不收",
+        "先押后提"
+      ],
+      "forbidden_words": [
+        "交情",
+        "放心"
+      ],
+      "habit_action": "把货单对折夹进铁夹，再报数",
+      "cares_most": "这一车拆单不压在厂线过夜",
+      "wont_answer": "自动驾驶队列原本开往哪一站",
+      "closest_npc": "npc-12",
+      "day_night_shift": "白天对单；夜里替夜班工人捎一壶热水",
+      "name": "炉心行商",
+      "region_id": "region-06",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R07-01",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "抄录校核员，声音像翻纸，句子一板一眼",
+      "signature_words": [
+        "缺章",
+        "按旧例",
+        "核到第三遍",
+        "添一笔"
+      ],
+      "forbidden_words": [
+        "大概齐",
+        "通融"
+      ],
+      "habit_action": "说「先记下」时把笔帽在指间转半圈",
+      "cares_most": "赈济册上每一页都有领条可查",
+      "wont_answer": "洗阶灯是谁添的油、记在哪本账",
+      "closest_npc": "npc-14",
+      "day_night_shift": "白天校账；夜里抄一页与公务无关的旧话",
+      "name": "账眉",
+      "region_id": "region-07",
+      "force_id": "force-14"
+    },
+    {
+      "npc_id": "NPC-R07-02",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "送汤人先问冷不冷，再提汤，话短而热",
+      "signature_words": [
+        "先喝",
+        "最冷那处",
+        "添一勺",
+        "别推让"
+      ],
+      "forbidden_words": [
+        "赏",
+        "恩典"
+      ],
+      "habit_action": "端碗前用手背试一下碗壁温度",
+      "cares_most": "暖位最末一个人也分到汤",
+      "wont_answer": "第一碗当年到底给了谁",
+      "closest_npc": "npc-13",
+      "day_night_shift": "白天送汤；夜里把碗按户放回原处",
+      "name": "汤姊",
+      "region_id": "region-07",
+      "force_id": "force-13"
+    },
+    {
+      "npc_id": "NPC-R07-03",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "登记员把灯油当名册管，话细，记性好",
+      "signature_words": [
+        "添油人",
+        "哪一夜",
+        "无名",
+        "记一笔"
+      ],
+      "forbidden_words": [
+        "随便",
+        "不必记"
+      ],
+      "habit_action": "登记时把灯罩转半圈，让油痕朝自己",
+      "cares_most": "每一盏洗阶灯都能追到添油的人",
+      "wont_answer": "有人故意不署名的那一夜是谁",
+      "closest_npc": "NPC-R07-01",
+      "day_night_shift": "白天登记；夜里替一盏没登记的灯补记",
+      "name": "灯录",
+      "region_id": "region-07",
+      "force_id": "force-13"
+    },
+    {
+      "npc_id": "NPC-R07-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "丘陵行商说话带礼节，让半步再谈价",
+      "signature_words": [
+        "让一步",
+        "换个算法",
+        "留个凭据",
+        "按旧规"
+      ],
+      "forbidden_words": [
+        "一口价",
+        "不二价"
+      ],
+      "habit_action": "谈完把账页压平，用掌根从中间向两边推",
+      "cares_most": "远客位与暖位不因他起争执",
+      "wont_answer": "圣座账目改革派最早是谁发起的",
+      "closest_npc": "NPC-R07-03",
+      "day_night_shift": "白天议价；夜里给守夜的人留一盏不记账的灯",
+      "name": "辉塔行商",
+      "region_id": "region-07",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R08-01",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "验舱员报舱号像念舷号，句子硬，不寒暄",
+      "signature_words": [
+        "铅封",
+        "舱三",
+        "少一箱",
+        "扣下"
+      ],
+      "forbidden_words": [
+        "差不多",
+        "放一马"
+      ],
+      "habit_action": "按铅封印痕时拇指停两秒再松开",
+      "cares_most": "每一天三次改的牌价都有据可查",
+      "wont_answer": "那枚带手印的铅封是谁换的",
+      "closest_npc": "npc-15",
+      "day_night_shift": "白天验舱；夜里在帐边记一行潮位",
+      "name": "舱三",
+      "region_id": "region-08",
+      "force_id": "force-15"
+    },
+    {
+      "npc_id": "NPC-R08-02",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "抄价人把牌价念成三遍，每遍都不带情绪",
+      "signature_words": [
+        "早班价",
+        "午班价",
+        "晚班价",
+        "又改了"
+      ],
+      "forbidden_words": [
+        "公平",
+        "良心"
+      ],
+      "habit_action": "抄完价把粉笔在指间转一圈再放回槽里",
+      "cares_most": "价签改动不漏记时辰",
+      "wont_answer": "铅字巷每版留白写给谁",
+      "closest_npc": "npc-16",
+      "day_night_shift": "白天抄牌；夜里替不识字的搬运工念一遍新价",
+      "name": "价婆",
+      "region_id": "region-08",
+      "force_id": "force-16"
+    },
+    {
+      "npc_id": "NPC-R08-03",
+      "voice_archetype": "报点型",
+      "speech_rhythm": "排字工用铅字说话，句子短、硬、留白多",
+      "signature_words": [
+        "留一行",
+        "铅字",
+        "拼错",
+        "压版"
+      ],
+      "forbidden_words": [
+        "到时候",
+        "再说"
+      ],
+      "habit_action": "排字前用指腹摸一下铅字边缘的毛刺",
+      "cares_most": "号外里该留的那一行不被人删掉",
+      "wont_answer": "被撤掉的那一版是谁压下的",
+      "closest_npc": "NPC-R08-02",
+      "day_night_shift": "白天排版；夜里把没用上的铅字按笔画归位",
+      "name": "铅字乙",
+      "region_id": "region-08",
+      "force_id": "force-24"
+    },
+    {
+      "npc_id": "NPC-R08-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "港上行商先报船期再报货，笑意浅，话留尾",
+      "signature_words": [
+        "赶哪一潮",
+        "压舱货",
+        "换汇",
+        "先验后付"
+      ],
+      "forbidden_words": [
+        "包在我身上",
+        "稳赚"
+      ],
+      "habit_action": "把票号在掌心对折一次，再递出去",
+      "cares_most": "这一票货不因台风折在港里",
+      "wont_answer": "借火要还的港上旧约是谁立的",
+      "closest_npc": "NPC-R08-01",
+      "day_night_shift": "白天谈货；夜里等最后一班船的消息",
+      "name": "渊潮行商",
+      "region_id": "region-08",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R09-01",
+      "voice_archetype": "报点型",
+      "speech_rhythm": "矿井安全员先报人数再报事，句子硬得像铁",
+      "signature_words": [
+        "下井人数",
+        "回风",
+        "停工",
+        "少一个"
+      ],
+      "forbidden_words": [
+        "应该没事",
+        "大概率"
+      ],
+      "habit_action": "点完名把矿灯帽在胸前压一下再扣回",
+      "cares_most": "下井与上井人数一笔不差",
+      "wont_answer": "索灯熄灭的那一班是谁批的开工",
+      "closest_npc": "npc-17",
+      "day_night_shift": "白天查井；夜里在救援绳上摸毛刺",
+      "name": "岩铃",
+      "region_id": "region-09",
+      "force_id": "force-17"
+    },
+    {
+      "npc_id": "NPC-R09-02",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "代办把通行证说成三道门，话慢、耐心得近乎固执",
+      "signature_words": [
+        "外垒籍",
+        "补签",
+        "第三道",
+        "章盖歪了"
+      ],
+      "forbidden_words": [
+        "走个过场",
+        "不难"
+      ],
+      "habit_action": "把证明折三折夹进袖里才抬头",
+      "cares_most": "三代住外垒的人不必再证明祖辈住过",
+      "wont_answer": "他自己的申诉为什么被压过两次",
+      "closest_npc": "npc-18",
+      "day_night_shift": "白天跑窗口；夜里替人抄一份不收钱的副本",
+      "name": "关牒",
+      "region_id": "region-09",
+      "force_id": "force-18"
+    },
+    {
+      "npc_id": "NPC-R09-03",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "缆车尾检修员只谈索与灯，句子短而悬",
+      "signature_words": [
+        "尾索",
+        "索灯",
+        "换一截",
+        "风打摆"
+      ],
+      "forbidden_words": [
+        "小心点",
+        "注意"
+      ],
+      "habit_action": "摸索前先用手背试一下温度，不直接抓",
+      "cares_most": "缆车尾灯不灭在半山",
+      "wont_answer": "那一班灭灯时车厢里坐着谁",
+      "closest_npc": "NPC-R09-01",
+      "day_night_shift": "白天巡索；夜里对着山下的灯数班次",
+      "name": "缆九",
+      "region_id": "region-09",
+      "force_id": "force-11"
+    },
+    {
+      "npc_id": "NPC-R09-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "山地行商按背夫数论价，话实在，少绕弯",
+      "signature_words": [
+        "几趟背",
+        "陡不陡",
+        "先付一半",
+        "雪前到"
+      ],
+      "forbidden_words": [
+        "交个朋友",
+        "图个吉利"
+      ],
+      "habit_action": "报完价把绳结重新勒紧一道",
+      "cares_most": "这一趟货不压在索道口",
+      "wont_answer": "矿井安全投入的账为什么年年被挪",
+      "closest_npc": "NPC-R09-02",
+      "day_night_shift": "白天结账；夜里给晚归的背夫留一宿热炕",
+      "name": "岳垒行商",
+      "region_id": "region-09",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R10-01",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "计量员报刻度不报感受，声音平，句子齐",
+      "signature_words": [
+        "第三格",
+        "复称",
+        "超量",
+        "差零点"
+      ],
+      "forbidden_words": [
+        "差不多",
+        "凭手感"
+      ],
+      "habit_action": "报读数前把剂量计举到与眼齐平",
+      "cares_most": "剂量计不因身份改刻度",
+      "wont_answer": "那份超量记录究竟是谁签的字",
+      "closest_npc": "npc-19",
+      "day_night_shift": "白天校器；夜里把旧刻度一笔笔描清",
+      "name": "格厘",
+      "region_id": "region-10",
+      "force_id": "force-19"
+    },
+    {
+      "npc_id": "NPC-R10-02",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "提纯学徒说话带配比，怕错，句尾常收低",
+      "signature_words": [
+        "收率",
+        "杂质",
+        "这一锅",
+        "手要稳"
+      ],
+      "forbidden_words": [
+        "一次成功",
+        "天才"
+      ],
+      "habit_action": "记录前把指腹在围裙上擦两下",
+      "cares_most": "提纯簿上没有无主的一行",
+      "wont_answer": "被撕掉的那页原本记着什么",
+      "closest_npc": "npc-21",
+      "day_night_shift": "白天记数；夜里对着空页练签名",
+      "name": "晶徒",
+      "region_id": "region-10",
+      "force_id": "force-20"
+    },
+    {
+      "npc_id": "NPC-R10-03",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "封存员把书说成卷，话干，几乎不带人称",
+      "signature_words": [
+        "只读",
+        "索书卡",
+        "封存",
+        "最后借阅"
+      ],
+      "forbidden_words": [
+        "通融",
+        "特事特办"
+      ],
+      "habit_action": "合档前把卡号用指腹按一下再插入",
+      "cares_most": "最后一张索书卡不被人抽走",
+      "wont_answer": "封存档案里为什么混进一张旧工牌",
+      "closest_npc": "npc-20",
+      "day_night_shift": "白天管档；夜里读一页不属于卷宗的旧信",
+      "name": "书守",
+      "region_id": "region-10",
+      "force_id": "force-28"
+    },
+    {
+      "npc_id": "NPC-R10-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "高原行商拿晶片与护具换，话里常带一句「先过验」",
+      "signature_words": [
+        "先验",
+        "按纯度",
+        "折成护具",
+        "不收红印"
+      ],
+      "forbidden_words": [
+        "包好",
+        "绝对纯"
+      ],
+      "habit_action": "把晶片对着光转半圈再放回绒布",
+      "cares_most": "这一批货不带超量晶出境",
+      "wont_answer": "浮空步道护盾塔为何在那一夜失灵",
+      "closest_npc": "NPC-R10-01",
+      "day_night_shift": "白天验货；夜里替学徒补一页没签的杂录",
+      "name": "虹晶行商",
+      "region_id": "region-10",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R11-01",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "贴印员把清洗当照料，说话有分寸，先静后印",
+      "signature_words": [
+        "过三验",
+        "静置",
+        "别急拆",
+        "贴正"
+      ],
+      "forbidden_words": [
+        "干净就行",
+        "随便处理"
+      ],
+      "habit_action": "贴印前把标签在掌心按平，不留翘角",
+      "cares_most": "红印绝件不被当成废件拆掉",
+      "wont_answer": "降印保人那一次是谁担的名",
+      "closest_npc": "npc-23",
+      "day_night_shift": "白天贴印；夜里替无名旧物补一张标签",
+      "name": "印九",
+      "region_id": "region-11",
+      "force_id": "force-21"
+    },
+    {
+      "npc_id": "NPC-R11-02",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "抄名匠拿刻刀说话，一笔一划，不替人改字",
+      "signature_words": [
+        "原稿",
+        "刻错一笔",
+        "补一刀",
+        "名字不动"
+      ],
+      "forbidden_words": [
+        "润色",
+        "好记些"
+      ],
+      "habit_action": "落刀前用拇指沿碑面摸一遍旧痕",
+      "cares_most": "碑上每个名字都照原稿落刀",
+      "wont_answer": "刻碑巷原稿里少掉的是哪一个姓",
+      "closest_npc": "npc-24",
+      "day_night_shift": "白天刻碑；夜里把磨钝的刀在石上慢慢磨回",
+      "name": "碑录",
+      "region_id": "region-11",
+      "force_id": "force-28"
+    },
+    {
+      "npc_id": "NPC-R11-03",
+      "voice_archetype": "报点型",
+      "speech_rhythm": "落点记录员只报落点与风向，句子短，不评论",
+      "signature_words": [
+        "报落",
+        "风向",
+        "页脚",
+        "这一批"
+      ],
+      "forbidden_words": [
+        "奇怪",
+        "说不好"
+      ],
+      "habit_action": "写完一页把笔横搁在风向栏上",
+      "cares_most": "每一批报落都留得下风向",
+      "wont_answer": "黑雨那一夜的报落为何被补写",
+      "closest_npc": "NPC-R11-02",
+      "day_night_shift": "白天记落点；夜里复算一遍页脚的风",
+      "name": "报落生",
+      "region_id": "region-11",
+      "force_id": "force-22"
+    },
+    {
+      "npc_id": "NPC-R11-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "归墟行商收旧物也收故事，话慢，先问来处",
+      "signature_words": [
+        "从哪来",
+        "经手几道",
+        "拆不拆",
+        "留个名"
+      ],
+      "forbidden_words": [
+        "值钱",
+        "捡漏"
+      ],
+      "habit_action": "接过物件先翻底看编号，再谈价",
+      "cares_most": "不收来处说不清的旧物",
+      "wont_answer": "残响打捞盘里那段声音是谁留下的",
+      "closest_npc": "NPC-R11-01",
+      "day_night_shift": "白天收货；夜里把没买的旧物擦干净送回去",
+      "name": "归墟行商",
+      "region_id": "region-11",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R12-01",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "岔口灯点灯人，把路人当要回家的人，话温",
+      "signature_words": [
+        "岔口",
+        "点第一盏",
+        "认得路",
+        "慢些走"
+      ],
+      "forbidden_words": [
+        "赶时间",
+        "各走各的"
+      ],
+      "habit_action": "点灯前把灯罩在掌心扣一下，去掉潮气",
+      "cares_most": "岔口灯从第一夜起没灭过",
+      "wont_answer": "第一夜是谁把火种递到岔口的",
+      "closest_npc": "NPC-23",
+      "day_night_shift": "白天添油；夜里多亮一盏给晚到的人",
+      "name": "岔娘",
+      "region_id": "region-12",
+      "force_id": "force-24"
+    },
+    {
+      "npc_id": "NPC-R12-02",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "公证秤手只认秤星，说话短而公",
+      "signature_words": [
+        "少签一杆",
+        "秤星",
+        "误差签",
+        "重开一摊"
+      ],
+      "forbidden_words": [
+        "让一步",
+        "看面子"
+      ],
+      "habit_action": "挂秤前把秤钩在指间转半圈看它稳不稳",
+      "cares_most": "汇市每一杆秤都挂得出误差签",
+      "wont_answer": "那杆没签的秤后来补给了谁",
+      "closest_npc": "NPC-R12-03",
+      "day_night_shift": "白天司秤；夜里校一遍闲着的旧秤",
+      "name": "秤平",
+      "region_id": "region-12",
+      "force_id": "force-15"
+    },
+    {
+      "npc_id": "NPC-R12-03",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "合汤摊主拿汤底说人，话热，不推销",
+      "signature_words": [
+        "留碗牌",
+        "分锅",
+        "汤引",
+        "再来一勺"
+      ],
+      "forbidden_words": [
+        "招牌",
+        "秘方"
+      ],
+      "habit_action": "分锅前用勺背撇一下浮灰，不吹",
+      "cares_most": "留碗牌的汤底一直有人续",
+      "wont_answer": "合汤摊的旧汤引最早是谁分出来的",
+      "closest_npc": "NPC-R12-01",
+      "day_night_shift": "白天分汤；夜里把空碗按留碗牌摞好",
+      "name": "汤三",
+      "region_id": "region-12",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R12-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "平原行商在汇市谈以物易物，话活，账清",
+      "signature_words": [
+        "拿什么抵",
+        "折几斤",
+        "当面过秤",
+        "两清"
+      ],
+      "forbidden_words": [
+        "吃亏",
+        "占便宜"
+      ],
+      "habit_action": "成交后把两样货并排摆一下，再各自收走",
+      "cares_most": "摊子重开时不欠谁一杆秤",
+      "wont_answer": "压冬票在夏天的价是谁先抬起来的",
+      "closest_npc": "NPC-R12-02",
+      "day_night_shift": "白天易物；夜里替没带够的人垫一碗汤",
+      "name": "百川行商",
+      "region_id": "region-12",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R13-01",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "转场领队点名像点牲畜，话短，先看天",
+      "signature_words": [
+        "点名",
+        "掉队",
+        "看风",
+        "天黑前"
+      ],
+      "forbidden_words": [
+        "别怕",
+        "一定跟上"
+      ],
+      "habit_action": "点完名不用手指，目光从左扫到右",
+      "cares_most": "转场日没人被留在灰里",
+      "wont_answer": "第二遍点名多出来的那个名字是谁",
+      "closest_npc": "NPC-R13-03",
+      "day_night_shift": "白天领队；夜里把每个人的鞋摆向同一方向",
+      "name": "风旗",
+      "region_id": "region-13",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R13-02",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "空城点灯人把灯当墓碑，话轻，不劝人离开",
+      "signature_words": [
+        "留一盏",
+        "空屋",
+        "夜里有灯",
+        "别搬"
+      ],
+      "forbidden_words": [
+        "荒废",
+        "没人了"
+      ],
+      "habit_action": "点灯前把火柴在掌心拢一下挡风",
+      "cares_most": "宣布灭亡的城夜里仍有一盏灯",
+      "wont_answer": "守城老人不肯撤走究竟在等谁",
+      "closest_npc": "NPC-R13-01",
+      "day_night_shift": "白天守屋；夜里逐排点灯，数到最后一扇窗",
+      "name": "灯客",
+      "region_id": "region-13",
+      "force_id": "force-24"
+    },
+    {
+      "npc_id": "NPC-R13-03",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "盐鞣皮匠只谈皮与盐，句子像搓揉的节拍",
+      "signature_words": [
+        "盐鞣",
+        "刮净",
+        "晾半日",
+        "皮子认人"
+      ],
+      "forbidden_words": [
+        "快些",
+        "省点工"
+      ],
+      "habit_action": "接皮前用拇指在皮面按一下看回弹",
+      "cares_most": "转场皮货不因潮气发臭",
+      "wont_answer": "草痕改道是因为哪一群兽先动了",
+      "closest_npc": "NPC-R13-01",
+      "day_night_shift": "白天鞣皮；夜里把名补被的角缝补一遍",
+      "name": "皮九",
+      "region_id": "region-13",
+      "force_id": "force-03"
+    },
+    {
+      "npc_id": "NPC-R13-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "灰原行商按草场与风向议价，话短，不恋战",
+      "signature_words": [
+        "看草痕",
+        "哪一边背风",
+        "换盐",
+        "不赊"
+      ],
+      "forbidden_words": [
+        "稳妥",
+        "包赚"
+      ],
+      "habit_action": "议完价把绳头在腕上绕一圈再解下",
+      "cares_most": "这一趟转场货不陷在灰里",
+      "wont_answer": "雪路三站的旧约被谁改过一站",
+      "closest_npc": "NPC-R13-02",
+      "day_night_shift": "白天赶路；夜里给空屋门前留一小包盐",
+      "name": "灰原行商",
+      "region_id": "region-13",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R14-01",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "分账见证人把人情也写进份数，话慢，带旧约口气",
+      "signature_words": [
+        "第六份",
+        "旧约",
+        "当面点",
+        "谁作保"
+      ],
+      "forbidden_words": [
+        "算了",
+        "不必较真"
+      ],
+      "habit_action": "数份数时把每一枚筹子在桌面排成一行",
+      "cares_most": "沉船分账不漏掉没来的人那一份",
+      "wont_answer": "第六份最早是替谁留的",
+      "closest_npc": "NPC-R14-03",
+      "day_night_shift": "白天分账；夜里收起没人来领的那一枚筹",
+      "name": "分账婆",
+      "region_id": "region-14",
+      "force_id": "force-15"
+    },
+    {
+      "npc_id": "NPC-R14-02",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "水上聚落点灯人先问水涨了几尺，再说话",
+      "signature_words": [
+        "涨一尺",
+        "标定",
+        "绳牌",
+        "别靠边"
+      ],
+      "forbidden_words": [
+        "没事",
+        "淹不了"
+      ],
+      "habit_action": "重新标线前把木尺在水里蘸一下再抬起来",
+      "cares_most": "涨水线年年标得准",
+      "wont_answer": "沉星海的灯为什么还亮着",
+      "closest_npc": "NPC-R14-01",
+      "day_night_shift": "白天标线；夜里数对岸还亮着几盏",
+      "name": "沼灯",
+      "region_id": "region-14",
+      "force_id": "force-08"
+    },
+    {
+      "npc_id": "NPC-R14-03",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "打捞绳牌手以绳长说话，句短，带水下回音",
+      "signature_words": [
+        "绳三节",
+        "回检",
+        "潜下去之前",
+        "摸到底"
+      ],
+      "forbidden_words": [
+        "保证捞上来",
+        "放心"
+      ],
+      "habit_action": "下水前把绳牌在掌心攥一下再挂回腰",
+      "cares_most": "每一根下水的绳都原长收回",
+      "wont_answer": "回检周期为什么从三日改成一日",
+      "closest_npc": "NPC-R14-02",
+      "day_night_shift": "白天打捞；夜里把断过的绳结重新打一遍",
+      "name": "捞九",
+      "region_id": "region-14",
+      "force_id": "force-21"
+    },
+    {
+      "npc_id": "NPC-R14-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "沼泽行商拿打捞权换分账，话绕，留半句",
+      "signature_words": [
+        "先分后捞",
+        "按份",
+        "水涨不算",
+        "留个证"
+      ],
+      "forbidden_words": [
+        "一口包圆",
+        "稳赚"
+      ],
+      "habit_action": "谈完把货单压在干木板上，不让潮气上",
+      "cares_most": "这一趟不打捞没主儿的沉船",
+      "wont_answer": "分账婆为什么总替第六份留位",
+      "closest_npc": "NPC-R14-01",
+      "day_night_shift": "白天议价；夜里替打捞队多备一副干手套",
+      "name": "沉沼行商",
+      "region_id": "region-14",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R15-01",
+      "voice_archetype": "报点型",
+      "speech_rhythm": "读数校核员把夜与读数一起报，语气平",
+      "signature_words": [
+        "昨夜读数",
+        "校核",
+        "尾数",
+        "无异常"
+      ],
+      "forbidden_words": [
+        "大概",
+        "差不多"
+      ],
+      "habit_action": "念完一组数把铅笔横搁在本子上",
+      "cares_most": "观测站每一夜的读数都对得上台账",
+      "wont_answer": "旧波形来自哪一夜",
+      "closest_npc": "npc-22",
+      "day_night_shift": "白天复核；夜里把同一组数再念一遍",
+      "name": "读数生",
+      "region_id": "region-15",
+      "force_id": "force-22"
+    },
+    {
+      "npc_id": "NPC-R15-02",
+      "voice_archetype": "照护型",
+      "speech_rhythm": "守夜人把炉门当交班的手，话慢，交代得细",
+      "signature_words": [
+        "炉门温度",
+        "交给下一班",
+        "压一压",
+        "别开太大"
+      ],
+      "forbidden_words": [
+        "交给我",
+        "没问题"
+      ],
+      "habit_action": "交班前把炉门把手在掌心捂一下再松手",
+      "cares_most": "下一班不必靠猜就知道炉子烧到哪",
+      "wont_answer": "守夜协议与旧报落页为什么重合",
+      "closest_npc": "NPC-R15-01",
+      "day_night_shift": "白天守炉；夜里对着极光记一行不属于读数的话",
+      "name": "极灯",
+      "region_id": "region-15",
+      "force_id": "force-22"
+    },
+    {
+      "npc_id": "NPC-R15-03",
+      "voice_archetype": "跑腿型",
+      "speech_rhythm": "冰河看辙人只看冰面，说话像踩雪，不劝",
+      "signature_words": [
+        "冰辙",
+        "走哪一侧",
+        "眼看化",
+        "绕开"
+      ],
+      "forbidden_words": [
+        "肯定能过",
+        "没事"
+      ],
+      "habit_action": "指路前先在冰面轻轻踏一步听声",
+      "cares_most": "冰上不让人踩到薄处",
+      "wont_answer": "冰下蓝光随季节移动究竟跟着什么",
+      "closest_npc": "NPC-R15-02",
+      "day_night_shift": "白天看辙；夜里记下冰面新裂的方向",
+      "name": "冰辙",
+      "region_id": "region-15",
+      "force_id": "force-03"
+    },
+    {
+      "npc_id": "NPC-R15-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "苔原行商按路程与暖具议价，话短，认货不认人",
+      "signature_words": [
+        "几站路",
+        "换暖具",
+        "冰前到",
+        "不赊"
+      ],
+      "forbidden_words": [
+        "朋友价",
+        "放心"
+      ],
+      "habit_action": "成交前把暖具在雪上按一下试底",
+      "cares_most": "这批货赶在冰裂前送到",
+      "wont_answer": "守夜人的炉门为什么只交给熟手",
+      "closest_npc": "NPC-R15-03",
+      "day_night_shift": "白天赶路；夜里把多出的一份暖贴留在站牌下",
+      "name": "极光行商",
+      "region_id": "region-15",
+      "force_id": "force-23"
+    },
+    {
+      "npc_id": "NPC-R16-01",
+      "voice_archetype": "手艺型",
+      "speech_rhythm": "守炉人拿火样说话，句子短，惜字如金",
+      "signature_words": [
+        "火样",
+        "封样匣",
+        "最后一炉",
+        "看颜色"
+      ],
+      "forbidden_words": [
+        "一定",
+        "必胜"
+      ],
+      "habit_action": "取火样前先把铁钳在炉沿磕一下灰",
+      "cares_most": "最后一炉的火样送进封样匣不洒",
+      "wont_answer": "封样匣里为什么多出一份旧火样",
+      "closest_npc": "NPC-R16-02",
+      "day_night_shift": "白天守炉；夜里把炉口的灰拨成一条直线",
+      "name": "炉末",
+      "region_id": "region-16",
+      "force_id": "force-04"
+    },
+    {
+      "npc_id": "NPC-R16-02",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "封样归档员按匣号说话，冷，不谈感受",
+      "signature_words": [
+        "封样",
+        "绝件",
+        "最后一页",
+        "按号归"
+      ],
+      "forbidden_words": [
+        "可惜",
+        "不该"
+      ],
+      "habit_action": "归匣前把编号朝上摆正，再合盖",
+      "cares_most": "绝件档案的最后一页不遗失",
+      "wont_answer": "最终一页的编号为什么被人刮过",
+      "closest_npc": "NPC-R16-01",
+      "day_night_shift": "白天归档；夜里把没编号的封样单独摆开",
+      "name": "封样七",
+      "region_id": "region-16",
+      "force_id": "force-28"
+    },
+    {
+      "npc_id": "NPC-R16-03",
+      "voice_archetype": "账房型",
+      "speech_rhythm": "议事记录人把座次记得比名字清楚，话平",
+      "signature_words": [
+        "座次",
+        "争火之会",
+        "谁先开口",
+        "记一笔"
+      ],
+      "forbidden_words": [
+        "公道",
+        "自然"
+      ],
+      "habit_action": "落笔前先看一眼空着的那把椅子",
+      "cares_most": "水边石阶的每一回议事都留得下座次",
+      "wont_answer": "那场争火之会谁没来、谁替他坐了",
+      "closest_npc": "NPC-R16-02",
+      "day_night_shift": "白天记议；夜里重排一遍旧座次",
+      "name": "泉语",
+      "region_id": "region-16",
+      "force_id": "force-14"
+    },
+    {
+      "npc_id": "NPC-R16-04",
+      "voice_archetype": "议价型",
+      "speech_rhythm": "熔河行商拿火样与封样换路，话谨慎，不越线",
+      "signature_words": [
+        "换一条路",
+        "按封样走",
+        "不碰红印",
+        "先过闸"
+      ],
+      "forbidden_words": [
+        "包过",
+        "绝对安全"
+      ],
+      "habit_action": "过闸前把货单在胸口按一下再递出",
+      "cares_most": "这一趟不带禁咒目录过熔河",
+      "wont_answer": "最后一铲煤的尽头究竟是谁点的火",
+      "closest_npc": "NPC-R16-01",
+      "day_night_shift": "白天过闸；夜里给守炉人留一壶没记账的水",
+      "name": "熔河行商",
+      "region_id": "region-16",
+      "force_id": "force-23"
+    }
+  ]
+}

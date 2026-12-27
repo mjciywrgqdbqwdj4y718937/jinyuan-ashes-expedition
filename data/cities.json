@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "total": 12,
+    "four_beat_rule": "奇观／烟火／裂缝／余韵四段齐全"
+  },
+  "city_node_rules": {
+    "supply_refill": "cfg.core_state_defaults.city_supply_refill_ratio",
+    "hero_skill_upgrade": "cfg.econ_profiles.<active>.card_prices.稀有",
+    "board_quests": "2～3 条，明示 conflict_with",
+    "shop": "沿用 shop.json 货架分层，仅调整势力权重，不新增价格体系"
+  },
+  "cities": [
+    {
+      "city_id": "city-01",
+      "name": "烬岚枢纽城",
+      "affiliation": "烬岚联邦",
+      "region_id": "region-01",
+      "entry_check": "登记技能与健康，领配给册",
+      "spectacle": "车站大钟与橙色指示灯、屋顶温室连片",
+      "daily_life": "地下三层市场的热汤桶与查票印泥",
+      "fracture": "时刻表与登记簿年份对不上",
+      "afterglow": "钟声压过列车进站声，远处另一座城的灯亮起",
+      "board_type": "人物＋势力",
+      "shop_specialty": "铁路卫队／净水行会卡权重提升",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "city_id": "city-02",
+      "name": "霜喉港",
+      "affiliation": "凛霜诸邦",
+      "region_id": "region-02",
+      "entry_check": "查冻伤与燃料配额",
+      "spectacle": "冰砖穹顶、钻井平台与极光同亮",
+      "daily_life": "木防滑街上酒馆把热汤推给陌生人",
+      "fracture": "酒馆为一车煤吵架；猎团标记与商队货单冲突",
+      "afterglow": "破冰船汽笛与巨兽雪橇铃同时远去",
+      "board_type": "势力＋探索",
+      "shop_specialty": "雪原装备与暖牌，猎团／供暖站工会卡",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "city_id": "city-03",
+      "name": "曜砂绿洲王城",
+      "affiliation": "曜砂王国",
+      "region_id": "region-03",
+      "entry_check": "验水票与日轮历",
+      "spectacle": "镜面阵列如银色海浪环绕王城",
+      "daily_life": "市场甜枣、香料与烤饼味",
+      "fracture": "宫廷车队与排队取水的贫民擦肩",
+      "afterglow": "停电夜祭司点烛、工程师爬上镜面阵列",
+      "board_type": "势力",
+      "shop_specialty": "镜面工程师协会卡、储能类行囊物",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "city_id": "city-04",
+      "name": "雾钟城",
+      "affiliation": "雾海共和国",
+      "region_id": "region-04",
+      "entry_check": "登船核对航线与钟点",
+      "spectacle": "先听见雾钟再看见高脚屋与灯塔",
+      "daily_life": "热姜茶、潮湿石阶与旧邮轮学校",
+      "fracture": "雾淡清晨孩子欢呼，大人却检查防空洞",
+      "afterglow": "索道尽头的钟声被海雾吞掉一半",
+      "board_type": "探索＋人物",
+      "shop_specialty": "雾钟守望者／潮汐渔民互助会卡",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "city_id": "city-05",
+      "name": "千冠林城",
+      "affiliation": "森垣联邦",
+      "region_id": "region-05",
+      "entry_check": "学会「不砍活树」，登记孢子过敏",
+      "spectacle": "巨树顶穿高架桥、菌光路灯如星河",
+      "daily_life": "吊桥上药师分药、兽栏添草",
+      "fracture": "根系顶裂水管；外来者与林野权益争道",
+      "afterglow": "雨季瀑布从高架桥倾泻，吊桥另一端仍有灯",
+      "board_type": "人物＋探索",
+      "shop_specialty": "森垣药师议会／种子守望者卡",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "city_id": "city-06",
+      "name": "炉心铁城",
+      "affiliation": "炉心联合体",
+      "region_id": "region-06",
+      "entry_check": "问「手是否原装」，领工坊临时证",
+      "spectacle": "高炉映红云层、旧汽车线改救援车工坊",
+      "daily_life": "义体维修街有人为新义肢哭泣也有人炫耀",
+      "fracture": "维修街零件分配与炉火负荷争权",
+      "afterglow": "炉火映红半边夜空，锻造厅锤声不停",
+      "board_type": "势力＋人物",
+      "shop_specialty": "炉心机械工会／铁躯互助社卡、义体维护件",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "city_id": "city-07",
+      "name": "辉塔圣城",
+      "affiliation": "辉塔圣座",
+      "region_id": "region-07",
+      "entry_check": "领药排队、登记来历",
+      "spectacle": "圣塔长明灯、彩窗与现代医院并存",
+      "daily_life": "免费饮水点、孤儿院面包味",
+      "fracture": "登记表记录每个人来历；安慰与账目并行",
+      "afterglow": "圣塔长明灯在雪雾里为归人指路",
+      "board_type": "人物＋势力",
+      "shop_specialty": "辉塔医护骑士团／圣座账目改革派卡",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "city_id": "city-08",
+      "name": "渊潮自由港",
+      "affiliation": "渊潮港邦联",
+      "region_id": "region-08",
+      "entry_check": "不查身份，只认码头公告栏与价钱",
+      "spectacle": "起重机、旧邮轮赌场与水上市场",
+      "daily_life": "酒馆旧招牌灯、船员讨价还价",
+      "fracture": "别信免费向导；情报比粮食贵、假药比真药多",
+      "afterglow": "酒馆灯摇曳，下一班船的汽笛从雾里传来",
+      "board_type": "势力＋探索",
+      "shop_specialty": "渊潮港务议会／黑锚商会卡、情报类行囊物",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "city_id": "city-09",
+      "name": "岳垒关城",
+      "affiliation": "岳垒王国",
+      "region_id": "region-09",
+      "entry_check": "排队验通行证，内城外垒分界",
+      "spectacle": "三道关隘、缆车与矿灯连成线",
+      "daily_life": "陡峭台阶上母亲抱孩子等证",
+      "fracture": "内城学校钟声传到外垒，既是希望也是刺痛",
+      "afterglow": "关隘火把渐小，矿井升降机还在响",
+      "board_type": "势力",
+      "shop_specialty": "岳垒矿工兄弟会／外垒自治会卡",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "city_id": "city-10",
+      "name": "虹晶学城",
+      "affiliation": "虹晶自治领",
+      "region_id": "region-10",
+      "entry_check": "登记入城目的与魔晶携带剂量",
+      "spectacle": "浮空步道、护盾如薄纱罩城",
+      "daily_life": "广场上泉眼与公式、学生争辩",
+      "fracture": "失控学徒与学院评议会管制争议",
+      "afterglow": "发光的泉与浮空的书消失在夜雾，护盾微亮",
+      "board_type": "人物＋探索",
+      "shop_specialty": "虹晶学院评议会／魔晶矿工联合会卡",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "city_id": "city-11",
+      "name": "归墟哨城",
+      "affiliation": "归墟边境同盟",
+      "region_id": "region-11",
+      "entry_check": "学看剂量计，签清洁与遗书告知",
+      "spectacle": "监测塔灯光规律闪烁、无名墓园",
+      "daily_life": "食堂里回收者讲笑话、清洗站蒸汽",
+      "fracture": "预警谎报与回收物归属、剂量计读数争执",
+      "afterglow": "监测塔一盏灯灭了，又按周期亮起",
+      "board_type": "探索＋势力",
+      "shop_specialty": "归墟回收者公会／边境预警观测站卡",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "city_id": "city-12",
+      "name": "百川汇市",
+      "affiliation": "多国共管",
+      "region_id": "region-12",
+      "entry_check": "大市场登记临时摊位号",
+      "spectacle": "旧会展中心改大市场、高架桥下夜市",
+      "daily_life": "香料、机油、演出与旅馆登记",
+      "fracture": "地下拍卖与档案交易；各国使节同场压价",
+      "afterglow": "灯火最盛处突然停了半条街，广播插进报时",
+      "board_type": "四类齐全",
+      "shop_specialty": "全势力卡池加权、余烬之声与旧世界档案馆线索",
+      "active_in": [
+        "full"
+      ]
+    }
+  ]
+}

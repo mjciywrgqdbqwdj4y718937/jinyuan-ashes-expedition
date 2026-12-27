@@ -1,0 +1,227 @@
+{
+  "schema_version": "2.0.0-full-world",
+  "project": "烬渊大陆 游戏 v2 完整版（第二里程碑）",
+  "facts_source": {
+    "worldview": "world-bible-final.md + 烬渊大陆-全套资料-v1.3（52卷正文、设定库 v1.2）",
+    "gameplay": "game-design-v2.md",
+    "design_pack": "2026-12-27-WorkBuddy-完整版世界设计（00～17：全量设计、系统规格与完整性实测报告）",
+    "world_skeleton": "2026-12-27-WorkBuddy-完整版世界设计/08_三幕主线结局与支线.md、15_十二城市与势力关系声望网（收录于 06_势力技能与关系网.md）",
+    "full_design": "2026-12-27-WorkBuddy-完整版世界设计",
+    "dependency_note": "本包自包含；事实源 world-bible-final.md 与 game-design-v2.md 由上游 Muse 持有，工程侧以 config_full.json 的裁决为准，不需读取上游文件"
+  },
+  "econ_profile": "A_v2",
+  "econ_profiles": {
+    "A_v2": {
+      "label": "【已裁定·工程默认】按玩法事实源 v2 第12章原值；与未批准锚点不冲突",
+      "is_default": true,
+      "card_prices": {
+        "普通": 50,
+        "稀有": 80,
+        "史诗": 120,
+        "传说": 200
+      },
+      "delete_base_cost": 75,
+      "delete_increment": 25,
+      "relic_price": 150,
+      "battle_income": {
+        "normal": [
+          12,
+          20
+        ],
+        "elite": [
+          25,
+          40
+        ],
+        "boss": [
+          50,
+          80
+        ]
+      },
+      "event_thresholds": {
+        "tier_light": 15,
+        "tier_medium": 30,
+        "tier_heavy": 50
+      },
+      "event_reward_small": 2,
+      "event_reward_medium": 4,
+      "relic_discount": 25,
+      "reputation_discount": {
+        "min": 0.1,
+        "max": 0.2
+      },
+      "source": "设计文档 v2 第12章；战斗收入与事件阈值按 07 号数值表区间中值落地"
+    },
+    "B_canon": {
+      "label": "【已禁用·未批准预案】卷十五·之三五个价格锚点尚未批准，按原文明令不得进入下游；仅保留结构供获批后换算",
+      "is_default": false,
+      "allowed_in_production": false,
+      "approval_status": "pending_muse_boss",
+      "source": "卷十五·之三第146、170行：最终拍板前不得进入下游设定库"
+    }
+  },
+  "config_ref_syntax": "凡字段值形如 cfg.<path> 者，运行时按 active_profile_projection 或 econ_profiles.<active> 从本文件解析；cfg.econ_profiles.<active>.X 写法等价；禁止在数据表里写死热票数字",
+  "features": {
+    "enable_extended_hero_skills": true,
+    "extended_hero_skill_source": "full_28_forces",
+    "enable_catchup_variant_events": true,
+    "enable_event_fallback_option": true,
+    "enable_risk_preview_by_reputation": true,
+    "enable_cross_run_journal": true,
+    "ash_level_max": 5,
+    "ash_level_locks_story": false,
+    "battle_defeat_separate_from_story_alive": true,
+    "max_reveal_layer": 5,
+    "max_active_act": 3,
+    "enable_alternate_starts": true,
+    "enable_expansion_batches": true,
+    "enable_city_quest_board": true,
+    "enable_faction_relations_prototype": true,
+    "enable_full_event_pool": true,
+    "enable_full_card_pool": true,
+    "enable_four_endings": true,
+    "enable_named_suggestions": true,
+    "act_reveal_cap": {
+      "1": 1,
+      "2": 3,
+      "3": 5
+    }
+  },
+  "name_status_policy": {
+    "canon": "直接渲染 name",
+    "suggested_placeholder": "渲染 display_name（身份称谓），禁止显示占位编号或空白；DSH 定名后只改 npcs.json 的 name 与 name_status，npc_id 及全部外键不变",
+    "title_only": "Boss/精英渲染 identity_title，禁止显示『待定名』字样给玩家；定名后只改 enemies.json 的 name 与 name_status"
+  },
+  "rng_streams": [
+    "map_generation",
+    "reward_card_choice",
+    "event_pool_draw",
+    "battle_shuffle",
+    "shop_stock"
+  ],
+  "core_state_defaults": {
+    "hero_hp": 30,
+    "hero_hp_black_anchor_penalty": 5,
+    "starting_supply": 10,
+    "supply_cost_normal": 1,
+    "supply_cost_danger": 2,
+    "supply_zero_damage_per_step": 2,
+    "crystal_max": 10,
+    "board_limit": 7,
+    "hand_limit": 10,
+    "first_player_draw": 3,
+    "second_player_draw": 4,
+    "hero_skill_cost": 2,
+    "hero_skill_uses_per_turn": 1,
+    "rest_heal_ratio": 0.3,
+    "city_supply_refill_ratio": 0.5
+  },
+  "reputation_tiers": [
+    {
+      "tier": "敌对",
+      "min": -999,
+      "max": -4
+    },
+    {
+      "tier": "冷淡",
+      "min": -3,
+      "max": -1
+    },
+    {
+      "tier": "中立",
+      "min": 0,
+      "max": 2
+    },
+    {
+      "tier": "友善",
+      "min": 3,
+      "max": 6
+    },
+    {
+      "tier": "盟友",
+      "min": 7,
+      "max": 999
+    }
+  ],
+  "decisions": [
+    {
+      "id": "FIX-01",
+      "status": "resolved",
+      "detail": "Q-01 裁定：A_v2 工程默认；未批准五锚点禁入下游，B_canon 置为禁用预案"
+    },
+    {
+      "id": "FIX-02",
+      "status": "resolved",
+      "detail": "三费断档：完整版卡池定向补强，目标 3 费占比 21%～23%"
+    },
+    {
+      "id": "FIX-03",
+      "status": "resolved",
+      "detail": "六流派成型：定向补强疾行／磁吸／结界／过载／复生，6/6 实测成型"
+    },
+    {
+      "id": "FIX-04",
+      "status": "resolved",
+      "detail": "Q-03：身份称谓＋建议命名双轨，canon_name=null，DSH 定名单字段回填"
+    },
+    {
+      "id": "FIX-05",
+      "status": "resolved",
+      "detail": "Q-04：28 势力英雄技能基础＋升级全开"
+    },
+    {
+      "id": "FIX-06",
+      "status": "resolved",
+      "detail": "Q-07：正式正文归 DSH，本包给齐骨架与成文契约"
+    },
+    {
+      "id": "FIX-07",
+      "status": "resolved",
+      "detail": "三幕逐层解锁 L1／L3／L5，灰烬 5 层不锁剧情"
+    }
+  ],
+  "milestone": "full_world",
+  "price_relative_reference": {
+    "note": "仅用于文案与评审的相对当量描述，不构成已批准绝对物价；运行时一律解析 cfg.* 的 A_v2 数值",
+    "card_common": "约合普通体力工若干工日的储备，非一日口粮价",
+    "event_threshold": "按 cfg.event_thresholds 分轻／中／重三档，战斗收入与事件代价按 A_v2 自洽验算",
+    "forbidden": "禁止在玩家可见文本中写出卷十五·之三未批准的五个绝对锚点数值"
+  },
+  "active_profile_projection": {
+    "card_prices": {
+      "普通": 50,
+      "稀有": 80,
+      "史诗": 120,
+      "传说": 200
+    },
+    "delete_base_cost": 75,
+    "delete_increment": 25,
+    "relic_price": 150,
+    "battle_income": {
+      "normal": [
+        12,
+        20
+      ],
+      "elite": [
+        25,
+        40
+      ],
+      "boss": [
+        50,
+        80
+      ]
+    },
+    "event_thresholds": {
+      "tier_light": 15,
+      "tier_medium": 30,
+      "tier_heavy": 50
+    },
+    "event_reward_small": 2,
+    "event_reward_medium": 4,
+    "relic_discount": 25,
+    "reputation_discount": {
+      "min": 0.1,
+      "max": 0.2
+    },
+    "_note": "active econ_profile 的只读投影，供数据表 cfg.* 简写直接解析；权威值在 econ_profiles.<active>，切换档位时按本投影同步刷新，禁止在数据表写死数值"
+  }
+}

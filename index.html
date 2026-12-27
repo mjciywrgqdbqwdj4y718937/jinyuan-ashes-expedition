@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' jy:; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' jy: data:; connect-src 'self' jy:; font-src 'self'; media-src 'self' jy:">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>烬渊大陆 · 灰烬远征（原型）</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <canvas id="fx"></canvas>
+    <button id="btn-sound" class="sound-chip" title="环境音与操作音开关"></button>
+    <header id="topbar" class="topbar hidden">
+      <span class="brand">烬渊大陆 · 灰烬远征</span>
+      <span id="resbar" class="resbar"></span>
+      <span class="topbtns">
+        <button id="btn-deck" class="ghost">牌组</button>
+        <button id="btn-dev" class="ghost">开发查看</button>
+        <button id="btn-menu" class="ghost">主菜单</button>
+      </span>
+    </header>
+    <main id="app"><div class="boot"><div class="boot-lantern"></div><span>正在点亮灯火…</span></div></main>
+    <div id="toast" class="toast hidden"></div>
+    <div id="overlay" class="overlay hidden"><div class="overlay-box" id="overlay-box"></div></div>
+    <footer class="footer">百川 BAICHUAN 原创 IP · 横版 3:2 · 数据源：完整版设计总包（2026-12-27）</footer>
+  </div>
+</div>
+<script type="module" src="js/app.mjs"></script>
+</body>
+</html>

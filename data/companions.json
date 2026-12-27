@@ -1,0 +1,310 @@
+{
+  "meta": {
+    "total_companions": 12,
+    "protagonist": "无名旅人：没有姓名、没有固定出身、没有主角团；开场自带一枚战前熔心工程普通工人的旧工牌，没有特权只有责任",
+    "red_line": "伙伴不是队友、不进战斗卡组、不提供数值加成、不因好感度解锁告白；他们是带路、作证、作保、留下的人，最多同时同行两位，到站必须下车，主线必达不依赖任何一位",
+    "policy": "伙伴从既有 96 位人物中产生，不新增角色；不进战斗卡组，不构成固定主角团；全部引路关系外键闭合",
+    "owner": "叙事层规格；正式剧情正文归 DSH"
+  },
+  "journey_loop": {
+    "protagonist": "无名旅人：没有姓名、没有固定出身、没有主角团；开场自带一枚战前熔心工程普通工人的旧工牌，没有特权只有责任",
+    "red_line": "伙伴不是队友、不进战斗卡组、不提供数值加成、不因好感度解锁告白；他们是带路、作证、作保、留下的人，最多同时同行两位，到站必须下车，主线必达不依赖任何一位",
+    "five_steps": [
+      {
+        "step": 1,
+        "name": "进一城",
+        "content": "沿 16 地区 448 节点抵达，先看见的是气味、灯与一处不对劲的账，不是任务面板"
+      },
+      {
+        "step": 2,
+        "name": "认一个人",
+        "content": "从 npcs_voice.json 取一位具名人物，由他的声线、习惯动作与不肯答的问题把城市立起来"
+      },
+      {
+        "step": 3,
+        "name": "接一桩事",
+        "content": "人物托付的不是『任务』，是他自己过不去的一页纸／一件旧物／一笔人情；由此进入地区事件或支线"
+      },
+      {
+        "step": 4,
+        "name": "留一样变化",
+        "content": "办完之后世界留下一处可见变化：一盏灯、一页账、一个被补回的名字、一个习惯动作的改变"
+      },
+      {
+        "step": 5,
+        "name": "带出下一段路",
+        "content": "此人把旅人引向下一个信标或另一座城的同一个人；主线与支线由此从人间关系里长出来，不是从公告板接出来"
+      }
+    ],
+    "how_main_emerges": "13 信标不是旅人主动去『讨伐』的目标，而是沿途人与人互相托付时逐级浮出的同一件事：误点→对账→接班；错过信标时由日常细节补回，不弹窗补设定",
+    "how_side_emerges": "53 支线全部由具名人物发起或牵连，每位同行伙伴固定带出 1～3 条地区支线与跨幕连锁；世界支线不由公告板批量发放",
+    "companion_rule": "同行关系有起点、有期限、有告别：相识于具体场面，结伴于一件共同要办好的事，分别于各自必须守住的城与班；告别不写煽情，只写他回去做自己该做的事"
+  },
+  "companions": [
+    {
+      "npc_id": "npc-01",
+      "name": "关铎",
+      "act_join": 1,
+      "join_region": "region-01",
+      "join_scene": "旧邮车残骸旁，他把怀表链在掌心绕了一圈，先报「三点差七分」，再问旅人是不是来接这一班的",
+      "bond_trigger": "旅人没有替他解释晚点，只把调度页折成三折递回去；他第一次把表链压进登记簿底下",
+      "travel_boundary": "第一幕末「最后一班」进站后留在烬岚枢纽城：车要按点走，站台要有人把登记簿搬完",
+      "leads_main_beacon": [
+        "QST-A1-1",
+        "QST-A1-2",
+        "QST-A1-4"
+      ],
+      "leads_side_quests": [
+        "QST-R01-01"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-03"
+      ],
+      "companion_scene_hook": "夜里歇脚时他仍报时刻，却不报「晚点」了，只报「还差几分钟到下一站」",
+      "ending_stance": "E1 他让全频段播完，自己在调度页上补记这一段；E2 他把登记簿锁进封存件；E3 他拒绝在优先权指令上签字；E4 他还在报点，只是不再有下一班"
+    },
+    {
+      "npc_id": "npc-02",
+      "name": "桑荞",
+      "act_join": 1,
+      "join_region": "region-01",
+      "join_scene": "配给中心窗口，她先闻了一下旅人的袖口，说「这灰不是今天落的」，才肯把水牌推过来",
+      "bond_trigger": "旅人替她把被改过的那一页留白，没替她作证；她此后每过一站都先替旅人闻一遍水",
+      "travel_boundary": "第一幕末留在烬岚枢纽城配水站：换滤布的时候不能没有人守着",
+      "leads_main_beacon": [
+        "QST-A1-2",
+        "QST-A1-3"
+      ],
+      "leads_side_quests": [
+        "QST-R01-02",
+        "QST-R01-03"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-05"
+      ],
+      "companion_scene_hook": "进新城的第一件事不是看路牌，是蹭一下鼻梁，报一句「这水发涩」或「今天能喝」",
+      "ending_stance": "E1 她把净水试纸交给下一位；E2 她照旧每天闻一次封存区外的水；E3 她替交出密钥的一方验水；E4 她把最后半壶水分给还在的人"
+    },
+    {
+      "npc_id": "npc-03",
+      "name": "包磐",
+      "act_join": 1,
+      "join_region": "region-02",
+      "join_scene": "凛霜供暖站夜班，他敲了两下炉门听回音，把半铲煤让给旅人，说「先暖手，再问路」",
+      "bond_trigger": "旅人没问他累不累，只替他把压冬票上少掉的那一笔核回原处",
+      "travel_boundary": "第二幕「万城同席」前回凛霜雪原：夜班炉到天亮不能断火",
+      "leads_main_beacon": [
+        "QST-A2-2",
+        "QST-A2-4"
+      ],
+      "leads_side_quests": [
+        "QST-R02-01",
+        "QST-R02-03"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-04"
+      ],
+      "companion_scene_hook": "每次生火都用铁钩敲两下，旅人后来学会听第二声回音判断风从哪边灌",
+      "ending_stance": "E1 他当众念出配额单上被补填的一笔；E2 他守着封存线外的炉；E3 他替站队的一方压住炉温；E4 他在雪原重新学自己生火"
+    },
+    {
+      "npc_id": "npc-05",
+      "name": "韦缇",
+      "act_join": 2,
+      "join_region": "region-03",
+      "join_scene": "曜砂司历台，她理平袖口才翻历页，指尖不碰字，告诉旅人「正历与旧历差的那一天，正好是你到站的日子」",
+      "bond_trigger": "旅人没有追问她删掉了哪一行，只把历算残页按原样折好还给她",
+      "travel_boundary": "第二幕「万城同席」后留在曜砂王城：祭司要替全城把下一年的历算念完",
+      "leads_main_beacon": [
+        "QST-A2-3",
+        "QST-A2-5"
+      ],
+      "leads_side_quests": [
+        "QST-R03-01",
+        "QST-R03-03"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-02"
+      ],
+      "companion_scene_hook": "每过一城都对一次本地钟点，却从不说「差了几年」，只说「差了几日」",
+      "ending_stance": "E1 她第一次在正历旁边补写旧历的那一行；E2 她把两本历一并封存；E3 她为交出解释权的一方司历；E4 她把历页翻到空白的一年"
+    },
+    {
+      "npc_id": "npc-07",
+      "name": "阿铆",
+      "act_join": 2,
+      "join_region": "region-04",
+      "join_scene": "雾海老灯塔，守钟机让齿轮空转半圈再停，报出「钟机停摆三分；同行请求，已记录」",
+      "bond_trigger": "旅人没有替它修好钟，只在熄灯前替它留了两秒底噪",
+      "travel_boundary": "它是固定型机械生命，不离开灯塔；所谓同行是沿途替旅人远程报时、校对每一站的钟差",
+      "leads_main_beacon": [
+        "QST-A2-5",
+        "QST-A3-1"
+      ],
+      "leads_side_quests": [
+        "QST-R04-03"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-01"
+      ],
+      "companion_scene_hook": "每到整点，旅人怀里的旧报时记录会提前两秒发烫，然后传来一句「已校」",
+      "ending_stance": "E1 它把全频段录音转发到底；E2 它继续报时，只是不再有人回应；E3 它按优先权指令校时；E4 它执行最后一次自检后停机"
+    },
+    {
+      "npc_id": "npc-09",
+      "name": "莘蘅",
+      "act_join": 2,
+      "join_region": "region-05",
+      "join_scene": "森垣药圃，她把药包纸角折平才递过来，先问「今夜睡得着吗」，再提亚人歌谣被喝止的事",
+      "bond_trigger": "旅人替她把漏签的药包送回原主，却没替她签那个名字",
+      "travel_boundary": "第二幕末留在森垣巨林：留根的那一垄过季之前不能没有人晒药",
+      "leads_main_beacon": [
+        "QST-A2-5",
+        "QST-A3-2"
+      ],
+      "leads_side_quests": [
+        "QST-R05-01",
+        "QST-R05-03"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-02"
+      ],
+      "companion_scene_hook": "同行时若听见孩子哼歌谣，她会放慢脚步，等大人走远再轻哼下半段",
+      "ending_stance": "E1 她把歌谣下半段教给学校；E2 她只教给孩子前半段；E3 她去安抚被划走取暖权的那片林子；E4 她把最后一垄留根移进新土"
+    },
+    {
+      "npc_id": "npc-11",
+      "name": "聂锻",
+      "act_join": 2,
+      "join_region": "region-06",
+      "join_scene": "炉心康复室，他活动义肩让关节响一声，说「再抬半寸，今天不疼就好」，顺手指出旅人背包工牌的旧接口规格",
+      "bond_trigger": "旅人陪他把失联义肢的件号核完，没有说「你已经很坚强了」",
+      "travel_boundary": "第二幕「万城同席」后回铁躯互助社：下一批康复的人还等着有人陪练",
+      "leads_main_beacon": [
+        "QST-A2-3",
+        "QST-A3-3"
+      ],
+      "leads_side_quests": [
+        "QST-R06-01",
+        "QST-R06-02"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-03"
+      ],
+      "companion_scene_hook": "每次歇脚都把义肢擦一遍摆在床头，旅人后来认得那道接口属于哪一代工人",
+      "ending_stance": "E1 他把工牌的来历讲给学徒听；E2 他把接口规格写进封存件；E3 他替交出密钥的一方护住康复室；E4 他教人用没有电的旧工具"
+    },
+    {
+      "npc_id": "npc-16",
+      "name": "黎舸",
+      "act_join": 2,
+      "join_region": "region-08",
+      "join_scene": "渊潮码头，他把算盘珠拨回原位重新拨一遍，报「这价能换两程路，不赊」，顺手替旅人压下一份货单",
+      "bond_trigger": "旅人当众把被调包铅封的指印指给他看，却没有替他出头要回那一箱货",
+      "travel_boundary": "第二幕末留在渊潮海岸：黑锚商会的账不能换人经手",
+      "leads_main_beacon": [
+        "QST-A2-1",
+        "QST-A2-2"
+      ],
+      "leads_side_quests": [
+        "QST-R08-01",
+        "QST-R08-02",
+        "QST-R14-01"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-04"
+      ],
+      "companion_scene_hook": "每到一城先问「这儿一天改几次价」，再决定要不要替旅人垫一程路",
+      "ending_stance": "E1 他把三遍牌价原件交给所有频段；E2 他把价本封进玻璃化岩层旁；E3 他成了新账的经手人之一；E4 他把账本撕下半页当引火纸"
+    },
+    {
+      "npc_id": "npc-23",
+      "name": "芮棉",
+      "act_join": 2,
+      "join_region": "region-11",
+      "join_scene": "归墟清洗站，她把装备袖口翻过来摸内衬，说「过三验，先静置；这件还认人」，把一件旧护具发给旅人",
+      "bond_trigger": "旅人没追问红印绝件的来路，只帮她把无名旧物的标签补完",
+      "travel_boundary": "第三幕「守夜协议苏醒」前回清洗站：红印件不能没人贴印",
+      "leads_main_beacon": [
+        "QST-A2-5",
+        "QST-A3-2"
+      ],
+      "leads_side_quests": [
+        "QST-R11-01",
+        "QST-R11-02"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-02"
+      ],
+      "companion_scene_hook": "路上遇到待拆旧物会停一息，用掌心按平一枚不存在的标签",
+      "ending_stance": "E1 她把清洗记录一并公开；E2 她给封存件贴最后一枚印；E3 她只按本方清单贴印；E4 她把最后一枚标签贴在空墙上"
+    },
+    {
+      "npc_id": "NPC-R12-03",
+      "name": "汤三",
+      "act_join": 3,
+      "join_region": "region-12",
+      "join_scene": "百川汇市合汤摊，他用勺背撇掉浮灰，不吹，把最旧的一块留碗牌推给旅人：「不按先后，按谁今夜没处去」",
+      "bond_trigger": "旅人替他把旧汤引分锅的那一段路走完，没问那家为什么只剩一个姓",
+      "travel_boundary": "第三幕终局前停在熔河裂带水边石阶：最后一锅汤得有人守到分完",
+      "leads_main_beacon": [
+        "QST-A3-3",
+        "QST-A3-4"
+      ],
+      "leads_side_quests": [
+        "QST-R12-02",
+        "QST-R12-03"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-05"
+      ],
+      "companion_scene_hook": "每到一处歇脚先撇一次浮灰，哪怕碗里只有热水；旅人后来自己也会这个动作",
+      "ending_stance": "E1 他照旧先盛一碗放在空位前；E2 他把汤引封进坛子留给下一代；E3 他只给站定这一方分汤；E4 他用最后一锅汤替冻着的人暖手"
+    },
+    {
+      "npc_id": "NPC-R15-02",
+      "name": "极灯",
+      "act_join": 3,
+      "join_region": "region-15",
+      "join_scene": "极光苔原观测站，他交班前把炉门把手在掌心捂一下，交代的不是温度，是「别让炉子太像一座城」",
+      "bond_trigger": "旅人替他把昨夜读数校到尾数，却没替他抹掉那一行「无异常」",
+      "travel_boundary": "第三幕终局前留在观测站：守夜炉门必须有人交班给下一班",
+      "leads_main_beacon": [
+        "QST-A3-1",
+        "QST-A3-2"
+      ],
+      "leads_side_quests": [
+        "QST-R15-01",
+        "QST-R15-02",
+        "QST-R15-03"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-01"
+      ],
+      "companion_scene_hook": "夜里对着极光说一句不属于读数的话，天亮后自己否认说过",
+      "ending_stance": "E1 他把旧波形原件播出去；E2 他继续守封存线外的炉门；E3 他按交出方的指令校时；E4 他第一次让炉门彻底熄掉"
+    },
+    {
+      "npc_id": "NPC-R16-01",
+      "name": "炉末",
+      "act_join": 3,
+      "join_region": "region-16",
+      "join_scene": "熔河裂带，他取火样前把铁钳在炉沿磕一下灰，看了一眼旅人工牌，说「你不是来接班的吧……那也行，总得有人看着」",
+      "bond_trigger": "旅人陪他把最后一炉火样送进封样匣，没有替他决定封还是烧",
+      "travel_boundary": "终局炉口之前留在最外一层：封样匣不能没人守",
+      "leads_main_beacon": [
+        "QST-A3-3",
+        "QST-A3-4"
+      ],
+      "leads_side_quests": [
+        "QST-R16-01",
+        "QST-R16-03"
+      ],
+      "leads_chains": [
+        "QST-CHAIN-05"
+      ],
+      "companion_scene_hook": "把炉口的灰拨成一条直线，旅人在终局前认出那条线指向开关",
+      "ending_stance": "E1 他把两份火样一起交出去；E2 他亲手把封样匣压进玻璃化岩层；E3 他把火样交给新经手人；E4 他看着最后一炉熄掉，把钳子搁下"
+    }
+  ]
+}

@@ -1,0 +1,1507 @@
+{
+  "meta": {
+    "total": 96,
+    "canon": 24,
+    "design_suggested": 54,
+    "title_only": 18,
+    "title_render_policy": "identity_title 为玩家可见身份称谓，已清除全部占位后缀；按 name_status=title_only 渲染"
+  },
+  "npcs": [
+    {
+      "npc_id": "npc-01",
+      "name": "关铎",
+      "display_name": "关铎",
+      "name_status": "canon",
+      "canon_name": "关铎",
+      "identity_title": "烬岚联邦·铁路卫队，夜班押车长，人类。",
+      "force_id": "force-01",
+      "region_id": "region-01",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-02",
+      "name": "桑荞",
+      "display_name": "桑荞",
+      "name_status": "canon",
+      "canon_name": "桑荞",
+      "identity_title": "烬岚联邦·净水行会，配水站嗅辨员，犬狼系。",
+      "force_id": "force-02",
+      "region_id": "region-01",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-03",
+      "name": "包磐",
+      "display_name": "包磐",
+      "name_status": "canon",
+      "canon_name": "包磐",
+      "identity_title": "凛霜诸邦·供暖站工会，夜班司炉班长，熊系。",
+      "force_id": "force-04",
+      "region_id": "region-02",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-04",
+      "name": "蒲苓",
+      "display_name": "蒲苓",
+      "name_status": "canon",
+      "canon_name": "蒲苓",
+      "identity_title": "凛霜诸邦·霜原猎团，追踪手，兔系。",
+      "force_id": "force-03",
+      "region_id": "region-02",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-05",
+      "name": "韦缇",
+      "display_name": "韦缇",
+      "name_status": "canon",
+      "canon_name": "韦缇",
+      "identity_title": "曜砂王国·日轮祭司团，司历祭司，狐系。",
+      "force_id": "force-05",
+      "region_id": "region-03",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-06",
+      "name": "贺燧",
+      "display_name": "贺燧",
+      "name_status": "canon",
+      "canon_name": "贺燧",
+      "identity_title": "曜砂王国·镜面工程师协会，镜面检修技师，猫系。",
+      "force_id": "force-06",
+      "region_id": "region-03",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-07",
+      "name": "阿铆",
+      "display_name": "阿铆",
+      "name_status": "canon",
+      "canon_name": "阿铆",
+      "identity_title": "雾海共和国·雾钟守望者，老灯塔守钟机，固定型机械生命。",
+      "force_id": "force-07",
+      "region_id": "region-04",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-08",
+      "name": "余潜",
+      "display_name": "余潜",
+      "name_status": "canon",
+      "canon_name": "余潜",
+      "identity_title": "雾海共和国·潮汐渔民互助会，水下抢修员，水生鳞系。",
+      "force_id": "force-08",
+      "region_id": "region-04",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-09",
+      "name": "莘蘅",
+      "display_name": "莘蘅",
+      "name_status": "canon",
+      "canon_name": "莘蘅",
+      "identity_title": "森垣联邦·森垣药师议会，药圃药师，鹿角系。",
+      "force_id": "force-09",
+      "region_id": "region-05",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-10",
+      "name": "应翎",
+      "display_name": "应翎",
+      "name_status": "canon",
+      "canon_name": "应翎",
+      "identity_title": "森垣联邦·兽耳氏族联盟，树冠瞭望与传信手，羽翼系。",
+      "force_id": "force-10",
+      "region_id": "region-05",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-11",
+      "name": "聂锻",
+      "display_name": "聂锻",
+      "name_status": "canon",
+      "canon_name": "聂锻",
+      "identity_title": "炉心联合体·铁躯互助社，康复训练师，人类义体使用者。",
+      "force_id": "force-12",
+      "region_id": "region-06",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-12",
+      "name": "阿砧",
+      "display_name": "阿砧",
+      "name_status": "canon",
+      "canon_name": "阿砧",
+      "identity_title": "炉心联合体·炉心机械工会，安全巡查与工伤登记员，人形智械。",
+      "force_id": "force-11",
+      "region_id": "region-06",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-13",
+      "name": "岑蕨",
+      "display_name": "岑蕨",
+      "name_status": "canon",
+      "canon_name": "岑蕨",
+      "identity_title": "辉塔圣座·辉塔医护骑士团，净化药师，鹿角系。",
+      "force_id": "force-13",
+      "region_id": "region-07",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-14",
+      "name": "砚生",
+      "display_name": "砚生",
+      "name_status": "canon",
+      "canon_name": "砚生",
+      "identity_title": "辉塔圣座·圣座账目改革派，账目抄录与校核，机械生命。",
+      "force_id": "force-14",
+      "region_id": "region-07",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-15",
+      "name": "柯溯",
+      "display_name": "柯溯",
+      "name_status": "canon",
+      "canon_name": "柯溯",
+      "identity_title": "渊潮港邦联·渊潮港务议会，验舱员兼泊位调度，水生鳞系。",
+      "force_id": "force-15",
+      "region_id": "region-08",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-16",
+      "name": "黎舸",
+      "display_name": "黎舸",
+      "name_status": "canon",
+      "canon_name": "黎舸",
+      "identity_title": "渊潮港邦联·黑锚商会，定价谈判代表，狐系。",
+      "force_id": "force-16",
+      "region_id": "region-08",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-17",
+      "name": "和砺",
+      "display_name": "和砺",
+      "name_status": "canon",
+      "canon_name": "和砺",
+      "identity_title": "岳垒王国·岳垒矿工兄弟会，矿井安全员兼救援副队长，犬狼系。",
+      "force_id": "force-17",
+      "region_id": "region-09",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-18",
+      "name": "岩穗",
+      "display_name": "岩穗",
+      "name_status": "canon",
+      "canon_name": "岩穗",
+      "identity_title": "岳垒王国·外垒自治会，通行证申诉代办，熊系。",
+      "force_id": "force-18",
+      "region_id": "region-09",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-19",
+      "name": "祁霁",
+      "display_name": "祁霁",
+      "name_status": "canon",
+      "canon_name": "祁霁",
+      "identity_title": "虹晶自治领·虹晶学院评议会，附魔器具与剂量计计量员，猫系。",
+      "force_id": "force-19",
+      "region_id": "region-10",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-20",
+      "name": "虞翎",
+      "display_name": "虞翎",
+      "name_status": "canon",
+      "canon_name": "虞翎",
+      "identity_title": "虹晶自治领·虹晶学院评议会，护盾塔高空维护员，羽翼系。",
+      "force_id": null,
+      "region_id": null,
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-21",
+      "name": "阮荞",
+      "display_name": "阮荞",
+      "name_status": "canon",
+      "canon_name": "阮荞",
+      "identity_title": "虹晶自治领·魔晶矿工联合会，提纯学徒兼剂量记录，人类。",
+      "force_id": "force-20",
+      "region_id": "region-10",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-22",
+      "name": "许碛",
+      "display_name": "许碛",
+      "name_status": "canon",
+      "canon_name": "许碛",
+      "identity_title": "归墟边境同盟·边境预警观测站，读数校核员兼值班员，人类。",
+      "force_id": "force-22",
+      "region_id": null,
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-23",
+      "name": "芮棉",
+      "display_name": "芮棉",
+      "name_status": "canon",
+      "canon_name": "芮棉",
+      "identity_title": "归墟边境同盟·归墟回收者公会，清洗站班长兼装备发放员，兔系。",
+      "force_id": "force-21",
+      "region_id": "region-11",
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "npc-24",
+      "name": "拾铆",
+      "display_name": "拾铆",
+      "name_status": "canon",
+      "canon_name": "拾铆",
+      "identity_title": "归墟边境同盟·归墟回收者公会，旧物鉴定与拆解工械，机械生命。",
+      "force_id": null,
+      "region_id": null,
+      "source": "卷十六·之一/之二（可选专名，非固定主角团）",
+      "active_in": [
+        "prototype",
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-23",
+      "name": "沈戈",
+      "display_name": "无旗护送队领队",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "无旗护送队领队",
+      "force_id": "force-23",
+      "region_id": null,
+      "source": "设定库 v1.2 无专名；本包建议命名，待 DSH 定名",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-24",
+      "name": "闻熄",
+      "display_name": "地下电台报时员",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "地下电台报时员",
+      "force_id": "force-24",
+      "region_id": null,
+      "source": "设定库 v1.2 无专名；本包建议命名，待 DSH 定名",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-25",
+      "name": "谷留",
+      "display_name": "种子库移栽记录员",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "种子库移栽记录员",
+      "force_id": "force-25",
+      "region_id": "region-05",
+      "source": "设定库 v1.2 无专名；本包建议命名，待 DSH 定名",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-26",
+      "name": "祝铣",
+      "display_name": "机械圣徒司仪",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "机械圣徒司仪",
+      "force_id": "force-26",
+      "region_id": null,
+      "source": "设定库 v1.2 无专名；本包建议命名，待 DSH 定名",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-27",
+      "name": "岚毂",
+      "display_name": "幻兽驯养师",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "幻兽驯养师",
+      "force_id": "force-27",
+      "region_id": null,
+      "source": "设定库 v1.2 无专名；本包建议命名，待 DSH 定名",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-28",
+      "name": "页衡",
+      "display_name": "旧世界档案馆校档员",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "旧世界档案馆校档员",
+      "force_id": "force-28",
+      "region_id": null,
+      "source": "设定库 v1.2 无专名；本包建议命名，待 DSH 定名",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R01-01",
+      "name": "楼伯",
+      "display_name": "楼伯",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "钟背巷旧报时员",
+      "force_id": "force-01",
+      "region_id": "region-01",
+      "personality_behavior": "每到整点先擦钟背灯罩再抬头看表，从不替谁改时间",
+      "memory_point": "袖口常年有一圈擦灯布的灰白印",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R01-02",
+      "name": "温杳",
+      "display_name": "温杳",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "五证核验窗口抄录员",
+      "force_id": "force-02",
+      "region_id": "region-01",
+      "personality_behavior": "先把水牌翻到灯下再问一句今天几班，话少但不推人",
+      "memory_point": "拇指压纸角会把票面折出固定一道",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R01-03",
+      "name": "车伯言",
+      "display_name": "车伯言",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "车厢住宅看管人",
+      "force_id": "force-23",
+      "region_id": "region-01",
+      "personality_behavior": "替不在家的住户收信，收一封就在门框上划一道",
+      "memory_point": "门框上划痕按月份分三组",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R01-04",
+      "name": "烬岚行商",
+      "display_name": "烬岚行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-01",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R02-01",
+      "name": "祁炭",
+      "display_name": "祁炭",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "供暖站夜班添煤工",
+      "force_id": "force-04",
+      "region_id": "region-02",
+      "personality_behavior": "接班前先用手背试炉门温度，再记火木上按一道",
+      "memory_point": "手套右拇指磨出一块亮皮",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R02-02",
+      "name": "雪眉",
+      "display_name": "雪眉",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "雪原看辙人",
+      "force_id": "force-03",
+      "region_id": "region-02",
+      "personality_behavior": "单膝跪下看车辙深浅，起身才肯报路",
+      "memory_point": "靴底永远沾着两色冰碴",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R02-03",
+      "name": "窖婆",
+      "display_name": "窖婆",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "冻窖街守锁人",
+      "force_id": "force-02",
+      "region_id": "region-02",
+      "personality_behavior": "三把锁一把归自己、一把归街坊、一把空着等债主",
+      "memory_point": "腰间铜钥匙按长短排成台阶",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R02-04",
+      "name": "凛霜行商",
+      "display_name": "凛霜行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-02",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R03-01",
+      "name": "沙砚",
+      "display_name": "沙砚",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "日轮历算抄写徒",
+      "force_id": "force-05",
+      "region_id": "region-03",
+      "personality_behavior": "每算错一格就重新量一遍日影，不推给风",
+      "memory_point": "袖口夹着三支长短不同的炭笔",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R03-02",
+      "name": "镜六",
+      "display_name": "镜六",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "镜背坡补镜匠",
+      "force_id": "force-06",
+      "region_id": "region-03",
+      "personality_behavior": "看镜先听敲击声，再拿验光靶比对",
+      "memory_point": "左眼罩是磨薄的镜背料",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R03-03",
+      "name": "窖娘",
+      "display_name": "窖娘",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "窖口巷分水人",
+      "force_id": "force-02",
+      "region_id": "region-03",
+      "personality_behavior": "按水簿点名，谁家病号水多一勺都要在页边画圈",
+      "memory_point": "围裙上别着色卡和记芯牌",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R03-04",
+      "name": "曜砂行商",
+      "display_name": "曜砂行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-03",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R04-01",
+      "name": "潮耳",
+      "display_name": "潮耳",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "潮簿员",
+      "force_id": "force-08",
+      "region_id": "region-04",
+      "personality_behavior": "记录潮位前先听三分钟水声，潮不对就不下笔",
+      "memory_point": "腰上挂一截缠了三道绳的测深杆",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R04-02",
+      "name": "灯油三",
+      "display_name": "灯油三",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "灯油街配灯人",
+      "force_id": "force-07",
+      "region_id": "region-04",
+      "personality_behavior": "按潮点熄灯不按钟点，谁催都不提前",
+      "memory_point": "指缝里常年洗不净的灯油味",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R04-03",
+      "name": "船娘岫",
+      "display_name": "船娘岫",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "沉城沿船屋修补人",
+      "force_id": "force-15",
+      "region_id": "region-04",
+      "personality_behavior": "补船先补最不显眼的那道缝，说漏风先从那里起",
+      "memory_point": "围裙口袋里总有三枚不同长度的木楔",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R04-04",
+      "name": "雾海行商",
+      "display_name": "雾海行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-04",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R05-01",
+      "name": "叶簌",
+      "display_name": "叶簌",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "药圃晒药人",
+      "force_id": "force-09",
+      "region_id": "region-05",
+      "personality_behavior": "每包药签都写采地采时，少一项就整包重晾",
+      "memory_point": "指甲缝里有洗不掉的苦涩药汁",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R05-02",
+      "name": "羽七",
+      "display_name": "羽七",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "树冠传信手",
+      "force_id": "force-10",
+      "region_id": "region-05",
+      "personality_behavior": "滑翔前先数三下风，第三下不对就落地等",
+      "memory_point": "束翼带打了两个不同颜色的结",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R05-03",
+      "name": "种婆",
+      "display_name": "种婆",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "种子库看守",
+      "force_id": "force-25",
+      "region_id": "region-05",
+      "personality_behavior": "发种子必附带一张移栽记录卡，回收时才肯发下一批",
+      "memory_point": "口袋里按季节分装四色种子袋",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R05-04",
+      "name": "森垣行商",
+      "display_name": "森垣行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-05",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R06-01",
+      "name": "铆生",
+      "display_name": "铆生",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "焊花坡学徒",
+      "force_id": "force-11",
+      "region_id": "region-06",
+      "personality_behavior": "入门先递旧钳，分螺丝时按尺寸排成三行",
+      "memory_point": "掌心有一道被炉渣烫出的月牙印",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R06-02",
+      "name": "义肩",
+      "display_name": "义肩",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "义体康复陪练",
+      "force_id": "force-12",
+      "region_id": "region-06",
+      "personality_behavior": "先问对方今天哪一处疼，再决定扶哪只胳膊",
+      "memory_point": "义肢接口处挂着自己刻的件号牌",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R06-03",
+      "name": "渣叔",
+      "display_name": "渣叔",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "炉渣埂收渣人",
+      "force_id": "force-04",
+      "region_id": "region-06",
+      "personality_behavior": "收渣先分可回炉与不可回炉，谁催都不混",
+      "memory_point": "肩上扛一柄磨得发亮的短钩",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R06-04",
+      "name": "炉心行商",
+      "display_name": "炉心行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-06",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R07-01",
+      "name": "账眉",
+      "display_name": "账眉",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "抄录校核员",
+      "force_id": "force-14",
+      "region_id": "region-07",
+      "personality_behavior": "每一笔赈济都要比对两本册子，少一个章就不放行",
+      "memory_point": "袖口别着一枚磨平的校核铜尺",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R07-02",
+      "name": "汤姊",
+      "display_name": "汤姊",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "洗阶送汤人",
+      "force_id": "force-13",
+      "region_id": "region-07",
+      "personality_behavior": "先给最冷的那个人盛第一碗，从不按队先后",
+      "memory_point": "饭盒套上绣着一道歪斜的汤线",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R07-03",
+      "name": "灯录",
+      "display_name": "灯录",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "添灯巷登记员",
+      "force_id": "force-13",
+      "region_id": "region-07",
+      "personality_behavior": "给新增的灯记名字，搬家也不肯划掉旧页",
+      "memory_point": "指间常年沾着灯油与印泥混色",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R07-04",
+      "name": "辉塔行商",
+      "display_name": "辉塔行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-07",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R08-01",
+      "name": "舱三",
+      "display_name": "舱三",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "验舱员",
+      "force_id": "force-15",
+      "region_id": "region-08",
+      "personality_behavior": "先验铅封再看单，开封前必让货主按手印",
+      "memory_point": "腰间挂一枚刻着泊位号的铜牌",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R08-02",
+      "name": "价婆",
+      "display_name": "价婆",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "牌价板抄价人",
+      "force_id": "force-16",
+      "region_id": "region-08",
+      "personality_behavior": "一天三次按潮改价，价签背面记着上一次的潮位",
+      "memory_point": "围裙口袋装满长短不一的粉笔头",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R08-03",
+      "name": "铅字乙",
+      "display_name": "铅字乙",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "号外排字工",
+      "force_id": "force-24",
+      "region_id": "region-08",
+      "personality_behavior": "排字先留一行空，说留给明天改口",
+      "memory_point": "指腹有铅字压出的方格茧",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R08-04",
+      "name": "渊潮行商",
+      "display_name": "渊潮行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-08",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R09-01",
+      "name": "岩铃",
+      "display_name": "岩铃",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "矿井安全员",
+      "force_id": "force-17",
+      "region_id": "region-09",
+      "personality_behavior": "下井前点两遍人数，少一个人就整队不下",
+      "memory_point": "腰上挂着磨亮的瓦斯灯与一叠旧绳牌",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R09-02",
+      "name": "关牒",
+      "display_name": "关牒",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "通行证申诉代办",
+      "force_id": "force-18",
+      "region_id": "region-09",
+      "personality_behavior": "替人写申诉先问清三代住哪，不肯替假名字担保",
+      "memory_point": "指节压纸时会把印泥蹭到袖口",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R09-03",
+      "name": "缆九",
+      "display_name": "缆九",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "缆车尾检修员",
+      "force_id": "force-11",
+      "region_id": "region-09",
+      "personality_behavior": "听钢索声音就能报出哪一段该换",
+      "memory_point": "手套掌心缝了一层旧帆布",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R09-04",
+      "name": "岳垒行商",
+      "display_name": "岳垒行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-09",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R10-01",
+      "name": "格厘",
+      "display_name": "格厘",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "剂量计计量员",
+      "force_id": "force-19",
+      "region_id": "region-10",
+      "personality_behavior": "每次配晶先在纸上写三遍剂量，再动手",
+      "memory_point": "指尖有淡淡的晶粉反光",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R10-02",
+      "name": "晶徒",
+      "display_name": "晶徒",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "提纯学徒",
+      "force_id": "force-20",
+      "region_id": "region-10",
+      "personality_behavior": "记录每炉杂质比记工钱还认真，少一行就重炼",
+      "memory_point": "袖口缝着一只装晶屑的小布袋",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R10-03",
+      "name": "书守",
+      "display_name": "书守",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "抄书廊封存员",
+      "force_id": "force-28",
+      "region_id": "region-10",
+      "personality_behavior": "封存一批旧档必留一张索书卡，谁借谁签名",
+      "memory_point": "袖里总露出半截索书卡",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R10-04",
+      "name": "虹晶行商",
+      "display_name": "虹晶行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-10",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R11-01",
+      "name": "印九",
+      "display_name": "印九",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "清洗站贴印员",
+      "force_id": "force-21",
+      "region_id": "region-11",
+      "personality_behavior": "贴印前先摸货边温度，再决定贴哪一色",
+      "memory_point": "手套上留着三色印泥的叠痕",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R11-02",
+      "name": "碑录",
+      "display_name": "碑录",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "刻碑巷抄名匠",
+      "force_id": "force-28",
+      "region_id": "region-11",
+      "personality_behavior": "刻错一笔就整块重磨，不肯在名字上省工",
+      "memory_point": "右手小指有一道常年握凿的厚茧",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R11-03",
+      "name": "报落生",
+      "display_name": "报落生",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "落点记录员",
+      "force_id": "force-22",
+      "region_id": "region-11",
+      "personality_behavior": "每次报落都把风向写在页脚，说下回要用",
+      "memory_point": "腰间挂着一只折了角的记录夹板",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R11-04",
+      "name": "归墟行商",
+      "display_name": "归墟行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-11",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R12-01",
+      "name": "岔娘",
+      "display_name": "岔娘",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "岔口灯点灯人",
+      "force_id": "force-24",
+      "region_id": "region-12",
+      "personality_behavior": "天黑前先点岔口再点闸灯，从不颠倒",
+      "memory_point": "发间别着一枚熄了火的旧灯芯",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R12-02",
+      "name": "秤平",
+      "display_name": "秤平",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "汇市公证秤手",
+      "force_id": "force-15",
+      "region_id": "region-12",
+      "personality_behavior": "每杆秤挂误差签，少签就不肯开市",
+      "memory_point": "袖口总备三枚不同颜色的误差签",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R12-03",
+      "name": "汤三",
+      "display_name": "汤三",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "合汤摊主",
+      "force_id": "force-23",
+      "region_id": "region-12",
+      "personality_behavior": "留碗牌按汤底浓淡分挂，不按客人身份",
+      "memory_point": "围裙上烤出一片深浅不一的汤渍",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R12-04",
+      "name": "百川行商",
+      "display_name": "百川行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-12",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R13-01",
+      "name": "风旗",
+      "display_name": "风旗",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "转场领队",
+      "force_id": "force-23",
+      "region_id": "region-13",
+      "personality_behavior": "每晚点名两遍，第二遍只点没应声的人",
+      "memory_point": "腰间挂着三面不同颜色的风向布",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R13-02",
+      "name": "灯客",
+      "display_name": "灯客",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "空城点灯人",
+      "force_id": "force-24",
+      "region_id": "region-13",
+      "personality_behavior": "替无人居住的屋子点灯，说给后来的人看路",
+      "memory_point": "怀里揣着一盒防潮火柴",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R13-03",
+      "name": "皮九",
+      "display_name": "皮九",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "盐鞣皮匠",
+      "force_id": "force-03",
+      "region_id": "region-13",
+      "personality_behavior": "按草痕判断兽群走向，鞣皮前先量风向",
+      "memory_point": "指缝里是盐与草灰混出的白",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R13-04",
+      "name": "灰原行商",
+      "display_name": "灰原行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-13",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R14-01",
+      "name": "分账婆",
+      "display_name": "分账婆",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "沉船分账见证人",
+      "force_id": "force-15",
+      "region_id": "region-14",
+      "personality_behavior": "六份账一份不落，谁少一份就压住不签",
+      "memory_point": "袖里揣着一叠折成六折的分账页",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R14-02",
+      "name": "沼灯",
+      "display_name": "沼灯",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "水上聚落点灯人",
+      "force_id": "force-08",
+      "region_id": "region-14",
+      "personality_behavior": "按涨水线点灯，水涨一尺灯挪一尺",
+      "memory_point": "脚上永远穿着沾泥的长筒靴",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R14-03",
+      "name": "捞九",
+      "display_name": "捞九",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "打捞队绳牌手",
+      "force_id": "force-21",
+      "region_id": "region-14",
+      "personality_behavior": "下潜前把绳牌按回检日排好，少一枚不下水",
+      "memory_point": "腰间挂着三枚打了不同结的木牌",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R14-04",
+      "name": "沉沼行商",
+      "display_name": "沉沼行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-14",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R15-01",
+      "name": "读数生",
+      "display_name": "读数生",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "读数校核员",
+      "force_id": "force-22",
+      "region_id": "region-15",
+      "personality_behavior": "每班先抄昨夜的尾数再抬头看天，不凭印象",
+      "memory_point": "袖口别着一只磨亮的铅笔头",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R15-02",
+      "name": "极灯",
+      "display_name": "极灯",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "观测站守夜人",
+      "force_id": "force-22",
+      "region_id": "region-15",
+      "personality_behavior": "换班必把炉门温度交代一遍才肯走",
+      "memory_point": "手套里垫着一层旧毛毡",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R15-03",
+      "name": "冰辙",
+      "display_name": "冰辙",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "冰河看辙人",
+      "force_id": "force-03",
+      "region_id": "region-15",
+      "personality_behavior": "只走背风那侧，说迎风的辙第二天就平了",
+      "memory_point": "鞋底钉着可拆的冰爪",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R15-04",
+      "name": "极光行商",
+      "display_name": "极光行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-15",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R16-01",
+      "name": "炉末",
+      "display_name": "炉末",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "熔心外层守炉人",
+      "force_id": "force-04",
+      "region_id": "region-16",
+      "personality_behavior": "交班前把火样铁片插进最后一炉，拔出来才肯签字",
+      "memory_point": "手背有一道旧烫痕排成三道",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R16-02",
+      "name": "封样七",
+      "display_name": "封样七",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "封样归档员",
+      "force_id": "force-28",
+      "region_id": "region-16",
+      "personality_behavior": "给绝件贴印前先读一遍编号，读错就换一支笔",
+      "memory_point": "袖口别着红黄绿三支印笔",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R16-03",
+      "name": "泉语",
+      "display_name": "泉语",
+      "name_status": "design_suggested",
+      "canon_name": null,
+      "identity_title": "温泉议事记录人",
+      "force_id": "force-14",
+      "region_id": "region-16",
+      "personality_behavior": "只记谁先开口、谁最后让步，不记谁声最大",
+      "memory_point": "膝上总摊着一本被水汽泡皱的册子",
+      "source": "设定库 v1.2；卷三十·人间白天志；地区设计矩阵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-R16-04",
+      "name": "熔河行商",
+      "display_name": "熔河行商",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "跨区行商（身份称谓）",
+      "force_id": "force-23",
+      "region_id": "region-16",
+      "personality_behavior": "按各地区牌价板与路祭规矩调整货单，不替人担保",
+      "memory_point": "背囊上挂着所经地区的三枚旧水牌",
+      "source": "设定库 rule-06、rule-19；卷三十·人间白天志",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-C-01",
+      "name": "播音者·熄灯前",
+      "display_name": "地下电台「余烬之声」跨幕广播员",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "地下电台「余烬之声」跨幕广播员",
+      "force_id": "force-24",
+      "region_id": null,
+      "source": "设定库 force-24；设计文档 7.2",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "npc_id": "NPC-C-02",
+      "name": "寄信人·无名",
+      "display_name": "无名信件跨幕寄信人（身份称谓）",
+      "name_status": "title_only",
+      "canon_name": null,
+      "identity_title": "无名信件跨幕寄信人（身份称谓）",
+      "force_id": "force-28",
+      "region_id": null,
+      "source": "设定库 force-28；设计文档 7.2",
+      "active_in": [
+        "full"
+      ]
+    }
+  ]
+}

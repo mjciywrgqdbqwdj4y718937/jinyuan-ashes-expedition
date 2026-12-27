@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "total": 36
+  },
+  "relics": [
+    {
+      "relic_id": "REL-01",
+      "name": "雾钟的备用锤",
+      "source": "`item-11` 残响屏蔽箱与数据打捞盘；`force-07` 雾钟守望者",
+      "passive_effect": "每场战斗第一次发动英雄技能时，额外使一个敌方随从本回合不能攻击",
+      "drawback": "进入雾海群岛后效果翻倍，但每场战斗开始己方英雄失 1 点生命（钟声耗神）",
+      "drop_from": "ELT-R02 / 第二幕雾海",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-02",
+      "name": "种子守望者的玻璃罐",
+      "source": "`item-05` 温室农业套件；`ecology-01` 灰绿新芽",
+      "passive_effect": "每场战斗开始时，若牌组含「灰绿新芽」或「留根」，抽一张牌",
+      "drawback": "每局最多触发 8 次，之后罐中种子用尽",
+      "drop_from": "宝藏 / 第二幕森垣",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-03",
+      "name": "记芯牌",
+      "source": "`custom-05` 滤芯与试纸",
+      "passive_effect": "每场战斗首次治疗生效时，额外恢复 1 点生命",
+      "drawback": "若本回合受到污染类伤害，该回合不触发",
+      "drop_from": "ELT-R01 / 事件 EVT-A1-01-03",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-04",
+      "name": "火种盒",
+      "source": "`custom-01` 灶册与借火",
+      "passive_effect": "每幕第一次进入休整节点时，恢复量 +3；探索层在雪原天气下补给消耗 -1",
+      "drawback": "每幕只用一次",
+      "drop_from": "ELT-R04 / 事件 EVT-A1-02-09",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-05",
+      "name": "恒温阵外套",
+      "source": "`item-01` 恒温阵外套",
+      "passive_effect": "每场战斗开始获得 2 点护甲",
+      "drawback": "阵纹耗热：每走 3 个节点扣 1 补给，不扣则护甲不再生成",
+      "drop_from": "第一幕商店 / 宝藏",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-06",
+      "name": "魔晶暖炉",
+      "source": "`item-02` 魔晶暖炉",
+      "passive_effect": "每回合结束己方英雄恢复 1 点生命",
+      "drawback": "每场战斗第 6 回合起失效（魔晶片烧尽），需商店补充",
+      "drop_from": "第一幕商店 / 第二幕炉心",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-07",
+      "name": "地铁线路图",
+      "source": "`item-16` 地铁线路图",
+      "passive_effect": "地图每层的可选节点额外显示一个风险评级；选路时多一条绕行连线",
+      "drawback": "仅第一幕与第二幕有效",
+      "drop_from": "普通战斗掉落 / 事件 EVT-A1-01-15",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-08",
+      "name": "拆单与件号",
+      "source": "`craft-21` 拆单、`craft-22` 件号",
+      "passive_effect": "机械随从亡语额外召唤一个 1/1「零件」",
+      "drawback": "每回合限一次",
+      "drop_from": "第二幕炉心精英",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-09",
+      "name": "印单与三验",
+      "source": "`rule-09` 印单、`rule-10` 三验",
+      "passive_effect": "进入黄印类事件时，额外获得一次「验印」选项（不扣补给）",
+      "drawback": "不免除三印污染伤害",
+      "drop_from": "事件 EVT-A1-01-07 / 归墟",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-10",
+      "name": "压冬票存根",
+      "source": "`rule-01` 压冬票",
+      "passive_effect": "商店删卡首次价格 -25 热票；进入商店时额外获得一次免费补给",
+      "drawback": "冬季（灰烬浓度 ≥ 2）失效",
+      "drop_from": "ELT-R03 / 事件 EVT-A1-02-02",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-11",
+      "name": "留碗牌",
+      "source": "`custom-08` 热汤摊",
+      "passive_effect": "每局第一次英雄生命归零前，自动恢复 8 点生命并消耗本行囊物",
+      "drawback": "一次性，且只在已触发 EVT-A2-12-06 时生效",
+      "drop_from": "事件 EVT-A2-12-06 分支",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-12",
+      "name": "钟背双灯",
+      "source": "`light-01` 钟背双灯（烬岚枢纽城）",
+      "passive_effect": "每场战斗前两回合，己方英雄技能费用 -1",
+      "drawback": "第 3 回合起失效；进入烬岚枢纽城后才可装备",
+      "drop_from": "第一幕 Boss 胜利",
+      "config_ref": null
+    },
+    {
+      "relic_id": "REL-13",
+      "name": "记火木",
+      "effect": "借火记账：首次借火免热票，但下一段路程补给-1",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "v1.0原创物俗组（卷24）：灶册、记火木、火种盒、压盒、添头、火账、借火、还火、压火",
+      "source": "卷二十四·世界风物志"
+    },
+    {
+      "relic_id": "REL-14",
+      "name": "灰尺",
+      "effect": "帘约核验：灰前室事件可提前看清代价",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "v1.0原创物俗组（卷24）：窗缝条、灰帘、抖灰架、灰尺、帘约、客帘",
+      "source": "卷二十四·世界风物志"
+    },
+    {
+      "relic_id": "REL-15",
+      "name": "留碗牌",
+      "effect": "热汤人情：每幕一次，在任一暖房换一碗热汤与线索",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "v1.0原创物俗组（卷24）：汤账、留碗牌、蒸汽架、饭盒套、借盒",
+      "source": "卷二十四·世界风物志"
+    },
+    {
+      "relic_id": "REL-16",
+      "name": "色卡",
+      "effect": "滤芯试纸：净水事件可验出隐蔽代价",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "v1.0原创物俗组（卷24）：弃头水、记芯牌、色卡、水牌、水簿、病号水",
+      "source": "卷二十四·世界风物志"
+    },
+    {
+      "relic_id": "REL-17",
+      "name": "验光靶",
+      "effect": "镜面校光：沙海与高原事件可识破伪账",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "镜面阵列校光时用的靶",
+      "source": "卷三十一·百工与工艺志"
+    },
+    {
+      "relic_id": "REL-18",
+      "name": "拆单",
+      "effect": "机械拆解：机械类事件可免一次维护代价",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "拆解次序与螺丝对位单",
+      "source": "卷三十一·百工与工艺志"
+    },
+    {
+      "relic_id": "REL-19",
+      "name": "绳牌",
+      "effect": "回检凭据：矿道与打捞事件可提前回检",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "绳头木牌，记道号与下次回检",
+      "source": "卷三十一·百工与工艺志"
+    },
+    {
+      "relic_id": "REL-20",
+      "name": "印单",
+      "effect": "三印随货：归墟类事件可降一级印色风险",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "随站/随货单页；记印色/复检/清洗/经手与保人",
+      "source": "卷二十七"
+    },
+    {
+      "relic_id": "REL-21",
+      "name": "潮簿副本",
+      "effect": "潮汐对照：港口与沼泽事件可预判涨水",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "港口/渔村记录潮、雾、冰、鱼汛与船期的账本与岗位",
+      "source": "卷二十八"
+    },
+    {
+      "relic_id": "REL-22",
+      "name": "误差签",
+      "effect": "秤钩复核：交易事件可少付一次溢价",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "校验后挂在秤钩上的误差签",
+      "source": "卷三十一·百工与工艺志"
+    },
+    {
+      "relic_id": "REL-23",
+      "name": "火种盒",
+      "effect": "余火保存：严寒区回合首伤减1",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "v1.0原创物俗组（卷24）：灶册、记火木、火种盒、压盒、添头、火账、借火、还火、压火",
+      "source": "卷二十四·世界风物志"
+    },
+    {
+      "relic_id": "REL-24",
+      "name": "药签",
+      "effect": "采地溯源：药品类事件获得额外信息",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "药包上的采地、采时、炮制与晾期签",
+      "source": "卷三十一·百工与工艺志"
+    },
+    {
+      "relic_id": "REL-25",
+      "name": "索书卡",
+      "effect": "旧档索引：档案馆事件可多查一页",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "冰封保存的藏书与索取卡。",
+      "source": "圣经第14.2—14.4；卷六·之一"
+    },
+    {
+      "relic_id": "REL-26",
+      "name": "剂量计",
+      "effect": "剂量校准：高原事件免一次反噬",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "检测魔力与残余能量的仪表。",
+      "source": "圣经第14.2—14.4；卷六·之一"
+    },
+    {
+      "relic_id": "REL-27",
+      "name": "分巾",
+      "effect": "三验清洗：污染事件驱散一次负面",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "巾角以不同线数分用途的清洗巾",
+      "source": "卷三十一·百工与工艺志"
+    },
+    {
+      "relic_id": "REL-28",
+      "name": "旧手机手电",
+      "effect": "旧物照明：探索事件可看清暗处标记",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "v1.0原创物俗组（卷24）：冰灯、旧手机改手电/收音机、旧物课、弹珠、铁环、纸牌",
+      "source": "卷二十四·世界风物志"
+    },
+    {
+      "relic_id": "REL-29",
+      "name": "路祭小灯",
+      "effect": "绕行不搬：路祭事件获得声望而非战斗",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "路边石堆小灯，绕开不搬；地方见闻，非全大陆礼制",
+      "source": "卷三十三"
+    },
+    {
+      "relic_id": "REL-30",
+      "name": "压冬票",
+      "effect": "锁冬价：商店热票折扣提升一档",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "提前锁冬季燃料的预付款凭证",
+      "source": "卷二十五"
+    },
+    {
+      "relic_id": "REL-31",
+      "name": "雪线保帖",
+      "effect": "里程担保：战斗失败不丢行囊物",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "商队按里程/货物保险",
+      "source": "卷二十五"
+    },
+    {
+      "relic_id": "REL-32",
+      "name": "件号牌",
+      "effect": "义体编号：铁躯类事件可认领旧件",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "零件盒与件上的编号",
+      "source": "卷三十一·百工与工艺志"
+    },
+    {
+      "relic_id": "REL-33",
+      "name": "合汤汤引",
+      "effect": "分锅旧汤：每幕一次为全队恢复",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "v1.0原创物俗组（卷24）：汤引、合汤、分锅、添勺",
+      "source": "卷二十四·世界风物志"
+    },
+    {
+      "relic_id": "REL-34",
+      "name": "闸灯牌",
+      "effect": "水闸通行：水闸口事件少付一次",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "v1.0原创灯火/地标（百川汇市）",
+      "source": "卷二十六·城市街区志"
+    },
+    {
+      "relic_id": "REL-35",
+      "name": "报落夹板",
+      "effect": "落点记录：预警事件先手",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "天轨残环与坠落/黑雨相关术语",
+      "source": "卷二十七"
+    },
+    {
+      "relic_id": "REL-36",
+      "name": "名补被",
+      "effect": "旧衣补丁：寒冷伤害减1",
+      "cost_or_debt": "带代价获得；不写死热票数值，按 cfg.event_thresholds 与 cfg.relic_price 解析",
+      "setting_basis": "v1.0原创物俗组（卷24）：名补被、喜补、角垫、束翼带、接口窗",
+      "source": "卷二十四·世界风物志"
+    }
+  ]
+}

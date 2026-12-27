@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "purpose": "原型版 40 条事件／4 名精英 → 完整版 240 条事件／16 名地区精英 的编号迁移对照；完整版数据包内所有跨表引用均已按本表统一，无旧编号残留",
+    "rule": "优先按标题语义精确/近似同名匹配，其余按地区与位置基准；精英按序号基准迁移，剧情定位以 enemies_full.json 为准",
+    "event_map_count": 9,
+    "elite_map_count": 4,
+    "catchup_map_count": 4,
+    "node_map_count": 4,
+    "affected_tables": [
+      "branches.json",
+      "quests_full.json",
+      "relics_full.json",
+      "starting_points.json"
+    ]
+  },
+  "event_map": [
+    {
+      "legacy_id": "EVT-A1-01",
+      "full_id": "EVT-A1-01-03",
+      "basis": "试纸变色之前 → 水牌与病号水：净水行会检测母题，同属 region-01"
+    },
+    {
+      "legacy_id": "EVT-A1-02",
+      "full_id": "EVT-A1-02-09",
+      "basis": "借火要还 → 借火要还的旧账：标题近似同名"
+    },
+    {
+      "legacy_id": "EVT-A1-03",
+      "full_id": "EVT-A1-02-04",
+      "basis": "雪线保的保帖 → 雪线保的保帖：精确同名"
+    },
+    {
+      "legacy_id": "EVT-A1-04",
+      "full_id": "EVT-A2-12-06",
+      "basis": "留碗牌 → 合汤摊的留碗牌：唯一「留碗牌＋合汤摊」母题"
+    },
+    {
+      "legacy_id": "EVT-A1-05",
+      "full_id": "EVT-A1-01-07",
+      "basis": "离城抖灰 → 离城抖灰与路祭灯：精确近似同名"
+    },
+    {
+      "legacy_id": "EVT-A1-06",
+      "full_id": "EVT-A1-01-15",
+      "basis": "没赶上的那班车（追赶变体）→ 钟背双灯下的最后一班：末班车追赶母题"
+    },
+    {
+      "legacy_id": "EVT-A1-09",
+      "full_id": "EVT-A1-02-02",
+      "basis": "压冬票与半车煤 → 压冬票与半车煤：精确同名"
+    },
+    {
+      "legacy_id": "EVT-A1-10",
+      "full_id": "EVT-A1-02-06",
+      "basis": "窖口灯的滤芯账 → 冻窖街的第三把锁：同属冻窖街街区"
+    },
+    {
+      "legacy_id": "EVT-A1-19",
+      "full_id": "EVT-A2-10-12",
+      "basis": "旧物课 → 旧物课上的晶片：标题近似同名"
+    }
+  ],
+  "elite_map": [
+    {
+      "legacy_id": "EL-A1-01",
+      "full_id": "ELT-R01",
+      "basis": "完整版 16 地区精英取代原型 4 精英，按序号基准迁移；剧情定位以 enemies_full.json 为准"
+    },
+    {
+      "legacy_id": "EL-A1-02",
+      "full_id": "ELT-R02",
+      "basis": "同上"
+    },
+    {
+      "legacy_id": "EL-A1-03",
+      "full_id": "ELT-R03",
+      "basis": "同上"
+    },
+    {
+      "legacy_id": "EL-A1-04",
+      "full_id": "ELT-R04",
+      "basis": "同上"
+    }
+  ],
+  "catchup_map": [
+    {
+      "quest_id": "QST-A1-1",
+      "catchup_event_id": "EVT-A1-01-15",
+      "basis": "旧邮车残骸／遗物托付 → 钟背双灯下的最后一班"
+    },
+    {
+      "quest_id": "QST-A1-2",
+      "catchup_event_id": "EVT-A1-01-02",
+      "basis": "配给中心登记 → 灰前室里的五证（登记核验）"
+    },
+    {
+      "quest_id": "QST-A1-3",
+      "catchup_event_id": "EVT-A1-01-09",
+      "basis": "残响那一页 → 手摇印架上的时刻表（印单／页）"
+    },
+    {
+      "quest_id": "QST-A1-4",
+      "catchup_event_id": "EVT-A1-01-11",
+      "basis": "进站前的最后一班 → 索道车厢停在半空（末班进站）"
+    }
+  ],
+  "node_map": [
+    {
+      "quest_id": "QST-A1-1",
+      "map_node_ref": "MAP-R01-L02N04"
+    },
+    {
+      "quest_id": "QST-A1-2",
+      "map_node_ref": "MAP-R01-L03N02"
+    },
+    {
+      "quest_id": "QST-A1-3",
+      "map_node_ref": "MAP-R01-L03N03"
+    },
+    {
+      "quest_id": "QST-A1-4",
+      "map_node_ref": "MAP-R01-L04N02"
+    }
+  ],
+  "namespace_declaration": {
+    "event_flags": "tags_full.json（720 条，均挂 event_id／option_id，reclaimed_by 闭合）",
+    "quest_flags": "quests_full.json 的 missed_flag／flag_choices，由七态状态机维护，不引用事件标记表"
+  }
+}

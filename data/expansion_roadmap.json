@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "regions": 16,
+    "per_region_quota": {
+      "events": 15,
+      "npcs": 10,
+      "region_cards": 20
+    },
+    "full_version_min": {
+      "events": 150,
+      "npcs": 80,
+      "archetypes": 6
+    },
+    "prototype_readiness": {
+      "events": 40,
+      "npcs": 28,
+      "cards": 120,
+      "stable_archetypes": 3
+    },
+    "config_switches": [
+      "features.max_active_act",
+      "features.enable_expansion_batches"
+    ]
+  },
+  "region_roadmap": [
+    {
+      "batch": "批次 0（已完成）",
+      "order": 1,
+      "region_id": "region-01",
+      "region_name": "烬岚走廊",
+      "act": "第一幕",
+      "city": "烬岚枢纽城",
+      "add_events": 20,
+      "add_npcs": 14,
+      "add_cards": 112,
+      "boss_and_main": "4 精英＋幕末 Boss＋4 信标",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "batch": "批次 0（已完成）",
+      "order": 2,
+      "region_id": "region-02",
+      "region_name": "凛霜雪原",
+      "act": "第一幕",
+      "city": "霜喉港",
+      "add_events": 20,
+      "add_npcs": 14,
+      "add_cards": 8,
+      "boss_and_main": "支线精英＋雪原线索",
+      "active_in": [
+        "prototype"
+      ]
+    },
+    {
+      "batch": "批次 1",
+      "order": 3,
+      "region_id": "region-12",
+      "region_name": "百川平原",
+      "act": "第二幕开篇",
+      "city": "百川汇市",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "第二幕信标 1（遗物被认出）＋精英",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 1",
+      "order": 4,
+      "region_id": "region-06",
+      "region_name": "炉心工业盆地",
+      "act": "第二幕",
+      "city": "炉心铁城",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "第二幕信标 3（记忆线）＋精英「负荷记录保管者」",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 1",
+      "order": 5,
+      "region_id": "region-05",
+      "region_name": "森垣巨林",
+      "act": "第二幕",
+      "city": "千冠林城",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "第二幕信标 2（能源线）＋亚人歌谣发酵",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 1",
+      "order": 6,
+      "region_id": "region-04",
+      "region_name": "雾海群岛",
+      "act": "第二幕",
+      "city": "雾钟城",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "雾钟守望者／潮汐渔民互助会深化＋精英",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 2",
+      "order": 7,
+      "region_id": "region-08",
+      "region_name": "渊潮海岸",
+      "act": "第二幕",
+      "city": "渊潮自由港",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "商路与情报线＋黑锚商会立场事件",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 2",
+      "order": 8,
+      "region_id": "region-09",
+      "region_name": "岳垒山地",
+      "act": "第二幕",
+      "city": "岳垒关城",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "老兵证词（L2 证据链）＋精英",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 2",
+      "order": 9,
+      "region_id": "region-03",
+      "region_name": "曜砂沙海",
+      "act": "第二幕",
+      "city": "曜砂绿洲王城",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "镜面阵列与储能争夺",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 2",
+      "order": 10,
+      "region_id": "region-07",
+      "region_name": "辉塔丘陵",
+      "act": "第二幕",
+      "city": "辉塔圣城",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "第二幕信标 4（迁徙线）＋教科书冲突",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 2",
+      "order": 11,
+      "region_id": "region-13",
+      "region_name": "灰烬草原",
+      "act": "第二幕末",
+      "city": "移动集市",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "空城灯火埋设＋万城同席前奏",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 2",
+      "order": 12,
+      "region_id": "region-14",
+      "region_name": "沉船沼泽",
+      "act": "第二幕末",
+      "city": "水上聚落",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "第二幕幕末 Boss（秩序维护者或打破者，随站队切换）",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 3",
+      "order": 13,
+      "region_id": "region-11",
+      "region_name": "归墟裂谷",
+      "act": "第三幕",
+      "city": "归墟哨城",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "第三幕信标 1（L3→L4）＋清洗站精英",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 3",
+      "order": 14,
+      "region_id": "region-15",
+      "region_name": "极光苔原",
+      "act": "第三幕",
+      "city": "观测站群",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "第三幕信标 2（守夜协议波形）",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 3",
+      "order": 15,
+      "region_id": "region-10",
+      "region_name": "虹晶高原",
+      "act": "第三幕",
+      "city": "虹晶学城",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "魔法与机械参数协同三方密钥",
+      "active_in": [
+        "full"
+      ]
+    },
+    {
+      "batch": "批次 3",
+      "order": 16,
+      "region_id": "region-16",
+      "region_name": "熔河裂带",
+      "act": "第三幕终局",
+      "city": "曜核熔心外层",
+      "add_events": 15,
+      "add_npcs": 10,
+      "add_cards": 20,
+      "boss_and_main": "第三幕信标 3＋终局信标 4＋Boss 四形态",
+      "active_in": [
+        "full"
+      ]
+    }
+  ],
+  "archetype_validation": [
+    {
+      "archetype_id": "S1",
+      "name": "S1 调度中速",
+      "forces_and_keywords": "烬岚铁路卫队＋旧世界档案馆／战吼＋抽牌减费",
+      "prototype_core_cards": [
+        "C01-01",
+        "C01-02",
+        "C01-03",
+        "C01-04"
+      ],
+      "readiness": "原型版稳成型",
+      "expansion_plan": "批次 1 补档案馆复制历史类 2～4 费卡"
+    },
+    {
+      "archetype_id": "S2",
+      "name": "S2 净水续航",
+      "forces_and_keywords": "净水行会＋辉塔医护骑士团／守卫＋治疗净化＋结界",
+      "prototype_core_cards": [
+        "C02-01",
+        "C02-02",
+        "C13-01",
+        "C13-03"
+      ],
+      "readiness": "原型版稳成型",
+      "expansion_plan": "批次 1 补 2～3 费净化与护甲卡"
+    },
+    {
+      "archetype_id": "S3",
+      "name": "S3 炉债保护",
+      "forces_and_keywords": "供暖站工会＋铁躯互助社／高生命守卫＋续航",
+      "prototype_core_cards": [
+        "C04-01",
+        "C04-02",
+        "C04-03",
+        "C12-01",
+        "C12-02"
+      ],
+      "readiness": "原型版稳成型",
+      "expansion_plan": "批次 1 补铁躯互助社 2 费与 4 费守卫各 1"
+    },
+    {
+      "archetype_id": "S4",
+      "name": "S4 猎团快攻",
+      "forces_and_keywords": "霜原猎团＋幻兽驯养师协会／疾行＋光环＋野兽协同",
+      "prototype_core_cards": [
+        "C03-01",
+        "C03-02",
+        "C03-03",
+        "C10-01"
+      ],
+      "readiness": "原型版勉强成型",
+      "expansion_plan": "批次 1 森垣巨林与批次 2 灰烬草原补疾行 ≥ 4、光环 ≥ 4、幻兽 ≥ 3"
+    },
+    {
+      "archetype_id": "S5",
+      "name": "S5 机械维护",
+      "forces_and_keywords": "炉心机械工会＋机械圣徒教派／磁吸＋亡语＋复生",
+      "prototype_core_cards": [
+        "C11-01",
+        "C11-02",
+        "C26-01",
+        "C26-03"
+      ],
+      "readiness": "原型版未稳成型",
+      "expansion_plan": "批次 1 炉心工业盆地补磁吸 ≥ 3、复生 ≥ 2、亡语 ≥ 3，且每张机械必须带维护代价"
+    },
+    {
+      "archetype_id": "S6",
+      "name": "S6 黑锚高险",
+      "forces_and_keywords": "黑锚商会＋魔晶矿工联合会＋余烬之声／过载＋随机增益＋高风险高回报",
+      "prototype_core_cards": [
+        "C16-01",
+        "C16-02",
+        "C20-01",
+        "C20-02",
+        "C24-02"
+      ],
+      "readiness": "原型版未稳成型",
+      "expansion_plan": "批次 2 渊潮海岸＋批次 3 虹晶高原补过载 ≥ 4、随机增益 ≥ 4，并明确代价上限"
+    }
+  ],
+  "per_region_checklist": [
+    "15 条事件四选项＋恒亮退路，情绪／势力／五类取舍排布自检",
+    "10 位人物取自设定库或显式标 suggested_placeholder",
+    "20 张地区卡逐张写设定依据一句话与出处，费用曲线不制造新断档",
+    "本地区环境规则、天气与灰烬叠加可结算",
+    "关联城市四段、委托板与商店特供已入 cities.json",
+    "本地区关系组已从 faction_relations.json 启用",
+    "本地区谜团埋设／发酵／回收已入 branches.json，无空回收"
+  ]
+}

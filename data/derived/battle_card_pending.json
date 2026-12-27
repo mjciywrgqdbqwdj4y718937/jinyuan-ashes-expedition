@@ -1,0 +1,19 @@
+{
+  "_derived": true,
+  "_source": "cards_full.json + card_index.json",
+  "_semantics": "仅登记上游缺失字段，不为随从伪造 attack/health；战斗与图鉴只把可用牌视为已具备数值。",
+  "approval_status": "pending_upstream",
+  "missing_minion_field_count": 304,
+  "missing_fields": [
+    "attack",
+    "health"
+  ],
+  "ordinary_enemy_hp_band_pending": [
+    16,
+    20
+  ],
+  "ordinary_enemy_hp_band_source_status": "previously documented pending tuning only; not approved as canonical data",
+  "injected_defaults": false,
+  "battle_usable_policy": "随从必须同时具备 attack 与 health；法术不要求战斗随从字段。",
+  "battle_tuning_note": "敌方血量区间仍使用已记录文档锚点并标 pending；本轮 Godot 战斗不得声称已批准数值"
+}

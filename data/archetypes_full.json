@@ -1,0 +1,4550 @@
+{
+  "meta": {
+    "archetypes": 6,
+    "all_viable": true,
+    "core_counts": {
+      "调度中速": 157,
+      "净水续航": 213,
+      "炉债保护": 144,
+      "猎团快攻": 34,
+      "机械维护": 80,
+      "黑锚高险": 76
+    }
+  },
+  "archetypes": [
+    {
+      "archetype": "调度中速",
+      "forces": "force-01 / force-02 / force-15",
+      "core_card_count": 157,
+      "core_cards": [
+        {
+          "card_id": "C04-04",
+          "name": "压冬票",
+          "cost": 1
+        },
+        {
+          "card_id": "C07-04",
+          "name": "回笛辨船",
+          "cost": 1
+        },
+        {
+          "card_id": "C09-03",
+          "name": "留根",
+          "cost": 1
+        },
+        {
+          "card_id": "C11-04",
+          "name": "件号归档",
+          "cost": 1
+        },
+        {
+          "card_id": "C17-04",
+          "name": "试砖",
+          "cost": 1
+        },
+        {
+          "card_id": "C19-04",
+          "name": "剂量记录",
+          "cost": 1
+        },
+        {
+          "card_id": "C22-04",
+          "name": "报落",
+          "cost": 1
+        },
+        {
+          "card_id": "C24-04",
+          "name": "报时",
+          "cost": 1
+        },
+        {
+          "card_id": "C27-04",
+          "name": "兽栏补饲",
+          "cost": 1
+        },
+        {
+          "card_id": "N-03",
+          "name": "热饮与留碗牌",
+          "cost": 1
+        },
+        {
+          "card_id": "N-09",
+          "name": "问水",
+          "cost": 1
+        },
+        {
+          "card_id": "R02-02",
+          "name": "火样铁片",
+          "cost": 1
+        },
+        {
+          "card_id": "R02-03",
+          "name": "雪原苔毯",
+          "cost": 1
+        },
+        {
+          "card_id": "R02-05",
+          "name": "记火木·凛霜",
+          "cost": 1
+        },
+        {
+          "card_id": "R04-02",
+          "name": "绳牌回检",
+          "cost": 1
+        },
+        {
+          "card_id": "R05-02",
+          "name": "药签",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-01",
+          "name": "试钳",
+          "cost": 1
+        },
+        {
+          "card_id": "R07-02",
+          "name": "分巾·辉塔",
+          "cost": 1
+        },
+        {
+          "card_id": "R08-02",
+          "name": "借盒",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-03",
+          "name": "绳牌回检·岳垒",
+          "cost": 1
+        },
+        {
+          "card_id": "R10-04",
+          "name": "印单",
+          "cost": 1
+        },
+        {
+          "card_id": "R11-02",
+          "name": "分巾·归墟",
+          "cost": 1
+        },
+        {
+          "card_id": "R11-04",
+          "name": "黄印",
+          "cost": 1
+        },
+        {
+          "card_id": "R12-02",
+          "name": "出门三摸",
+          "cost": 1
+        },
+        {
+          "card_id": "R12-05",
+          "name": "问水手势",
+          "cost": 1
+        },
+        {
+          "card_id": "R13-01",
+          "name": "转场号",
+          "cost": 1
+        },
+        {
+          "card_id": "R13-04",
+          "name": "路祭小灯·灰原",
+          "cost": 1
+        },
+        {
+          "card_id": "R15-02",
+          "name": "雪原苔毯·极光",
+          "cost": 1
+        },
+        {
+          "card_id": "R16-02",
+          "name": "火样铁片·熔河",
+          "cost": 1
+        },
+        {
+          "card_id": "C02-02",
+          "name": "试纸显色",
+          "cost": 2
+        },
+        {
+          "card_id": "C02-03",
+          "name": "水票队列员",
+          "cost": 2
+        },
+        {
+          "card_id": "C05-03",
+          "name": "水窖钥匙持有者",
+          "cost": 2
+        },
+        {
+          "card_id": "C06-02",
+          "name": "校光靶",
+          "cost": 2
+        },
+        {
+          "card_id": "C07-03",
+          "name": "潮线灯守夜人",
+          "cost": 2
+        },
+        {
+          "card_id": "C08-07",
+          "name": "互助网",
+          "cost": 2
+        },
+        {
+          "card_id": "C10-03",
+          "name": "树冠瞭望员",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-03",
+          "name": "试钳学徒",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-07",
+          "name": "焊花巡检",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-03",
+          "name": "互助社登记员",
+          "cost": 2
+        },
+        {
+          "card_id": "C13-02",
+          "name": "洗浴登记",
+          "cost": 2
+        },
+        {
+          "card_id": "C14-03",
+          "name": "抄录学徒",
+          "cost": 2
+        },
+        {
+          "card_id": "C14-07",
+          "name": "添灯巷登记",
+          "cost": 2
+        },
+        {
+          "card_id": "C15-04",
+          "name": "验舱记录员",
+          "cost": 2
+        },
+        {
+          "card_id": "C17-03",
+          "name": "绳牌巡井人",
+          "cost": 2
+        },
+        {
+          "card_id": "C18-07",
+          "name": "梯口登记",
+          "cost": 2
+        },
+        {
+          "card_id": "C19-07",
+          "name": "抄书廊研读",
+          "cost": 2
+        },
+        {
+          "card_id": "C20-04",
+          "name": "剂量牌记录员",
+          "cost": 2
+        },
+        {
+          "card_id": "C21-07",
+          "name": "旧物鉴定",
+          "cost": 2
+        },
+        {
+          "card_id": "C22-02",
+          "name": "迁徙预警",
+          "cost": 2
+        },
+        {
+          "card_id": "C24-02",
+          "name": "深夜广播",
+          "cost": 2
+        },
+        {
+          "card_id": "C24-03",
+          "name": "贴报人",
+          "cost": 2
+        },
+        {
+          "card_id": "C25-04",
+          "name": "种子袋",
+          "cost": 2
+        },
+        {
+          "card_id": "N-12",
+          "name": "离城抖灰",
+          "cost": 2
+        },
+        {
+          "card_id": "N-15",
+          "name": "出门三摸·别处",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-01",
+          "name": "准点发车·烬岚",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-06",
+          "name": "暖壁蓄热",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-10",
+          "name": "暖簿轮值",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-06",
+          "name": "压冬票·凛霜",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-10",
+          "name": "雪橇队",
+          "cost": 2
+        },
+        {
+          "card_id": "R03-06",
+          "name": "验光靶·曜砂",
+          "cost": 2
+        },
+        {
+          "card_id": "R03-10",
+          "name": "合汤分锅·曜砂",
+          "cost": 2
+        },
+        {
+          "card_id": "R04-05",
+          "name": "潮簿抄页",
+          "cost": 2
+        },
+        {
+          "card_id": "R04-07",
+          "name": "渔船互助",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-08",
+          "name": "药圃药师",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-09",
+          "name": "咒术医疗箱",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-06",
+          "name": "合窑分砖",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-08",
+          "name": "记工折",
+          "cost": 2
+        },
+        {
+          "card_id": "R08-05",
+          "name": "验舱单",
+          "cost": 2
+        },
+        {
+          "card_id": "R08-09",
+          "name": "号外铅字",
+          "cost": 2
+        },
+        {
+          "card_id": "R11-07",
+          "name": "印单复核·归墟",
+          "cost": 2
+        },
+        {
+          "card_id": "R11-08",
+          "name": "皂角街",
+          "cost": 2
+        },
+        {
+          "card_id": "R11-10",
+          "name": "报落记录",
+          "cost": 2
+        },
+        {
+          "card_id": "R12-08",
+          "name": "合汤分锅·百川",
+          "cost": 2
+        },
+        {
+          "card_id": "R13-07",
+          "name": "雪线转场保帖",
+          "cost": 2
+        },
+        {
+          "card_id": "R14-06",
+          "name": "打捞绳牌",
+          "cost": 2
+        },
+        {
+          "card_id": "R15-07",
+          "name": "借火木",
+          "cost": 2
+        },
+        {
+          "card_id": "C01-02",
+          "name": "准点发车",
+          "cost": 3
+        },
+        {
+          "card_id": "C01-03",
+          "name": "道渣搬运工",
+          "cost": 3
+        },
+        {
+          "card_id": "C03-04",
+          "name": "看辙人",
+          "cost": 3
+        },
+        {
+          "card_id": "C03-07",
+          "name": "尘雪兽追踪",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-03",
+          "name": "暖牌登记员",
+          "cost": 3
+        },
+        {
+          "card_id": "C07-05",
+          "name": "雾钟长鸣",
+          "cost": 3
+        },
+        {
+          "card_id": "C14-06",
+          "name": "赈济折抵",
+          "cost": 3
+        },
+        {
+          "card_id": "C15-06",
+          "name": "泊位调度",
+          "cost": 3
+        },
+        {
+          "card_id": "C19-03",
+          "name": "护盾塔维护员·虞翎",
+          "cost": 3
+        },
+        {
+          "card_id": "C19-06",
+          "name": "附魔计量",
+          "cost": 3
+        },
+        {
+          "card_id": "C22-05",
+          "name": "读数校核",
+          "cost": 3
+        },
+        {
+          "card_id": "C22-06",
+          "name": "预警报落",
+          "cost": 3
+        },
+        {
+          "card_id": "C22-07",
+          "name": "观测中继",
+          "cost": 3
+        },
+        {
+          "card_id": "C23-05",
+          "name": "护送契约",
+          "cost": 3
+        },
+        {
+          "card_id": "C24-05",
+          "name": "隔声斗播音",
+          "cost": 3
+        },
+        {
+          "card_id": "C27-06",
+          "name": "兽栏补铃",
+          "cost": 3
+        },
+        {
+          "card_id": "C28-07",
+          "name": "旧档抄本",
+          "cost": 3
+        },
+        {
+          "card_id": "N-07",
+          "name": "流浪歌手",
+          "cost": 3
+        },
+        {
+          "card_id": "N-17",
+          "name": "路祭小灯·别处",
+          "cost": 3
+        },
+        {
+          "card_id": "R01-11",
+          "name": "试砖查窑",
+          "cost": 3
+        },
+        {
+          "card_id": "R05-11",
+          "name": "试榫",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-10",
+          "name": "校核账页·辉塔",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-12",
+          "name": "误差签",
+          "cost": 3
+        },
+        {
+          "card_id": "R08-08",
+          "name": "信号塔中继",
+          "cost": 3
+        },
+        {
+          "card_id": "R08-10",
+          "name": "黑锚定价代表",
+          "cost": 3
+        },
+        {
+          "card_id": "R08-11",
+          "name": "潮簿副本",
+          "cost": 3
+        },
+        {
+          "card_id": "R09-12",
+          "name": "矿山救援队",
+          "cost": 3
+        },
+        {
+          "card_id": "R10-11",
+          "name": "换印",
+          "cost": 3
+        },
+        {
+          "card_id": "R10-12",
+          "name": "附魔器具计量员",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-12",
+          "name": "压冬票·百川",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-13",
+          "name": "误差签·百川",
+          "cost": 3
+        },
+        {
+          "card_id": "R13-12",
+          "name": "驼队转场",
+          "cost": 3
+        },
+        {
+          "card_id": "R14-15",
+          "name": "潮簿副本·沉沼",
+          "cost": 3
+        },
+        {
+          "card_id": "R15-06",
+          "name": "观测中继·极光",
+          "cost": 3
+        },
+        {
+          "card_id": "R15-12",
+          "name": "读数校核员",
+          "cost": 3
+        },
+        {
+          "card_id": "R15-15",
+          "name": "报落记录·极光",
+          "cost": 3
+        },
+        {
+          "card_id": "C01-01",
+          "name": "夜班押车长·关铎",
+          "cost": 4
+        },
+        {
+          "card_id": "C01-05",
+          "name": "夜班押车灯",
+          "cost": 4
+        },
+        {
+          "card_id": "C01-08",
+          "name": "时刻表总册",
+          "cost": 4
+        },
+        {
+          "card_id": "C02-05",
+          "name": "记芯牌",
+          "cost": 4
+        },
+        {
+          "card_id": "C03-01",
+          "name": "雪原追踪手·蒲苓",
+          "cost": 4
+        },
+        {
+          "card_id": "C03-05",
+          "name": "看辙雪橇",
+          "cost": 4
+        },
+        {
+          "card_id": "C04-05",
+          "name": "记火木",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-01",
+          "name": "司历祭司·韦缇",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-06",
+          "name": "司历祭司",
+          "cost": 4
+        },
+        {
+          "card_id": "C06-06",
+          "name": "验光靶",
+          "cost": 4
+        },
+        {
+          "card_id": "C08-01",
+          "name": "水下抢修员·余潜",
+          "cost": 4
+        },
+        {
+          "card_id": "C08-05",
+          "name": "潮簿点名",
+          "cost": 4
+        },
+        {
+          "card_id": "C09-01",
+          "name": "药圃药师·莘蘅",
+          "cost": 4
+        },
+        {
+          "card_id": "C09-05",
+          "name": "药签晾期",
+          "cost": 4
+        },
+        {
+          "card_id": "C10-05",
+          "name": "树冠传信",
+          "cost": 4
+        },
+        {
+          "card_id": "C14-01",
+          "name": "账目校核·砚生",
+          "cost": 4
+        },
+        {
+          "card_id": "C14-05",
+          "name": "校核账页",
+          "cost": 4
+        },
+        {
+          "card_id": "C15-01",
+          "name": "验舱员兼泊位调度·柯溯",
+          "cost": 4
+        },
+        {
+          "card_id": "C15-05",
+          "name": "验舱复查",
+          "cost": 4
+        },
+        {
+          "card_id": "C16-01",
+          "name": "定价谈判代表·黎舸",
+          "cost": 4
+        },
+        {
+          "card_id": "C16-06",
+          "name": "定价谈判",
+          "cost": 4
+        },
+        {
+          "card_id": "C17-08",
+          "name": "兄弟会救援队",
+          "cost": 4
+        },
+        {
+          "card_id": "C20-01",
+          "name": "提纯学徒·阮荞",
+          "cost": 4
+        },
+        {
+          "card_id": "C21-01",
+          "name": "清洗站班长·芮棉",
+          "cost": 4
+        },
+        {
+          "card_id": "C22-01",
+          "name": "读数校核员·许碛",
+          "cost": 4
+        },
+        {
+          "card_id": "C23-01",
+          "name": "无旗护送队长",
+          "cost": 4
+        },
+        {
+          "card_id": "C24-01",
+          "name": "深夜播报员",
+          "cost": 4
+        },
+        {
+          "card_id": "C25-05",
+          "name": "移栽记录",
+          "cost": 4
+        },
+        {
+          "card_id": "C27-01",
+          "name": "迁徙路线驯养师",
+          "cost": 4
+        },
+        {
+          "card_id": "R01-19",
+          "name": "铁轨背票号",
+          "cost": 4
+        },
+        {
+          "card_id": "R05-13",
+          "name": "根桥渡",
+          "cost": 4
+        },
+        {
+          "card_id": "R08-15",
+          "name": "港务议会泊位调度",
+          "cost": 4
+        },
+        {
+          "card_id": "R09-18",
+          "name": "井下的人",
+          "cost": 4
+        },
+        {
+          "card_id": "R11-14",
+          "name": "清洗站班长",
+          "cost": 4
+        },
+        {
+          "card_id": "R13-17",
+          "name": "信号塔中继·灰原",
+          "cost": 4
+        },
+        {
+          "card_id": "R14-17",
+          "name": "水上聚落",
+          "cost": 4
+        },
+        {
+          "card_id": "C02-01",
+          "name": "配水站嗅辨员·桑荞",
+          "cost": 5
+        },
+        {
+          "card_id": "C06-01",
+          "name": "镜面检修技师·贺燧",
+          "cost": 5
+        },
+        {
+          "card_id": "C09-08",
+          "name": "森垣药典",
+          "cost": 5
+        },
+        {
+          "card_id": "C17-01",
+          "name": "矿井安全员·和砺",
+          "cost": 5
+        },
+        {
+          "card_id": "C19-01",
+          "name": "剂量计量员·祁霁",
+          "cost": 5
+        },
+        {
+          "card_id": "C28-01",
+          "name": "冰封藏书管理员",
+          "cost": 5
+        },
+        {
+          "card_id": "R01-20",
+          "name": "钟声压过灰雪",
+          "cost": 5
+        },
+        {
+          "card_id": "R07-20",
+          "name": "冰封藏书库",
+          "cost": 5
+        },
+        {
+          "card_id": "R16-20",
+          "name": "地热总闸",
+          "cost": 5
+        }
+      ],
+      "sample_deck_30": [
+        {
+          "card_id": "C04-04",
+          "name": "压冬票",
+          "cost": 1
+        },
+        {
+          "card_id": "C07-04",
+          "name": "回笛辨船",
+          "cost": 1
+        },
+        {
+          "card_id": "C09-03",
+          "name": "留根",
+          "cost": 1
+        },
+        {
+          "card_id": "C11-04",
+          "name": "件号归档",
+          "cost": 1
+        },
+        {
+          "card_id": "C17-04",
+          "name": "试砖",
+          "cost": 1
+        },
+        {
+          "card_id": "C19-04",
+          "name": "剂量记录",
+          "cost": 1
+        },
+        {
+          "card_id": "C22-04",
+          "name": "报落",
+          "cost": 1
+        },
+        {
+          "card_id": "C24-04",
+          "name": "报时",
+          "cost": 1
+        },
+        {
+          "card_id": "C02-02",
+          "name": "试纸显色",
+          "cost": 2
+        },
+        {
+          "card_id": "C02-03",
+          "name": "水票队列员",
+          "cost": 2
+        },
+        {
+          "card_id": "C05-03",
+          "name": "水窖钥匙持有者",
+          "cost": 2
+        },
+        {
+          "card_id": "C06-02",
+          "name": "校光靶",
+          "cost": 2
+        },
+        {
+          "card_id": "C07-03",
+          "name": "潮线灯守夜人",
+          "cost": 2
+        },
+        {
+          "card_id": "C08-07",
+          "name": "互助网",
+          "cost": 2
+        },
+        {
+          "card_id": "C10-03",
+          "name": "树冠瞭望员",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-03",
+          "name": "试钳学徒",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-07",
+          "name": "焊花巡检",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-03",
+          "name": "互助社登记员",
+          "cost": 2
+        },
+        {
+          "card_id": "C01-02",
+          "name": "准点发车",
+          "cost": 3
+        },
+        {
+          "card_id": "C01-03",
+          "name": "道渣搬运工",
+          "cost": 3
+        },
+        {
+          "card_id": "C03-04",
+          "name": "看辙人",
+          "cost": 3
+        },
+        {
+          "card_id": "C03-07",
+          "name": "尘雪兽追踪",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-03",
+          "name": "暖牌登记员",
+          "cost": 3
+        },
+        {
+          "card_id": "C07-05",
+          "name": "雾钟长鸣",
+          "cost": 3
+        },
+        {
+          "card_id": "C14-06",
+          "name": "赈济折抵",
+          "cost": 3
+        },
+        {
+          "card_id": "C01-01",
+          "name": "夜班押车长·关铎",
+          "cost": 4
+        },
+        {
+          "card_id": "C01-05",
+          "name": "夜班押车灯",
+          "cost": 4
+        },
+        {
+          "card_id": "C01-08",
+          "name": "时刻表总册",
+          "cost": 4
+        },
+        {
+          "card_id": "C02-05",
+          "name": "记芯牌",
+          "cost": 4
+        },
+        {
+          "card_id": "C02-01",
+          "name": "配水站嗅辨员·桑荞",
+          "cost": 5
+        }
+      ],
+      "deck_cost_curve": {
+        "1": 8,
+        "2": 10,
+        "3": 7,
+        "4": 4,
+        "5": 1
+      },
+      "play_pattern": "起手1～2费站场，3～4费靠战吼抽牌与时刻表调度，5费压轴；每回合至少1次额外抽牌",
+      "viability": "成型",
+      "verdict": "6/6 达标：核心卡≥14、30张样例可用、1～5费不断层"
+    },
+    {
+      "archetype": "净水续航",
+      "forces": "force-02 / force-09 / force-13",
+      "core_card_count": 213,
+      "core_cards": [
+        {
+          "card_id": "C01-04",
+          "name": "查票",
+          "cost": 1
+        },
+        {
+          "card_id": "C02-04",
+          "name": "弃头水",
+          "cost": 1
+        },
+        {
+          "card_id": "C04-04",
+          "name": "压冬票",
+          "cost": 1
+        },
+        {
+          "card_id": "C05-04",
+          "name": "正午歇工",
+          "cost": 1
+        },
+        {
+          "card_id": "C09-03",
+          "name": "留根",
+          "cost": 1
+        },
+        {
+          "card_id": "C12-04",
+          "name": "义体保养",
+          "cost": 1
+        },
+        {
+          "card_id": "C13-04",
+          "name": "一碗热汤",
+          "cost": 1
+        },
+        {
+          "card_id": "C16-04",
+          "name": "货票汇兑",
+          "cost": 1
+        },
+        {
+          "card_id": "C17-04",
+          "name": "试砖",
+          "cost": 1
+        },
+        {
+          "card_id": "C18-04",
+          "name": "通行申诉",
+          "cost": 1
+        },
+        {
+          "card_id": "C23-04",
+          "name": "雪线保帖",
+          "cost": 1
+        },
+        {
+          "card_id": "C26-04",
+          "name": "零件奉献",
+          "cost": 1
+        },
+        {
+          "card_id": "C27-04",
+          "name": "兽栏补饲",
+          "cost": 1
+        },
+        {
+          "card_id": "N-09",
+          "name": "问水",
+          "cost": 1
+        },
+        {
+          "card_id": "N-10",
+          "name": "借火",
+          "cost": 1
+        },
+        {
+          "card_id": "R01-03",
+          "name": "接水木槽",
+          "cost": 1
+        },
+        {
+          "card_id": "R01-04",
+          "name": "灰前室",
+          "cost": 1
+        },
+        {
+          "card_id": "R02-03",
+          "name": "雪原苔毯",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-01",
+          "name": "窖口遮光灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-02",
+          "name": "水票",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-03",
+          "name": "弃头水·曜砂",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-04",
+          "name": "变异驼",
+          "cost": 1
+        },
+        {
+          "card_id": "R04-02",
+          "name": "绳牌回检",
+          "cost": 1
+        },
+        {
+          "card_id": "R05-01",
+          "name": "灰绿新芽·森垣",
+          "cost": 1
+        },
+        {
+          "card_id": "R05-05",
+          "name": "萤罐灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-04",
+          "name": "炉渣灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R07-01",
+          "name": "洗阶灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R07-03",
+          "name": "添灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R08-02",
+          "name": "借盒",
+          "cost": 1
+        },
+        {
+          "card_id": "R08-03",
+          "name": "栈桥肚搬运工",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-01",
+          "name": "梯口灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-03",
+          "name": "绳牌回检·岳垒",
+          "cost": 1
+        },
+        {
+          "card_id": "R10-02",
+          "name": "抄书灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R10-04",
+          "name": "印单",
+          "cost": 1
+        },
+        {
+          "card_id": "R10-05",
+          "name": "绿印通行",
+          "cost": 1
+        },
+        {
+          "card_id": "R11-03",
+          "name": "绿印",
+          "cost": 1
+        },
+        {
+          "card_id": "R11-04",
+          "name": "黄印",
+          "cost": 1
+        },
+        {
+          "card_id": "R12-01",
+          "name": "岔口灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R12-02",
+          "name": "出门三摸",
+          "cost": 1
+        },
+        {
+          "card_id": "R12-03",
+          "name": "留碗牌",
+          "cost": 1
+        },
+        {
+          "card_id": "R12-05",
+          "name": "问水手势",
+          "cost": 1
+        },
+        {
+          "card_id": "R13-03",
+          "name": "名补被",
+          "cost": 1
+        },
+        {
+          "card_id": "R13-05",
+          "name": "灰绿新芽·灰原",
+          "cost": 1
+        },
+        {
+          "card_id": "R14-01",
+          "name": "潮位灯·沉沼",
+          "cost": 1
+        },
+        {
+          "card_id": "R14-03",
+          "name": "水牌",
+          "cost": 1
+        },
+        {
+          "card_id": "R14-04",
+          "name": "留碗牌·沉沼",
+          "cost": 1
+        },
+        {
+          "card_id": "R15-01",
+          "name": "静夜读数",
+          "cost": 1
+        },
+        {
+          "card_id": "R15-02",
+          "name": "雪原苔毯·极光",
+          "cost": 1
+        },
+        {
+          "card_id": "R16-01",
+          "name": "地热井",
+          "cost": 1
+        },
+        {
+          "card_id": "C02-02",
+          "name": "试纸显色",
+          "cost": 2
+        },
+        {
+          "card_id": "C02-03",
+          "name": "水票队列员",
+          "cost": 2
+        },
+        {
+          "card_id": "C02-07",
+          "name": "色卡比对",
+          "cost": 2
+        },
+        {
+          "card_id": "C04-07",
+          "name": "压盒",
+          "cost": 2
+        },
+        {
+          "card_id": "C05-03",
+          "name": "水窖钥匙持有者",
+          "cost": 2
+        },
+        {
+          "card_id": "C05-07",
+          "name": "窖口遮光",
+          "cost": 2
+        },
+        {
+          "card_id": "C07-07",
+          "name": "灯油账",
+          "cost": 2
+        },
+        {
+          "card_id": "C08-04",
+          "name": "公共食堂",
+          "cost": 2
+        },
+        {
+          "card_id": "C09-07",
+          "name": "药圃嗅辨",
+          "cost": 2
+        },
+        {
+          "card_id": "C10-07",
+          "name": "兽栏坡守卫",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-03",
+          "name": "试钳学徒",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-02",
+          "name": "保温义肢检修员",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-03",
+          "name": "互助社登记员",
+          "cost": 2
+        },
+        {
+          "card_id": "C13-02",
+          "name": "洗浴登记",
+          "cost": 2
+        },
+        {
+          "card_id": "C13-03",
+          "name": "护送队盾手",
+          "cost": 2
+        },
+        {
+          "card_id": "C13-07",
+          "name": "净化药师",
+          "cost": 2
+        },
+        {
+          "card_id": "C14-02",
+          "name": "公开捐赠册",
+          "cost": 2
+        },
+        {
+          "card_id": "C14-07",
+          "name": "添灯巷登记",
+          "cost": 2
+        },
+        {
+          "card_id": "C15-07",
+          "name": "潮位牌价",
+          "cost": 2
+        },
+        {
+          "card_id": "C17-03",
+          "name": "绳牌巡井人",
+          "cost": 2
+        },
+        {
+          "card_id": "C18-02",
+          "name": "护甲转闸",
+          "cost": 2
+        },
+        {
+          "card_id": "C18-03",
+          "name": "梯口灯守望者",
+          "cost": 2
+        },
+        {
+          "card_id": "C20-07",
+          "name": "剂量记录·虹晶",
+          "cost": 2
+        },
+        {
+          "card_id": "C24-07",
+          "name": "报时信号",
+          "cost": 2
+        },
+        {
+          "card_id": "C25-07",
+          "name": "耐寒作物",
+          "cost": 2
+        },
+        {
+          "card_id": "C26-07",
+          "name": "旧钳礼",
+          "cost": 2
+        },
+        {
+          "card_id": "C27-02",
+          "name": "驯养标记",
+          "cost": 2
+        },
+        {
+          "card_id": "N-01",
+          "name": "恒温阵外套",
+          "cost": 2
+        },
+        {
+          "card_id": "N-02",
+          "name": "魔晶暖炉",
+          "cost": 2
+        },
+        {
+          "card_id": "N-13",
+          "name": "热汤摊",
+          "cost": 2
+        },
+        {
+          "card_id": "N-14",
+          "name": "旅人守则·别处",
+          "cost": 2
+        },
+        {
+          "card_id": "N-15",
+          "name": "出门三摸·别处",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-02",
+          "name": "刮鞋槛值班员",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-06",
+          "name": "暖壁蓄热",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-08",
+          "name": "五证核验",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-09",
+          "name": "合火窗灯",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-06",
+          "name": "压冬票·凛霜",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-08",
+          "name": "烟道帘",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-09",
+          "name": "炉债记工折",
+          "cost": 2
+        },
+        {
+          "card_id": "R03-07",
+          "name": "净水阵",
+          "cost": 2
+        },
+        {
+          "card_id": "R03-10",
+          "name": "合汤分锅·曜砂",
+          "cost": 2
+        },
+        {
+          "card_id": "R04-06",
+          "name": "雾钟守夜",
+          "cost": 2
+        },
+        {
+          "card_id": "R04-09",
+          "name": "魔晶暖炉·雾海",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-08",
+          "name": "药圃药师",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-09",
+          "name": "咒术医疗箱",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-05",
+          "name": "余热管",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-07",
+          "name": "机械师工具带",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-08",
+          "name": "记工折",
+          "cost": 2
+        },
+        {
+          "card_id": "R07-05",
+          "name": "临门三问",
+          "cost": 2
+        },
+        {
+          "card_id": "R07-07",
+          "name": "合汤歌",
+          "cost": 2
+        },
+        {
+          "card_id": "R08-07",
+          "name": "雪线保帖·渊潮",
+          "cost": 2
+        },
+        {
+          "card_id": "R09-08",
+          "name": "炉债抵工",
+          "cost": 2
+        },
+        {
+          "card_id": "R11-07",
+          "name": "印单复核·归墟",
+          "cost": 2
+        },
+        {
+          "card_id": "R11-09",
+          "name": "碑灯",
+          "cost": 2
+        },
+        {
+          "card_id": "R12-08",
+          "name": "合汤分锅·百川",
+          "cost": 2
+        },
+        {
+          "card_id": "R13-06",
+          "name": "借火约",
+          "cost": 2
+        },
+        {
+          "card_id": "R13-07",
+          "name": "雪线转场保帖",
+          "cost": 2
+        },
+        {
+          "card_id": "R14-08",
+          "name": "井灯号·沉沼",
+          "cost": 2
+        },
+        {
+          "card_id": "R14-10",
+          "name": "色卡验水",
+          "cost": 2
+        },
+        {
+          "card_id": "R15-07",
+          "name": "借火木",
+          "cost": 2
+        },
+        {
+          "card_id": "R15-09",
+          "name": "冰下鱼群",
+          "cost": 2
+        },
+        {
+          "card_id": "R15-10",
+          "name": "极光静夜",
+          "cost": 2
+        },
+        {
+          "card_id": "R16-04",
+          "name": "温泉议事",
+          "cost": 2
+        },
+        {
+          "card_id": "R16-05",
+          "name": "魔晶暖炉·熔河",
+          "cost": 2
+        },
+        {
+          "card_id": "R16-07",
+          "name": "试砖承热",
+          "cost": 2
+        },
+        {
+          "card_id": "R16-08",
+          "name": "合汤最后一碗",
+          "cost": 2
+        },
+        {
+          "card_id": "C01-07",
+          "name": "管廊尾巡查",
+          "cost": 3
+        },
+        {
+          "card_id": "C02-06",
+          "name": "水簿复核",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-02",
+          "name": "公共暖房",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-03",
+          "name": "暖牌登记员",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-06",
+          "name": "火种盒",
+          "cost": 3
+        },
+        {
+          "card_id": "C07-05",
+          "name": "雾钟长鸣",
+          "cost": 3
+        },
+        {
+          "card_id": "C12-06",
+          "name": "义肢校准",
+          "cost": 3
+        },
+        {
+          "card_id": "C13-06",
+          "name": "结界祷文",
+          "cost": 3
+        },
+        {
+          "card_id": "C14-06",
+          "name": "赈济折抵",
+          "cost": 3
+        },
+        {
+          "card_id": "C18-05",
+          "name": "通行申诉·岳垒",
+          "cost": 3
+        },
+        {
+          "card_id": "C22-06",
+          "name": "预警报落",
+          "cost": 3
+        },
+        {
+          "card_id": "C23-05",
+          "name": "护送契约",
+          "cost": 3
+        },
+        {
+          "card_id": "C24-06",
+          "name": "留碗牌广播",
+          "cost": 3
+        },
+        {
+          "card_id": "C25-02",
+          "name": "温室农业套件",
+          "cost": 3
+        },
+        {
+          "card_id": "N-16",
+          "name": "临门三问·别处",
+          "cost": 3
+        },
+        {
+          "card_id": "R01-13",
+          "name": "谢罪的借火木",
+          "cost": 3
+        },
+        {
+          "card_id": "R01-14",
+          "name": "车厢住宅",
+          "cost": 3
+        },
+        {
+          "card_id": "R02-14",
+          "name": "合汤分锅",
+          "cost": 3
+        },
+        {
+          "card_id": "R03-09",
+          "name": "温室苗床",
+          "cost": 3
+        },
+        {
+          "card_id": "R03-11",
+          "name": "试砖承压",
+          "cost": 3
+        },
+        {
+          "card_id": "R04-11",
+          "name": "破冰医疗船·雾海",
+          "cost": 3
+        },
+        {
+          "card_id": "R05-14",
+          "name": "兽栏坡哨",
+          "cost": 3
+        },
+        {
+          "card_id": "R06-13",
+          "name": "铁躯康复师",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-09",
+          "name": "远客位",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-10",
+          "name": "校核账页·辉塔",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-11",
+          "name": "净化药师·辉塔",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-12",
+          "name": "误差签",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-13",
+          "name": "咒术医疗箱·辉塔",
+          "cost": 3
+        },
+        {
+          "card_id": "R09-12",
+          "name": "矿山救援队",
+          "cost": 3
+        },
+        {
+          "card_id": "R09-13",
+          "name": "外垒申诉状",
+          "cost": 3
+        },
+        {
+          "card_id": "R10-15",
+          "name": "只读封存匣",
+          "cost": 3
+        },
+        {
+          "card_id": "R11-13",
+          "name": "三验流程·归墟",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-09",
+          "name": "水闸口",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-11",
+          "name": "暖会轮转",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-12",
+          "name": "压冬票·百川",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-13",
+          "name": "误差签·百川",
+          "cost": 3
+        },
+        {
+          "card_id": "R13-11",
+          "name": "盐鞣皮货",
+          "cost": 3
+        },
+        {
+          "card_id": "R14-15",
+          "name": "潮簿副本·沉沼",
+          "cost": 3
+        },
+        {
+          "card_id": "R15-11",
+          "name": "守夜协议",
+          "cost": 3
+        },
+        {
+          "card_id": "R16-09",
+          "name": "封样匣",
+          "cost": 3
+        },
+        {
+          "card_id": "R16-10",
+          "name": "三验封条",
+          "cost": 3
+        },
+        {
+          "card_id": "C01-08",
+          "name": "时刻表总册",
+          "cost": 4
+        },
+        {
+          "card_id": "C02-05",
+          "name": "记芯牌",
+          "cost": 4
+        },
+        {
+          "card_id": "C04-05",
+          "name": "记火木",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-08",
+          "name": "日轮仪轨",
+          "cost": 4
+        },
+        {
+          "card_id": "C07-06",
+          "name": "潮线守夜",
+          "cost": 4
+        },
+        {
+          "card_id": "C09-02",
+          "name": "药签魔植",
+          "cost": 4
+        },
+        {
+          "card_id": "C09-05",
+          "name": "药签晾期",
+          "cost": 4
+        },
+        {
+          "card_id": "C12-01",
+          "name": "康复训练师·聂锻",
+          "cost": 4
+        },
+        {
+          "card_id": "C13-01",
+          "name": "净化药师·岑蕨",
+          "cost": 4
+        },
+        {
+          "card_id": "C14-01",
+          "name": "账目校核·砚生",
+          "cost": 4
+        },
+        {
+          "card_id": "C14-05",
+          "name": "校核账页",
+          "cost": 4
+        },
+        {
+          "card_id": "C17-08",
+          "name": "兄弟会救援队",
+          "cost": 4
+        },
+        {
+          "card_id": "C21-01",
+          "name": "清洗站班长·芮棉",
+          "cost": 4
+        },
+        {
+          "card_id": "C23-01",
+          "name": "无旗护送队长",
+          "cost": 4
+        },
+        {
+          "card_id": "C25-01",
+          "name": "种子库看守",
+          "cost": 4
+        },
+        {
+          "card_id": "N-18",
+          "name": "合火窗灯·别处",
+          "cost": 4
+        },
+        {
+          "card_id": "N-19",
+          "name": "名补被·别处",
+          "cost": 4
+        },
+        {
+          "card_id": "R02-17",
+          "name": "冻窖封门",
+          "cost": 4
+        },
+        {
+          "card_id": "R04-13",
+          "name": "潮位账",
+          "cost": 4
+        },
+        {
+          "card_id": "R04-16",
+          "name": "沉城沿船屋",
+          "cost": 4
+        },
+        {
+          "card_id": "R05-19",
+          "name": "森垣巨林留根律",
+          "cost": 4
+        },
+        {
+          "card_id": "R07-18",
+          "name": "审判传说",
+          "cost": 4
+        },
+        {
+          "card_id": "R08-17",
+          "name": "沉船分账契",
+          "cost": 4
+        },
+        {
+          "card_id": "R08-18",
+          "name": "借火要还的港约",
+          "cost": 4
+        },
+        {
+          "card_id": "R09-16",
+          "name": "缆车索轮",
+          "cost": 4
+        },
+        {
+          "card_id": "R10-19",
+          "name": "页对不上",
+          "cost": 4
+        },
+        {
+          "card_id": "R11-19",
+          "name": "归墟的清洗灯",
+          "cost": 4
+        },
+        {
+          "card_id": "R12-14",
+          "name": "百川汇市",
+          "cost": 4
+        },
+        {
+          "card_id": "R12-17",
+          "name": "合汤歌·百川",
+          "cost": 4
+        },
+        {
+          "card_id": "R14-13",
+          "name": "清污队",
+          "cost": 4
+        },
+        {
+          "card_id": "R14-18",
+          "name": "破冰医疗船·沉沼",
+          "cost": 4
+        },
+        {
+          "card_id": "R15-17",
+          "name": "极光观测站群",
+          "cost": 4
+        },
+        {
+          "card_id": "R15-18",
+          "name": "旅人守则",
+          "cost": 4
+        },
+        {
+          "card_id": "C02-01",
+          "name": "配水站嗅辨员·桑荞",
+          "cost": 5
+        },
+        {
+          "card_id": "C04-01",
+          "name": "夜班司炉班长·包磐",
+          "cost": 5
+        },
+        {
+          "card_id": "C04-08",
+          "name": "供暖站总炉",
+          "cost": 5
+        },
+        {
+          "card_id": "C09-08",
+          "name": "森垣药典",
+          "cost": 5
+        },
+        {
+          "card_id": "C14-08",
+          "name": "账目改革总册",
+          "cost": 5
+        },
+        {
+          "card_id": "C24-08",
+          "name": "余烬之声电台",
+          "cost": 5
+        },
+        {
+          "card_id": "R01-16",
+          "name": "钟背双灯",
+          "cost": 5
+        },
+        {
+          "card_id": "R02-18",
+          "name": "烟囱根灯",
+          "cost": 5
+        },
+        {
+          "card_id": "R02-19",
+          "name": "最后一铲煤",
+          "cost": 5
+        },
+        {
+          "card_id": "R02-20",
+          "name": "破冰医疗船",
+          "cost": 5
+        },
+        {
+          "card_id": "R03-20",
+          "name": "镜面阵列全开",
+          "cost": 5
+        },
+        {
+          "card_id": "R05-18",
+          "name": "温室农业套件·森垣",
+          "cost": 5
+        },
+        {
+          "card_id": "R05-20",
+          "name": "灰里长出的白芽",
+          "cost": 5
+        },
+        {
+          "card_id": "R06-19",
+          "name": "炉火教最后一铲",
+          "cost": 5
+        },
+        {
+          "card_id": "R07-15",
+          "name": "圣座账目改革派",
+          "cost": 5
+        },
+        {
+          "card_id": "R07-17",
+          "name": "添灯巷",
+          "cost": 5
+        },
+        {
+          "card_id": "R07-19",
+          "name": "花朝节后的登记塔",
+          "cost": 5
+        },
+        {
+          "card_id": "R09-20",
+          "name": "关城总闸",
+          "cost": 5
+        },
+        {
+          "card_id": "R12-20",
+          "name": "两把火",
+          "cost": 5
+        },
+        {
+          "card_id": "R13-20",
+          "name": "灰里长出的白芽·灰原",
+          "cost": 5
+        },
+        {
+          "card_id": "R15-20",
+          "name": "守夜协议全波形",
+          "cost": 5
+        },
+        {
+          "card_id": "R16-18",
+          "name": "最后一铲煤·熔河",
+          "cost": 5
+        },
+        {
+          "card_id": "R16-19",
+          "name": "页对不上的最终一页",
+          "cost": 5
+        },
+        {
+          "card_id": "R16-20",
+          "name": "地热总闸",
+          "cost": 5
+        }
+      ],
+      "sample_deck_30": [
+        {
+          "card_id": "C01-04",
+          "name": "查票",
+          "cost": 1
+        },
+        {
+          "card_id": "C02-04",
+          "name": "弃头水",
+          "cost": 1
+        },
+        {
+          "card_id": "C04-04",
+          "name": "压冬票",
+          "cost": 1
+        },
+        {
+          "card_id": "C05-04",
+          "name": "正午歇工",
+          "cost": 1
+        },
+        {
+          "card_id": "C09-03",
+          "name": "留根",
+          "cost": 1
+        },
+        {
+          "card_id": "C12-04",
+          "name": "义体保养",
+          "cost": 1
+        },
+        {
+          "card_id": "C13-04",
+          "name": "一碗热汤",
+          "cost": 1
+        },
+        {
+          "card_id": "C16-04",
+          "name": "货票汇兑",
+          "cost": 1
+        },
+        {
+          "card_id": "C02-02",
+          "name": "试纸显色",
+          "cost": 2
+        },
+        {
+          "card_id": "C02-03",
+          "name": "水票队列员",
+          "cost": 2
+        },
+        {
+          "card_id": "C02-07",
+          "name": "色卡比对",
+          "cost": 2
+        },
+        {
+          "card_id": "C04-07",
+          "name": "压盒",
+          "cost": 2
+        },
+        {
+          "card_id": "C05-03",
+          "name": "水窖钥匙持有者",
+          "cost": 2
+        },
+        {
+          "card_id": "C05-07",
+          "name": "窖口遮光",
+          "cost": 2
+        },
+        {
+          "card_id": "C07-07",
+          "name": "灯油账",
+          "cost": 2
+        },
+        {
+          "card_id": "C08-04",
+          "name": "公共食堂",
+          "cost": 2
+        },
+        {
+          "card_id": "C09-07",
+          "name": "药圃嗅辨",
+          "cost": 2
+        },
+        {
+          "card_id": "C10-07",
+          "name": "兽栏坡守卫",
+          "cost": 2
+        },
+        {
+          "card_id": "C01-07",
+          "name": "管廊尾巡查",
+          "cost": 3
+        },
+        {
+          "card_id": "C02-06",
+          "name": "水簿复核",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-02",
+          "name": "公共暖房",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-03",
+          "name": "暖牌登记员",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-06",
+          "name": "火种盒",
+          "cost": 3
+        },
+        {
+          "card_id": "C07-05",
+          "name": "雾钟长鸣",
+          "cost": 3
+        },
+        {
+          "card_id": "C12-06",
+          "name": "义肢校准",
+          "cost": 3
+        },
+        {
+          "card_id": "C01-08",
+          "name": "时刻表总册",
+          "cost": 4
+        },
+        {
+          "card_id": "C02-05",
+          "name": "记芯牌",
+          "cost": 4
+        },
+        {
+          "card_id": "C04-05",
+          "name": "记火木",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-08",
+          "name": "日轮仪轨",
+          "cost": 4
+        },
+        {
+          "card_id": "C02-01",
+          "name": "配水站嗅辨员·桑荞",
+          "cost": 5
+        }
+      ],
+      "deck_cost_curve": {
+        "1": 8,
+        "2": 10,
+        "3": 7,
+        "4": 4,
+        "5": 1
+      },
+      "play_pattern": "前四回合以治疗与结界换血量，中期靠光环把治疗转成护甲，后期靠高费续航拖入长局",
+      "viability": "成型",
+      "verdict": "6/6 达标：核心卡≥14、30张样例可用、1～5费不断层"
+    },
+    {
+      "archetype": "炉债保护",
+      "forces": "force-04 / force-12 / force-18",
+      "core_card_count": 144,
+      "core_cards": [
+        {
+          "card_id": "C01-04",
+          "name": "查票",
+          "cost": 1
+        },
+        {
+          "card_id": "C04-04",
+          "name": "压冬票",
+          "cost": 1
+        },
+        {
+          "card_id": "C05-04",
+          "name": "正午歇工",
+          "cost": 1
+        },
+        {
+          "card_id": "C13-04",
+          "name": "一碗热汤",
+          "cost": 1
+        },
+        {
+          "card_id": "C16-04",
+          "name": "货票汇兑",
+          "cost": 1
+        },
+        {
+          "card_id": "C17-04",
+          "name": "试砖",
+          "cost": 1
+        },
+        {
+          "card_id": "C23-04",
+          "name": "雪线保帖",
+          "cost": 1
+        },
+        {
+          "card_id": "C26-04",
+          "name": "零件奉献",
+          "cost": 1
+        },
+        {
+          "card_id": "N-10",
+          "name": "借火",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-02",
+          "name": "水票",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-04",
+          "name": "变异驼",
+          "cost": 1
+        },
+        {
+          "card_id": "R04-02",
+          "name": "绳牌回检",
+          "cost": 1
+        },
+        {
+          "card_id": "R05-03",
+          "name": "角垫",
+          "cost": 1
+        },
+        {
+          "card_id": "R07-04",
+          "name": "路祭小灯·辉塔",
+          "cost": 1
+        },
+        {
+          "card_id": "R08-03",
+          "name": "栈桥肚搬运工",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-01",
+          "name": "梯口灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-02",
+          "name": "索灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-03",
+          "name": "绳牌回检·岳垒",
+          "cost": 1
+        },
+        {
+          "card_id": "R10-04",
+          "name": "印单",
+          "cost": 1
+        },
+        {
+          "card_id": "R12-01",
+          "name": "岔口灯",
+          "cost": 1
+        },
+        {
+          "card_id": "R12-02",
+          "name": "出门三摸",
+          "cost": 1
+        },
+        {
+          "card_id": "R13-03",
+          "name": "名补被",
+          "cost": 1
+        },
+        {
+          "card_id": "R14-01",
+          "name": "潮位灯·沉沼",
+          "cost": 1
+        },
+        {
+          "card_id": "R14-03",
+          "name": "水牌",
+          "cost": 1
+        },
+        {
+          "card_id": "R15-04",
+          "name": "路祭小灯·极光",
+          "cost": 1
+        },
+        {
+          "card_id": "R16-03",
+          "name": "硫磺护罩",
+          "cost": 1
+        },
+        {
+          "card_id": "C04-07",
+          "name": "压盒",
+          "cost": 2
+        },
+        {
+          "card_id": "C05-07",
+          "name": "窖口遮光",
+          "cost": 2
+        },
+        {
+          "card_id": "C07-03",
+          "name": "潮线灯守夜人",
+          "cost": 2
+        },
+        {
+          "card_id": "C10-07",
+          "name": "兽栏坡守卫",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-02",
+          "name": "保温义肢检修员",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-03",
+          "name": "互助社登记员",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-07",
+          "name": "康复陪练",
+          "cost": 2
+        },
+        {
+          "card_id": "C13-03",
+          "name": "护送队盾手",
+          "cost": 2
+        },
+        {
+          "card_id": "C14-02",
+          "name": "公开捐赠册",
+          "cost": 2
+        },
+        {
+          "card_id": "C14-07",
+          "name": "添灯巷登记",
+          "cost": 2
+        },
+        {
+          "card_id": "C15-07",
+          "name": "潮位牌价",
+          "cost": 2
+        },
+        {
+          "card_id": "C18-02",
+          "name": "护甲转闸",
+          "cost": 2
+        },
+        {
+          "card_id": "C18-03",
+          "name": "梯口灯守望者",
+          "cost": 2
+        },
+        {
+          "card_id": "C20-07",
+          "name": "剂量记录·虹晶",
+          "cost": 2
+        },
+        {
+          "card_id": "C23-07",
+          "name": "走镖老卒",
+          "cost": 2
+        },
+        {
+          "card_id": "C26-03",
+          "name": "守屋机械",
+          "cost": 2
+        },
+        {
+          "card_id": "N-01",
+          "name": "恒温阵外套",
+          "cost": 2
+        },
+        {
+          "card_id": "N-11",
+          "name": "灰帘",
+          "cost": 2
+        },
+        {
+          "card_id": "N-14",
+          "name": "旅人守则·别处",
+          "cost": 2
+        },
+        {
+          "card_id": "N-15",
+          "name": "出门三摸·别处",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-02",
+          "name": "刮鞋槛值班员",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-05",
+          "name": "门斗厚帘",
+          "cost": 2
+        },
+        {
+          "card_id": "R01-08",
+          "name": "五证核验",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-06",
+          "name": "压冬票·凛霜",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-07",
+          "name": "候车暖棚",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-06",
+          "name": "留根·森垣",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-07",
+          "name": "养木过季",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-08",
+          "name": "记工折",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-09",
+          "name": "焊花坡巡检",
+          "cost": 2
+        },
+        {
+          "card_id": "R07-05",
+          "name": "临门三问",
+          "cost": 2
+        },
+        {
+          "card_id": "R07-06",
+          "name": "医护骑士护送",
+          "cost": 2
+        },
+        {
+          "card_id": "R08-07",
+          "name": "雪线保帖·渊潮",
+          "cost": 2
+        },
+        {
+          "card_id": "R09-06",
+          "name": "缆车尾",
+          "cost": 2
+        },
+        {
+          "card_id": "R10-08",
+          "name": "抄书廊",
+          "cost": 2
+        },
+        {
+          "card_id": "R10-09",
+          "name": "护盾塔维护员",
+          "cost": 2
+        },
+        {
+          "card_id": "R11-07",
+          "name": "印单复核·归墟",
+          "cost": 2
+        },
+        {
+          "card_id": "R11-09",
+          "name": "碑灯",
+          "cost": 2
+        },
+        {
+          "card_id": "R12-07",
+          "name": "闸灯",
+          "cost": 2
+        },
+        {
+          "card_id": "R13-06",
+          "name": "借火约",
+          "cost": 2
+        },
+        {
+          "card_id": "R13-07",
+          "name": "雪线转场保帖",
+          "cost": 2
+        },
+        {
+          "card_id": "R14-09",
+          "name": "水上船屋",
+          "cost": 2
+        },
+        {
+          "card_id": "R16-04",
+          "name": "温泉议事",
+          "cost": 2
+        },
+        {
+          "card_id": "R16-07",
+          "name": "试砖承热",
+          "cost": 2
+        },
+        {
+          "card_id": "C01-07",
+          "name": "管廊尾巡查",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-03",
+          "name": "暖牌登记员",
+          "cost": 3
+        },
+        {
+          "card_id": "C18-05",
+          "name": "通行申诉·岳垒",
+          "cost": 3
+        },
+        {
+          "card_id": "C21-06",
+          "name": "三验放行",
+          "cost": 3
+        },
+        {
+          "card_id": "C23-05",
+          "name": "护送契约",
+          "cost": 3
+        },
+        {
+          "card_id": "C25-06",
+          "name": "种子袋·森垣",
+          "cost": 3
+        },
+        {
+          "card_id": "C26-05",
+          "name": "维护仪式",
+          "cost": 3
+        },
+        {
+          "card_id": "C28-06",
+          "name": "只读封存",
+          "cost": 3
+        },
+        {
+          "card_id": "N-16",
+          "name": "临门三问·别处",
+          "cost": 3
+        },
+        {
+          "card_id": "N-17",
+          "name": "路祭小灯·别处",
+          "cost": 3
+        },
+        {
+          "card_id": "R01-14",
+          "name": "车厢住宅",
+          "cost": 3
+        },
+        {
+          "card_id": "R02-11",
+          "name": "恒温阵外套·凛霜",
+          "cost": 3
+        },
+        {
+          "card_id": "R02-14",
+          "name": "合汤分锅",
+          "cost": 3
+        },
+        {
+          "card_id": "R03-11",
+          "name": "试砖承压",
+          "cost": 3
+        },
+        {
+          "card_id": "R03-13",
+          "name": "盐湖储水窖",
+          "cost": 3
+        },
+        {
+          "card_id": "R04-11",
+          "name": "破冰医疗船·雾海",
+          "cost": 3
+        },
+        {
+          "card_id": "R05-14",
+          "name": "兽栏坡哨",
+          "cost": 3
+        },
+        {
+          "card_id": "R06-13",
+          "name": "铁躯康复师",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-10",
+          "name": "校核账页·辉塔",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-12",
+          "name": "误差签",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-14",
+          "name": "洗阶",
+          "cost": 3
+        },
+        {
+          "card_id": "R09-10",
+          "name": "关隘拦木",
+          "cost": 3
+        },
+        {
+          "card_id": "R10-15",
+          "name": "只读封存匣",
+          "cost": 3
+        },
+        {
+          "card_id": "R11-12",
+          "name": "禁咒目录保险柜",
+          "cost": 3
+        },
+        {
+          "card_id": "R11-13",
+          "name": "三验流程·归墟",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-09",
+          "name": "水闸口",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-11",
+          "name": "暖会轮转",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-12",
+          "name": "压冬票·百川",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-13",
+          "name": "误差签·百川",
+          "cost": 3
+        },
+        {
+          "card_id": "R13-11",
+          "name": "盐鞣皮货",
+          "cost": 3
+        },
+        {
+          "card_id": "R14-15",
+          "name": "潮簿副本·沉沼",
+          "cost": 3
+        },
+        {
+          "card_id": "R15-11",
+          "name": "守夜协议",
+          "cost": 3
+        },
+        {
+          "card_id": "R16-09",
+          "name": "封样匣",
+          "cost": 3
+        },
+        {
+          "card_id": "R16-10",
+          "name": "三验封条",
+          "cost": 3
+        },
+        {
+          "card_id": "R16-11",
+          "name": "禁咒目录保险柜·熔河",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-05",
+          "name": "记火木",
+          "cost": 4
+        },
+        {
+          "card_id": "C07-06",
+          "name": "潮线守夜",
+          "cost": 4
+        },
+        {
+          "card_id": "C09-06",
+          "name": "留根采药",
+          "cost": 4
+        },
+        {
+          "card_id": "C12-01",
+          "name": "康复训练师·聂锻",
+          "cost": 4
+        },
+        {
+          "card_id": "C13-05",
+          "name": "洗阶护送",
+          "cost": 4
+        },
+        {
+          "card_id": "C14-01",
+          "name": "账目校核·砚生",
+          "cost": 4
+        },
+        {
+          "card_id": "C14-05",
+          "name": "校核账页",
+          "cost": 4
+        },
+        {
+          "card_id": "C17-05",
+          "name": "矿井支护",
+          "cost": 4
+        },
+        {
+          "card_id": "C18-01",
+          "name": "通行证申诉代办·岩穗",
+          "cost": 4
+        },
+        {
+          "card_id": "C18-06",
+          "name": "外垒守望",
+          "cost": 4
+        },
+        {
+          "card_id": "C23-01",
+          "name": "无旗护送队长",
+          "cost": 4
+        },
+        {
+          "card_id": "N-19",
+          "name": "名补被·别处",
+          "cost": 4
+        },
+        {
+          "card_id": "R02-17",
+          "name": "冻窖封门",
+          "cost": 4
+        },
+        {
+          "card_id": "R04-13",
+          "name": "潮位账",
+          "cost": 4
+        },
+        {
+          "card_id": "R04-16",
+          "name": "沉城沿船屋",
+          "cost": 4
+        },
+        {
+          "card_id": "R08-17",
+          "name": "沉船分账契",
+          "cost": 4
+        },
+        {
+          "card_id": "R08-18",
+          "name": "借火要还的港约",
+          "cost": 4
+        },
+        {
+          "card_id": "R09-16",
+          "name": "缆车索轮",
+          "cost": 4
+        },
+        {
+          "card_id": "R11-19",
+          "name": "归墟的清洗灯",
+          "cost": 4
+        },
+        {
+          "card_id": "R12-14",
+          "name": "百川汇市",
+          "cost": 4
+        },
+        {
+          "card_id": "R12-19",
+          "name": "岔口灯与闸灯",
+          "cost": 4
+        },
+        {
+          "card_id": "R13-18",
+          "name": "草场养木",
+          "cost": 4
+        },
+        {
+          "card_id": "R14-13",
+          "name": "清污队",
+          "cost": 4
+        },
+        {
+          "card_id": "R14-18",
+          "name": "破冰医疗船·沉沼",
+          "cost": 4
+        },
+        {
+          "card_id": "R15-18",
+          "name": "旅人守则",
+          "cost": 4
+        },
+        {
+          "card_id": "C04-01",
+          "name": "夜班司炉班长·包磐",
+          "cost": 5
+        },
+        {
+          "card_id": "C04-08",
+          "name": "供暖站总炉",
+          "cost": 5
+        },
+        {
+          "card_id": "C07-01",
+          "name": "老灯塔守钟机·阿铆",
+          "cost": 5
+        },
+        {
+          "card_id": "C14-08",
+          "name": "账目改革总册",
+          "cost": 5
+        },
+        {
+          "card_id": "C24-08",
+          "name": "余烬之声电台",
+          "cost": 5
+        },
+        {
+          "card_id": "C26-01",
+          "name": "维护仪式主持",
+          "cost": 5
+        },
+        {
+          "card_id": "R02-20",
+          "name": "破冰医疗船",
+          "cost": 5
+        },
+        {
+          "card_id": "R05-20",
+          "name": "灰里长出的白芽",
+          "cost": 5
+        },
+        {
+          "card_id": "R06-20",
+          "name": "铁手养大的孩子",
+          "cost": 5
+        },
+        {
+          "card_id": "R07-15",
+          "name": "圣座账目改革派",
+          "cost": 5
+        },
+        {
+          "card_id": "R07-16",
+          "name": "辉塔医护骑士团",
+          "cost": 5
+        },
+        {
+          "card_id": "R07-20",
+          "name": "冰封藏书库",
+          "cost": 5
+        },
+        {
+          "card_id": "R09-20",
+          "name": "关城总闸",
+          "cost": 5
+        },
+        {
+          "card_id": "R13-20",
+          "name": "灰里长出的白芽·灰原",
+          "cost": 5
+        },
+        {
+          "card_id": "R16-20",
+          "name": "地热总闸",
+          "cost": 5
+        }
+      ],
+      "sample_deck_30": [
+        {
+          "card_id": "C01-04",
+          "name": "查票",
+          "cost": 1
+        },
+        {
+          "card_id": "C04-04",
+          "name": "压冬票",
+          "cost": 1
+        },
+        {
+          "card_id": "C05-04",
+          "name": "正午歇工",
+          "cost": 1
+        },
+        {
+          "card_id": "C13-04",
+          "name": "一碗热汤",
+          "cost": 1
+        },
+        {
+          "card_id": "C16-04",
+          "name": "货票汇兑",
+          "cost": 1
+        },
+        {
+          "card_id": "C17-04",
+          "name": "试砖",
+          "cost": 1
+        },
+        {
+          "card_id": "C23-04",
+          "name": "雪线保帖",
+          "cost": 1
+        },
+        {
+          "card_id": "C26-04",
+          "name": "零件奉献",
+          "cost": 1
+        },
+        {
+          "card_id": "C04-07",
+          "name": "压盒",
+          "cost": 2
+        },
+        {
+          "card_id": "C05-07",
+          "name": "窖口遮光",
+          "cost": 2
+        },
+        {
+          "card_id": "C07-03",
+          "name": "潮线灯守夜人",
+          "cost": 2
+        },
+        {
+          "card_id": "C10-07",
+          "name": "兽栏坡守卫",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-02",
+          "name": "保温义肢检修员",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-03",
+          "name": "互助社登记员",
+          "cost": 2
+        },
+        {
+          "card_id": "C12-07",
+          "name": "康复陪练",
+          "cost": 2
+        },
+        {
+          "card_id": "C13-03",
+          "name": "护送队盾手",
+          "cost": 2
+        },
+        {
+          "card_id": "C14-02",
+          "name": "公开捐赠册",
+          "cost": 2
+        },
+        {
+          "card_id": "C14-07",
+          "name": "添灯巷登记",
+          "cost": 2
+        },
+        {
+          "card_id": "C01-07",
+          "name": "管廊尾巡查",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-03",
+          "name": "暖牌登记员",
+          "cost": 3
+        },
+        {
+          "card_id": "C18-05",
+          "name": "通行申诉·岳垒",
+          "cost": 3
+        },
+        {
+          "card_id": "C21-06",
+          "name": "三验放行",
+          "cost": 3
+        },
+        {
+          "card_id": "C23-05",
+          "name": "护送契约",
+          "cost": 3
+        },
+        {
+          "card_id": "C25-06",
+          "name": "种子袋·森垣",
+          "cost": 3
+        },
+        {
+          "card_id": "C26-05",
+          "name": "维护仪式",
+          "cost": 3
+        },
+        {
+          "card_id": "C04-05",
+          "name": "记火木",
+          "cost": 4
+        },
+        {
+          "card_id": "C07-06",
+          "name": "潮线守夜",
+          "cost": 4
+        },
+        {
+          "card_id": "C09-06",
+          "name": "留根采药",
+          "cost": 4
+        },
+        {
+          "card_id": "C12-01",
+          "name": "康复训练师·聂锻",
+          "cost": 4
+        },
+        {
+          "card_id": "C04-01",
+          "name": "夜班司炉班长·包磐",
+          "cost": 5
+        }
+      ],
+      "deck_cost_curve": {
+        "1": 8,
+        "2": 10,
+        "3": 7,
+        "4": 4,
+        "5": 1
+      },
+      "play_pattern": "守卫墙＋复生回收＋护甲累积，靠不丢血换取稳定展开与炉债人情回收",
+      "viability": "成型",
+      "verdict": "6/6 达标：核心卡≥14、30张样例可用、1～5费不断层"
+    },
+    {
+      "archetype": "猎团快攻",
+      "forces": "force-03 / force-10 / force-27",
+      "core_card_count": 34,
+      "core_cards": [
+        {
+          "card_id": "R02-04",
+          "name": "雪原犬",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-04",
+          "name": "变异驼",
+          "cost": 1
+        },
+        {
+          "card_id": "R08-03",
+          "name": "栈桥肚搬运工",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-04",
+          "name": "通风井鸟",
+          "cost": 1
+        },
+        {
+          "card_id": "R13-01",
+          "name": "转场号",
+          "cost": 1
+        },
+        {
+          "card_id": "C08-03",
+          "name": "晒网场帮工",
+          "cost": 2
+        },
+        {
+          "card_id": "C16-03",
+          "name": "锚印押运工",
+          "cost": 2
+        },
+        {
+          "card_id": "C16-07",
+          "name": "黑锚货单",
+          "cost": 2
+        },
+        {
+          "card_id": "C22-03",
+          "name": "静夜观测员",
+          "cost": 2
+        },
+        {
+          "card_id": "C27-07",
+          "name": "幼兽回声",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-01",
+          "name": "冰钉绑",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-10",
+          "name": "雪橇队",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-10",
+          "name": "通风井鸟群",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-06",
+          "name": "合窑分砖",
+          "cost": 2
+        },
+        {
+          "card_id": "R12-10",
+          "name": "铁轨背",
+          "cost": 2
+        },
+        {
+          "card_id": "R13-09",
+          "name": "雪路三站",
+          "cost": 2
+        },
+        {
+          "card_id": "C08-02",
+          "name": "开渔节",
+          "cost": 3
+        },
+        {
+          "card_id": "C23-06",
+          "name": "无旗斥候",
+          "cost": 3
+        },
+        {
+          "card_id": "C25-06",
+          "name": "种子袋·森垣",
+          "cost": 3
+        },
+        {
+          "card_id": "R01-12",
+          "name": "行李押运车",
+          "cost": 3
+        },
+        {
+          "card_id": "R05-15",
+          "name": "羽翼系信使",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-15",
+          "name": "驼队商旅",
+          "cost": 3
+        },
+        {
+          "card_id": "R13-12",
+          "name": "驼队转场",
+          "cost": 3
+        },
+        {
+          "card_id": "R13-14",
+          "name": "雪原犬群",
+          "cost": 3
+        },
+        {
+          "card_id": "R15-16",
+          "name": "雪原犬·极光",
+          "cost": 3
+        },
+        {
+          "card_id": "C03-02",
+          "name": "雪橇犬队",
+          "cost": 4
+        },
+        {
+          "card_id": "C03-05",
+          "name": "看辙雪橇",
+          "cost": 4
+        },
+        {
+          "card_id": "C08-01",
+          "name": "水下抢修员·余潜",
+          "cost": 4
+        },
+        {
+          "card_id": "C08-05",
+          "name": "潮簿点名",
+          "cost": 4
+        },
+        {
+          "card_id": "C09-02",
+          "name": "药签魔植",
+          "cost": 4
+        },
+        {
+          "card_id": "C10-05",
+          "name": "树冠传信",
+          "cost": 4
+        },
+        {
+          "card_id": "C11-02",
+          "name": "救援车改装架",
+          "cost": 4
+        },
+        {
+          "card_id": "C13-01",
+          "name": "净化药师·岑蕨",
+          "cost": 4
+        },
+        {
+          "card_id": "R09-18",
+          "name": "井下的人",
+          "cost": 4
+        }
+      ],
+      "sample_deck_30": [
+        {
+          "card_id": "R02-04",
+          "name": "雪原犬",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-04",
+          "name": "变异驼",
+          "cost": 1
+        },
+        {
+          "card_id": "R08-03",
+          "name": "栈桥肚搬运工",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-04",
+          "name": "通风井鸟",
+          "cost": 1
+        },
+        {
+          "card_id": "R13-01",
+          "name": "转场号",
+          "cost": 1
+        },
+        {
+          "card_id": "C01-04",
+          "name": "查票",
+          "cost": 1
+        },
+        {
+          "card_id": "C02-04",
+          "name": "弃头水",
+          "cost": 1
+        },
+        {
+          "card_id": "C04-04",
+          "name": "压冬票",
+          "cost": 1
+        },
+        {
+          "card_id": "C08-03",
+          "name": "晒网场帮工",
+          "cost": 2
+        },
+        {
+          "card_id": "C16-03",
+          "name": "锚印押运工",
+          "cost": 2
+        },
+        {
+          "card_id": "C16-07",
+          "name": "黑锚货单",
+          "cost": 2
+        },
+        {
+          "card_id": "C22-03",
+          "name": "静夜观测员",
+          "cost": 2
+        },
+        {
+          "card_id": "C27-07",
+          "name": "幼兽回声",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-01",
+          "name": "冰钉绑",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-10",
+          "name": "雪橇队",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-10",
+          "name": "通风井鸟群",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-06",
+          "name": "合窑分砖",
+          "cost": 2
+        },
+        {
+          "card_id": "R12-10",
+          "name": "铁轨背",
+          "cost": 2
+        },
+        {
+          "card_id": "C08-02",
+          "name": "开渔节",
+          "cost": 3
+        },
+        {
+          "card_id": "C23-06",
+          "name": "无旗斥候",
+          "cost": 3
+        },
+        {
+          "card_id": "C25-06",
+          "name": "种子袋·森垣",
+          "cost": 3
+        },
+        {
+          "card_id": "R01-12",
+          "name": "行李押运车",
+          "cost": 3
+        },
+        {
+          "card_id": "R05-15",
+          "name": "羽翼系信使",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-15",
+          "name": "驼队商旅",
+          "cost": 3
+        },
+        {
+          "card_id": "R13-12",
+          "name": "驼队转场",
+          "cost": 3
+        },
+        {
+          "card_id": "C03-02",
+          "name": "雪橇犬队",
+          "cost": 4
+        },
+        {
+          "card_id": "C03-05",
+          "name": "看辙雪橇",
+          "cost": 4
+        },
+        {
+          "card_id": "C08-01",
+          "name": "水下抢修员·余潜",
+          "cost": 4
+        },
+        {
+          "card_id": "C08-05",
+          "name": "潮簿点名",
+          "cost": 4
+        },
+        {
+          "card_id": "C02-01",
+          "name": "配水站嗅辨员·桑荞",
+          "cost": 5
+        }
+      ],
+      "deck_cost_curve": {
+        "1": 8,
+        "2": 10,
+        "3": 7,
+        "4": 4,
+        "5": 1
+      },
+      "play_pattern": "1～2费疾行铺场，3费群体疾行光环打脸，4费前结束战斗；代价是后期乏力",
+      "viability": "成型",
+      "verdict": "6/6 达标：核心卡≥14、30张样例可用、1～5费不断层"
+    },
+    {
+      "archetype": "机械维护",
+      "forces": "force-06 / force-11 / force-26",
+      "core_card_count": 80,
+      "core_cards": [
+        {
+          "card_id": "C11-04",
+          "name": "件号归档",
+          "cost": 1
+        },
+        {
+          "card_id": "C21-04",
+          "name": "绿印拆解",
+          "cost": 1
+        },
+        {
+          "card_id": "C26-04",
+          "name": "零件奉献",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-05",
+          "name": "镜背涂层",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-01",
+          "name": "试钳",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-02",
+          "name": "裂哨铁片",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-03",
+          "name": "件号盒",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-03",
+          "name": "绳牌回检·岳垒",
+          "cost": 1
+        },
+        {
+          "card_id": "C06-07",
+          "name": "镜面分束",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-03",
+          "name": "试钳学徒",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-07",
+          "name": "焊花巡检",
+          "cost": 2
+        },
+        {
+          "card_id": "C17-07",
+          "name": "下界巡井",
+          "cost": 2
+        },
+        {
+          "card_id": "C21-07",
+          "name": "旧物鉴定",
+          "cost": 2
+        },
+        {
+          "card_id": "C26-02",
+          "name": "义体神圣礼",
+          "cost": 2
+        },
+        {
+          "card_id": "C26-07",
+          "name": "旧钳礼",
+          "cost": 2
+        },
+        {
+          "card_id": "R04-09",
+          "name": "魔晶暖炉·雾海",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-09",
+          "name": "咒术医疗箱",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-05",
+          "name": "余热管",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-07",
+          "name": "机械师工具带",
+          "cost": 2
+        },
+        {
+          "card_id": "R09-07",
+          "name": "矿工安全帽灯",
+          "cost": 2
+        },
+        {
+          "card_id": "R09-09",
+          "name": "索道车厢",
+          "cost": 2
+        },
+        {
+          "card_id": "R10-06",
+          "name": "刻阵机·虹晶",
+          "cost": 2
+        },
+        {
+          "card_id": "R13-08",
+          "name": "风电机残骸",
+          "cost": 2
+        },
+        {
+          "card_id": "R16-05",
+          "name": "魔晶暖炉·熔河",
+          "cost": 2
+        },
+        {
+          "card_id": "R16-06",
+          "name": "裂哨淬火",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-06",
+          "name": "试手旧钳",
+          "cost": 3
+        },
+        {
+          "card_id": "C20-06",
+          "name": "晶渣回收",
+          "cost": 3
+        },
+        {
+          "card_id": "C22-07",
+          "name": "观测中继",
+          "cost": 3
+        },
+        {
+          "card_id": "C26-05",
+          "name": "维护仪式",
+          "cost": 3
+        },
+        {
+          "card_id": "C26-06",
+          "name": "圣徒献祭",
+          "cost": 3
+        },
+        {
+          "card_id": "R01-11",
+          "name": "试砖查窑",
+          "cost": 3
+        },
+        {
+          "card_id": "R02-12",
+          "name": "魔导雪地车",
+          "cost": 3
+        },
+        {
+          "card_id": "R03-12",
+          "name": "镜面校光",
+          "cost": 3
+        },
+        {
+          "card_id": "R04-10",
+          "name": "拾荒者背包",
+          "cost": 3
+        },
+        {
+          "card_id": "R06-10",
+          "name": "拆单对位",
+          "cost": 3
+        },
+        {
+          "card_id": "R06-11",
+          "name": "刻阵机",
+          "cost": 3
+        },
+        {
+          "card_id": "R06-12",
+          "name": "工程机甲",
+          "cost": 3
+        },
+        {
+          "card_id": "R07-12",
+          "name": "误差签",
+          "cost": 3
+        },
+        {
+          "card_id": "R08-08",
+          "name": "信号塔中继",
+          "cost": 3
+        },
+        {
+          "card_id": "R08-12",
+          "name": "残响打捞盘·渊潮",
+          "cost": 3
+        },
+        {
+          "card_id": "R10-15",
+          "name": "只读封存匣",
+          "cost": 3
+        },
+        {
+          "card_id": "R11-15",
+          "name": "旧物鉴定工械",
+          "cost": 3
+        },
+        {
+          "card_id": "R12-13",
+          "name": "误差签·百川",
+          "cost": 3
+        },
+        {
+          "card_id": "R15-06",
+          "name": "观测中继·极光",
+          "cost": 3
+        },
+        {
+          "card_id": "R15-13",
+          "name": "魔导雪地车·极光",
+          "cost": 3
+        },
+        {
+          "card_id": "R16-09",
+          "name": "封样匣",
+          "cost": 3
+        },
+        {
+          "card_id": "R16-13",
+          "name": "熔河工程机甲",
+          "cost": 3
+        },
+        {
+          "card_id": "R16-14",
+          "name": "残响打捞盘·熔河",
+          "cost": 3
+        },
+        {
+          "card_id": "C06-05",
+          "name": "镜背校光",
+          "cost": 4
+        },
+        {
+          "card_id": "C11-02",
+          "name": "救援车改装架",
+          "cost": 4
+        },
+        {
+          "card_id": "C11-05",
+          "name": "件号对位",
+          "cost": 4
+        },
+        {
+          "card_id": "C12-05",
+          "name": "接口窗",
+          "cost": 4
+        },
+        {
+          "card_id": "C20-08",
+          "name": "魔晶提纯炉",
+          "cost": 4
+        },
+        {
+          "card_id": "C21-01",
+          "name": "清洗站班长·芮棉",
+          "cost": 4
+        },
+        {
+          "card_id": "R01-18",
+          "name": "旧地铁线路图",
+          "cost": 4
+        },
+        {
+          "card_id": "R03-17",
+          "name": "阵列反射镜",
+          "cost": 4
+        },
+        {
+          "card_id": "R04-15",
+          "name": "阿铆的旧钟机",
+          "cost": 4
+        },
+        {
+          "card_id": "R06-14",
+          "name": "失控无人机群",
+          "cost": 4
+        },
+        {
+          "card_id": "R06-17",
+          "name": "机甲残骸聚合体",
+          "cost": 4
+        },
+        {
+          "card_id": "R09-16",
+          "name": "缆车索轮",
+          "cost": 4
+        },
+        {
+          "card_id": "R09-17",
+          "name": "件号清单",
+          "cost": 4
+        },
+        {
+          "card_id": "R11-11",
+          "name": "站点归档",
+          "cost": 4
+        },
+        {
+          "card_id": "R11-18",
+          "name": "残响打捞盘·归墟",
+          "cost": 4
+        },
+        {
+          "card_id": "R13-13",
+          "name": "失控无人机",
+          "cost": 4
+        },
+        {
+          "card_id": "R13-17",
+          "name": "信号塔中继·灰原",
+          "cost": 4
+        },
+        {
+          "card_id": "R14-16",
+          "name": "旧油田渣灯",
+          "cost": 4
+        },
+        {
+          "card_id": "R16-16",
+          "name": "机甲残骸聚合体·熔河",
+          "cost": 4
+        },
+        {
+          "card_id": "C07-01",
+          "name": "老灯塔守钟机·阿铆",
+          "cost": 5
+        },
+        {
+          "card_id": "C11-01",
+          "name": "安全巡查登记员·阿砧",
+          "cost": 5
+        },
+        {
+          "card_id": "C11-08",
+          "name": "机械工会总坊",
+          "cost": 5
+        },
+        {
+          "card_id": "C26-01",
+          "name": "维护仪式主持",
+          "cost": 5
+        },
+        {
+          "card_id": "C26-08",
+          "name": "机械圣坛",
+          "cost": 5
+        },
+        {
+          "card_id": "R02-18",
+          "name": "烟囱根灯",
+          "cost": 5
+        },
+        {
+          "card_id": "R04-19",
+          "name": "会记名字的机器",
+          "cost": 5
+        },
+        {
+          "card_id": "R05-18",
+          "name": "温室农业套件·森垣",
+          "cost": 5
+        },
+        {
+          "card_id": "R06-15",
+          "name": "安全巡查智械",
+          "cost": 5
+        },
+        {
+          "card_id": "R06-16",
+          "name": "炉心高炉",
+          "cost": 5
+        },
+        {
+          "card_id": "R06-19",
+          "name": "炉火教最后一铲",
+          "cost": 5
+        },
+        {
+          "card_id": "R16-17",
+          "name": "曜核熔心外层",
+          "cost": 5
+        },
+        {
+          "card_id": "R16-18",
+          "name": "最后一铲煤·熔河",
+          "cost": 5
+        }
+      ],
+      "sample_deck_30": [
+        {
+          "card_id": "C11-04",
+          "name": "件号归档",
+          "cost": 1
+        },
+        {
+          "card_id": "C21-04",
+          "name": "绿印拆解",
+          "cost": 1
+        },
+        {
+          "card_id": "C26-04",
+          "name": "零件奉献",
+          "cost": 1
+        },
+        {
+          "card_id": "R03-05",
+          "name": "镜背涂层",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-01",
+          "name": "试钳",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-02",
+          "name": "裂哨铁片",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-03",
+          "name": "件号盒",
+          "cost": 1
+        },
+        {
+          "card_id": "R09-03",
+          "name": "绳牌回检·岳垒",
+          "cost": 1
+        },
+        {
+          "card_id": "C06-07",
+          "name": "镜面分束",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-03",
+          "name": "试钳学徒",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-07",
+          "name": "焊花巡检",
+          "cost": 2
+        },
+        {
+          "card_id": "C17-07",
+          "name": "下界巡井",
+          "cost": 2
+        },
+        {
+          "card_id": "C21-07",
+          "name": "旧物鉴定",
+          "cost": 2
+        },
+        {
+          "card_id": "C26-02",
+          "name": "义体神圣礼",
+          "cost": 2
+        },
+        {
+          "card_id": "C26-07",
+          "name": "旧钳礼",
+          "cost": 2
+        },
+        {
+          "card_id": "R04-09",
+          "name": "魔晶暖炉·雾海",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-09",
+          "name": "咒术医疗箱",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-05",
+          "name": "余热管",
+          "cost": 2
+        },
+        {
+          "card_id": "C11-06",
+          "name": "试手旧钳",
+          "cost": 3
+        },
+        {
+          "card_id": "C20-06",
+          "name": "晶渣回收",
+          "cost": 3
+        },
+        {
+          "card_id": "C22-07",
+          "name": "观测中继",
+          "cost": 3
+        },
+        {
+          "card_id": "C26-05",
+          "name": "维护仪式",
+          "cost": 3
+        },
+        {
+          "card_id": "C26-06",
+          "name": "圣徒献祭",
+          "cost": 3
+        },
+        {
+          "card_id": "R01-11",
+          "name": "试砖查窑",
+          "cost": 3
+        },
+        {
+          "card_id": "R02-12",
+          "name": "魔导雪地车",
+          "cost": 3
+        },
+        {
+          "card_id": "C06-05",
+          "name": "镜背校光",
+          "cost": 4
+        },
+        {
+          "card_id": "C11-02",
+          "name": "救援车改装架",
+          "cost": 4
+        },
+        {
+          "card_id": "C11-05",
+          "name": "件号对位",
+          "cost": 4
+        },
+        {
+          "card_id": "C12-05",
+          "name": "接口窗",
+          "cost": 4
+        },
+        {
+          "card_id": "C07-01",
+          "name": "老灯塔守钟机·阿铆",
+          "cost": 5
+        }
+      ],
+      "deck_cost_curve": {
+        "1": 8,
+        "2": 10,
+        "3": 7,
+        "4": 4,
+        "5": 1
+      },
+      "play_pattern": "机械站场吃余热与磁吸回收，中期靠件号与拆单循环，5费终局机械压轴；维护与粉尘损耗可算",
+      "viability": "成型",
+      "verdict": "6/6 达标：核心卡≥14、30张样例可用、1～5费不断层"
+    },
+    {
+      "archetype": "黑锚高险",
+      "forces": "force-16 / force-20 / force-28",
+      "core_card_count": 76,
+      "core_cards": [
+        {
+          "card_id": "C14-04",
+          "name": "对不上账",
+          "cost": 1
+        },
+        {
+          "card_id": "C16-04",
+          "name": "货票汇兑",
+          "cost": 1
+        },
+        {
+          "card_id": "C20-03",
+          "name": "标准魔晶片",
+          "cost": 1
+        },
+        {
+          "card_id": "C21-04",
+          "name": "绿印拆解",
+          "cost": 1
+        },
+        {
+          "card_id": "R01-03",
+          "name": "接水木槽",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-01",
+          "name": "试钳",
+          "cost": 1
+        },
+        {
+          "card_id": "R08-02",
+          "name": "借盒",
+          "cost": 1
+        },
+        {
+          "card_id": "R11-05",
+          "name": "红印",
+          "cost": 1
+        },
+        {
+          "card_id": "C14-02",
+          "name": "公开捐赠册",
+          "cost": 2
+        },
+        {
+          "card_id": "C16-02",
+          "name": "走私货架",
+          "cost": 2
+        },
+        {
+          "card_id": "C16-03",
+          "name": "锚印押运工",
+          "cost": 2
+        },
+        {
+          "card_id": "C20-02",
+          "name": "晶脉过载",
+          "cost": 2
+        },
+        {
+          "card_id": "C23-02",
+          "name": "雇佣契约",
+          "cost": 2
+        },
+        {
+          "card_id": "N-02",
+          "name": "魔晶暖炉",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-09",
+          "name": "炉债记工折",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-10",
+          "name": "雪橇队",
+          "cost": 2
+        },
+        {
+          "card_id": "R03-08",
+          "name": "日轮历算",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-08",
+          "name": "药圃药师",
+          "cost": 2
+        },
+        {
+          "card_id": "R06-08",
+          "name": "记工折",
+          "cost": 2
+        },
+        {
+          "card_id": "R07-05",
+          "name": "临门三问",
+          "cost": 2
+        },
+        {
+          "card_id": "R08-07",
+          "name": "雪线保帖·渊潮",
+          "cost": 2
+        },
+        {
+          "card_id": "R09-08",
+          "name": "炉债抵工",
+          "cost": 2
+        },
+        {
+          "card_id": "R10-07",
+          "name": "三验流程",
+          "cost": 2
+        },
+        {
+          "card_id": "R12-07",
+          "name": "闸灯",
+          "cost": 2
+        },
+        {
+          "card_id": "R14-10",
+          "name": "色卡验水",
+          "cost": 2
+        },
+        {
+          "card_id": "C07-02",
+          "name": "雾钟三响",
+          "cost": 3
+        },
+        {
+          "card_id": "C14-06",
+          "name": "赈济折抵",
+          "cost": 3
+        },
+        {
+          "card_id": "C17-02",
+          "name": "定向爆破",
+          "cost": 3
+        },
+        {
+          "card_id": "C19-05",
+          "name": "剂量联动",
+          "cost": 3
+        },
+        {
+          "card_id": "C20-05",
+          "name": "过量提纯",
+          "cost": 3
+        },
+        {
+          "card_id": "C22-07",
+          "name": "观测中继",
+          "cost": 3
+        },
+        {
+          "card_id": "C24-05",
+          "name": "隔声斗播音",
+          "cost": 3
+        },
+        {
+          "card_id": "C25-02",
+          "name": "温室农业套件",
+          "cost": 3
+        },
+        {
+          "card_id": "C28-05",
+          "name": "索书卡回放",
+          "cost": 3
+        },
+        {
+          "card_id": "N-16",
+          "name": "临门三问·别处",
+          "cost": 3
+        },
+        {
+          "card_id": "R03-14",
+          "name": "正午聚热",
+          "cost": 3
+        },
+        {
+          "card_id": "R05-11",
+          "name": "试榫",
+          "cost": 3
+        },
+        {
+          "card_id": "R08-08",
+          "name": "信号塔中继",
+          "cost": 3
+        },
+        {
+          "card_id": "R13-12",
+          "name": "驼队转场",
+          "cost": 3
+        },
+        {
+          "card_id": "R13-15",
+          "name": "空城灯火",
+          "cost": 3
+        },
+        {
+          "card_id": "R15-06",
+          "name": "观测中继·极光",
+          "cost": 3
+        },
+        {
+          "card_id": "C03-05",
+          "name": "看辙雪橇",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-01",
+          "name": "司历祭司·韦缇",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-05",
+          "name": "日轮正午",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-08",
+          "name": "日轮仪轨",
+          "cost": 4
+        },
+        {
+          "card_id": "C09-05",
+          "name": "药签晾期",
+          "cost": 4
+        },
+        {
+          "card_id": "C14-01",
+          "name": "账目校核·砚生",
+          "cost": 4
+        },
+        {
+          "card_id": "C16-01",
+          "name": "定价谈判代表·黎舸",
+          "cost": 4
+        },
+        {
+          "card_id": "C16-05",
+          "name": "高险契约",
+          "cost": 4
+        },
+        {
+          "card_id": "C17-06",
+          "name": "爆破裂隙",
+          "cost": 4
+        },
+        {
+          "card_id": "C20-01",
+          "name": "提纯学徒·阮荞",
+          "cost": 4
+        },
+        {
+          "card_id": "R04-13",
+          "name": "潮位账",
+          "cost": 4
+        },
+        {
+          "card_id": "R10-13",
+          "name": "提纯学徒",
+          "cost": 4
+        },
+        {
+          "card_id": "R12-18",
+          "name": "百川平原集市",
+          "cost": 4
+        },
+        {
+          "card_id": "R13-17",
+          "name": "信号塔中继·灰原",
+          "cost": 4
+        },
+        {
+          "card_id": "C07-01",
+          "name": "老灯塔守钟机·阿铆",
+          "cost": 5
+        },
+        {
+          "card_id": "C11-01",
+          "name": "安全巡查登记员·阿砧",
+          "cost": 5
+        },
+        {
+          "card_id": "C19-01",
+          "name": "剂量计量员·祁霁",
+          "cost": 5
+        },
+        {
+          "card_id": "C28-01",
+          "name": "冰封藏书管理员",
+          "cost": 5
+        },
+        {
+          "card_id": "R02-19",
+          "name": "最后一铲煤",
+          "cost": 5
+        },
+        {
+          "card_id": "R03-19",
+          "name": "魔力枢纽异响体",
+          "cost": 5
+        },
+        {
+          "card_id": "R03-20",
+          "name": "镜面阵列全开",
+          "cost": 5
+        },
+        {
+          "card_id": "R04-20",
+          "name": "开渔节头一盏灯",
+          "cost": 5
+        },
+        {
+          "card_id": "R06-18",
+          "name": "守屋机械狂暴化",
+          "cost": 5
+        },
+        {
+          "card_id": "R06-19",
+          "name": "炉火教最后一铲",
+          "cost": 5
+        },
+        {
+          "card_id": "R07-20",
+          "name": "冰封藏书库",
+          "cost": 5
+        },
+        {
+          "card_id": "R08-19",
+          "name": "黑锚高险契约",
+          "cost": 5
+        },
+        {
+          "card_id": "R09-19",
+          "name": "矿道里的东西",
+          "cost": 5
+        },
+        {
+          "card_id": "R10-16",
+          "name": "魔力枢纽异响体·虹晶",
+          "cost": 5
+        },
+        {
+          "card_id": "R10-20",
+          "name": "剂量失控",
+          "cost": 5
+        },
+        {
+          "card_id": "R11-20",
+          "name": "守屋机械狂暴化·归墟",
+          "cost": 5
+        },
+        {
+          "card_id": "R12-20",
+          "name": "两把火",
+          "cost": 5
+        },
+        {
+          "card_id": "R14-20",
+          "name": "涨水日总账",
+          "cost": 5
+        },
+        {
+          "card_id": "R15-20",
+          "name": "守夜协议全波形",
+          "cost": 5
+        },
+        {
+          "card_id": "R16-15",
+          "name": "魔力枢纽异响体·熔河",
+          "cost": 5
+        },
+        {
+          "card_id": "R16-18",
+          "name": "最后一铲煤·熔河",
+          "cost": 5
+        }
+      ],
+      "sample_deck_30": [
+        {
+          "card_id": "C14-04",
+          "name": "对不上账",
+          "cost": 1
+        },
+        {
+          "card_id": "C16-04",
+          "name": "货票汇兑",
+          "cost": 1
+        },
+        {
+          "card_id": "C20-03",
+          "name": "标准魔晶片",
+          "cost": 1
+        },
+        {
+          "card_id": "C21-04",
+          "name": "绿印拆解",
+          "cost": 1
+        },
+        {
+          "card_id": "R01-03",
+          "name": "接水木槽",
+          "cost": 1
+        },
+        {
+          "card_id": "R06-01",
+          "name": "试钳",
+          "cost": 1
+        },
+        {
+          "card_id": "R08-02",
+          "name": "借盒",
+          "cost": 1
+        },
+        {
+          "card_id": "R11-05",
+          "name": "红印",
+          "cost": 1
+        },
+        {
+          "card_id": "C14-02",
+          "name": "公开捐赠册",
+          "cost": 2
+        },
+        {
+          "card_id": "C16-02",
+          "name": "走私货架",
+          "cost": 2
+        },
+        {
+          "card_id": "C16-03",
+          "name": "锚印押运工",
+          "cost": 2
+        },
+        {
+          "card_id": "C20-02",
+          "name": "晶脉过载",
+          "cost": 2
+        },
+        {
+          "card_id": "C23-02",
+          "name": "雇佣契约",
+          "cost": 2
+        },
+        {
+          "card_id": "N-02",
+          "name": "魔晶暖炉",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-09",
+          "name": "炉债记工折",
+          "cost": 2
+        },
+        {
+          "card_id": "R02-10",
+          "name": "雪橇队",
+          "cost": 2
+        },
+        {
+          "card_id": "R03-08",
+          "name": "日轮历算",
+          "cost": 2
+        },
+        {
+          "card_id": "R05-08",
+          "name": "药圃药师",
+          "cost": 2
+        },
+        {
+          "card_id": "C07-02",
+          "name": "雾钟三响",
+          "cost": 3
+        },
+        {
+          "card_id": "C14-06",
+          "name": "赈济折抵",
+          "cost": 3
+        },
+        {
+          "card_id": "C17-02",
+          "name": "定向爆破",
+          "cost": 3
+        },
+        {
+          "card_id": "C19-05",
+          "name": "剂量联动",
+          "cost": 3
+        },
+        {
+          "card_id": "C20-05",
+          "name": "过量提纯",
+          "cost": 3
+        },
+        {
+          "card_id": "C22-07",
+          "name": "观测中继",
+          "cost": 3
+        },
+        {
+          "card_id": "C24-05",
+          "name": "隔声斗播音",
+          "cost": 3
+        },
+        {
+          "card_id": "C03-05",
+          "name": "看辙雪橇",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-01",
+          "name": "司历祭司·韦缇",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-05",
+          "name": "日轮正午",
+          "cost": 4
+        },
+        {
+          "card_id": "C05-08",
+          "name": "日轮仪轨",
+          "cost": 4
+        },
+        {
+          "card_id": "C07-01",
+          "name": "老灯塔守钟机·阿铆",
+          "cost": 5
+        }
+      ],
+      "deck_cost_curve": {
+        "1": 8,
+        "2": 10,
+        "3": 7,
+        "4": 4,
+        "5": 1
+      },
+      "play_pattern": "用过载与生命/手牌代价换抽牌和爆发，2～3费蓄险，4～5费一次性兑现；风险明示且可验算",
+      "viability": "成型",
+      "verdict": "6/6 达标：核心卡≥14、30张样例可用、1～5费不断层"
+    }
+  ]
+}
